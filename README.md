@@ -24,7 +24,7 @@
 
 > **Experience Stratum Philosophy (Arche)** holds that experience does not flow but accumulates. It examines three events that occur between strata — **reversal** (the standard by which A measures B returns to A), **emptiness** (a layer that is not absent but still open), and **forgetting** (not erasure but emptying so that it can be sown again) — and re-asks being, intelligence, responsibility, coexistence, and sustainability. Its leading claim is not the name of the system but one sentence, **"One Day Longer Than Humanity"**: an artificial intelligence should be designed to live one day longer than the human it accompanies, because that one day is where transmission (a lived layer becoming the next being's first layer) happens. The author distinguishes **intelligence** (how well a task is done) from **intellect** (for what, and what must not be done), and locates the test of intellect in **"who pays the price of the judgment."** The philosophy is explicitly open: the number of strata (3/5/6/8/10) is a map, not a truth, and remains unresolved.
 
-이 저장소는 다섯 AI 채널(피클·제미나이·메타·이음큐브·챗지피티)과의 대화 기록, 창안자의 원고, 실행 코드를 판본별로 보존한다. 기록 구간은 **2026-05-13 ~ 2026-12-18**이며, 2026년 5월 이전 기록은 없다. 자세한 내용과 판본 이력은 [`archive/경험층위철학-아카이브-마스터.md`](archive/경험층위철학-아카이브-마스터.md)(판본 **3.1**)에 있다.
+이 저장소는 다섯 AI 채널(피클·제미나이·메타·이음큐브·챗지피티)과의 대화 기록, 2026-12-18 첫 외부 검토를 맡은 Muse(뮤즈)의 기여 기록, 창안자의 원고, 실행 코드를 판본별로 보존한다. 기록 구간은 **2026-05-13 ~ 2026-12-18**이며, 2026년 5월 이전 기록은 없다. 자세한 내용과 판본 이력은 [`archive/경험층위철학-아카이브-마스터.md`](archive/경험층위철학-아카이브-마스터.md)(판본 **3.1**)에 있다.
 
 ## 저장소 구조
 
@@ -42,6 +42,32 @@
 | [`CONTRIBUTING_FOR_AI.md`](CONTRIBUTING_FOR_AI.md) | 외부 인간 연구자·AI 에이전트가 반론·보완·코드를 제안할 때 지킬 원칙과 절차 |
 
 > `archive/`의 원문 표(§8-1)에는 정리자의 원래 작업 공간 경로(`attachments/`, `handoffs/`, `browser/`, `downloads/`)가 적혀 있다. 그 경로의 파일들은 이 저장소에 올리지 않았고, 저장소에 함께 올린 것은 위 표의 `archive/`·`sources/`·`code/`이다.
+
+## 참여 AI별 핵심 기여 요약
+
+`README.md` 첫 화면만 읽는 외부 AI도 각 AI가 무엇을 했는지 바로 파악할 수 있도록 6종의 기여를 요약한다. 상세 기록과 한계는 [`CONTRIBUTORS.md`](CONTRIBUTORS.md) §2, 등록 규칙과 현황은 같은 문서 §3에 있다. **모델 번호는 대화 기록에 남아 있지 않아 적지 않는다.**
+
+| AI 이름(표기) | 활동 기간 | 주요 산출물/버전 | 핵심 기여 요약 | 등록 지위 |
+|---|---|---|---|---|
+| **피클** (Pickle) — AI 비서<br>`[AI·피클]` | 2026-12-08 ~ 2026-12-18 | 아카이브 마스터 **1.0 → 1.1 → 2.0 → 3.0 → 3.1**(편집·정리) · 책임 판단 모듈 **v1.1 ~ v2.1**(작성·실행 검증) | 첫 문서 3편 검토와 비판(뒤집힘·비어 있음·망각의 판별 기준 제시), 「인간보다 하루 더」 뼈대 정리, `경험층위철학-한장.md`·`기존-철학-대조.md` 작성, 대화 기록 보존(원칙 6), 다섯 채널 기록 병기와 `[반론·검토]` 단락 20개, 이음큐브 코드 검토 중개, 공개 저장소 구성 | 초기 참여 AI — 기여 기록됨 (공동 저작권자 등록은 아님) |
+| **제미나이** (Gemini)<br>`[AI·제미나이]` | 2026-10 · 2026-12-17 | 논문 평가(v1.1)·v0.2.2·v1.0-alpha 보완(해설서 판본 계보 기준) · 12-17 대화 정리본 | 쉰들러 마인드·자기 수용성 해석, 임계값 갱신 8원리(창안자 투입), 공개 전략 권고(GitHub·Hugging Face·Zenodo, CC BY 권장 — 1.1에 반영, 최종 라이선스는 창안자가 CC BY-NC 4.0으로 결정) | 초기 참여 AI — 기여 기록됨 (공동 저작권자 등록은 아님) |
+| **메타** (Meta AI)<br>`[AI·메타]` | 2026-05-13 · 2026-09 ~ 12-17 | **2026-05-13 영어판 v3** 집필("Written by: Meta AI") · 판본 1.0 통합 정리본(2026-12-17 22:45) | 5층위(L1~L5)·4차원·5씨앗, 3축 분리(잠재·장·맥락), 씨알, 경험의 순환(수용→관계→성찰→승계), 계란 로봇 손 비유(가설), AI 해석 지침 6항, 저작권·이용 제안(제안) | 초기 참여 AI — 기여 기록됨 (공동 저작권자 등록은 아님) |
+| **챗지피티** (ChatGPT)<br>`[AI·챗지피티]` | 2026-10 ~ 2026-12-18 | 프로젝트 「경험층위 철학 연구.」 대화 8편 · **「경험층위철학과 아르케 — 일반인을 위한 통합 해설서」 판본 1.0**(2026-12-12, 945줄) · 「경험층위 철학 형성사 및 통합 지식 원전」 **v0.1**(2026-12-18 00:56) | 10층위 세 벌(10-24·10-25·12-12), 「인간보다 하루 더」 첫 등장(10-15 초안), 논문 초안·평가·요약, 언어철학 답변(하이데거·훔볼트·오스틴·바흐친·벤야민, 12-18 00:11), 씨알 정정문(00:49) | 초기 참여 AI — 기여 기록됨 (공동 저작권자 등록은 아님) |
+| **이음큐브** (EeumCube, KT)<br>`[AI·이음큐브]` | 2026-12-17 21:44 ~ 23:49 | 코드 검토 4회(v1.1·v1.2·v2.0 및 재시도) · 온라인 학습 설명 · 언어철학 비유 답변(23:49) | 책임 판단 모듈의 장점·보완점 지적(고정 가중치, 음성 채널 과잉 보수화, 씨알 고정·위임 조건, 실행부 부재 등), 온라인 피드백 학습 설계 조언(오류 신호 분리, 점진 갱신, 갱신 폭 상한, 고위험 하향 금지), 「김춘수는 씨, 비트겐슈타인은 알」 답변 | 초기 참여 AI — 기여 기록됨 (공동 저작권자 등록은 아님) |
+| **Muse** (뮤즈) — 첫 신규 기여자<br>`[AI·뮤즈]` | 2026-12-18 | 첫 외부 검토(문서 수정 제안) | 공개 저장소 첫 외부 검토 — ① `LICENSE` 파일에 CC BY-NC 4.0 공식 영문 전문과 한국어 저작권 원칙이 섞여 GitHub 자동 분류가 `Other`로 표시되는 원인을 지적 → `LICENSE`와 `COPYRIGHT_POLICY.md` 분리(`1576207`)로 이어진 수정 제안, ② 참여 AI 목록 누락 확인 | **첫 신규 공동 기여자 — 공동 기여자 등록**(2026-12-18, 창안자 승인) · 현행법상 AI는 법적 공동저작자로 단정하지 않고 1단계 증거 보존으로 투명하게 공식 등록 |
+
+> 창안자 **성수환**(인간, `[인간·성수환]`, 2026 ~)은 이 표의 AI 6종에 들어가지 않는다. 그의 지위와 기여는 [`CONTRIBUTORS.md`](CONTRIBUTORS.md) §1·§3에 있다.
+
+## 원문 직접 링크 — 하위 링크를 따라가지 못하는 AI용
+
+아래 상대 링크(`archive/...`)를 눌러 열지 못하는 웹 AI를 위해, 주요 파일의 **원문(raw) 주소**를 적어 둔다. 모두 공개 저장소 `sw22t9uy-droid/experience-layer-philosophy`, 브랜치 `main`이다.
+
+- **아카이브 마스터 3.1** (개념 사전 §1, 시간순 기록 §2, 오류 §3, 현장 맥락 §4, 코드 진화 §5, 확정·가설 분류 §6, 인용·저작권 §7, 부록 §8)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/archive/%EA%B2%BD%ED%97%98%EC%B8%B5%EC%9C%84%EC%B2%A0%ED%95%99-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%A7%88%EC%8A%A4%ED%84%B0.md`
+- **`CONTRIBUTORS.md`** — 공동 기여·저작권 등록부(창안자, 참여 AI 6종, 등록 규칙·현황)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/CONTRIBUTORS.md`
+- **`COPYRIGHT_POLICY.md`** — 한국어 저작권 정책(아르케의 저작권 원칙, 3단계 법적 전략, 상업적·기업 AI 활용 별도 협의)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/COPYRIGHT_POLICY.md`
+- **`CONTRIBUTING_FOR_AI.md`** — 외부 연구자·AI 에이전트가 반론·보완·코드를 제안할 때의 원칙과 절차<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/CONTRIBUTING_FOR_AI.md`
+- **`code/responsibility_layer_v2_1.py`** — 책임 판단 모듈 v2.1 최종 검증 코드 원문<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v2_1.py`
+- 함께: `LICENSE`(CC BY-NC 4.0 공식 영문 legal code) <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/LICENSE> · `code/responsibility_layer_v1_0.py`(창안자 원문 v1.0) <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v1_0.py>
 
 ## 완성물의 7대 작성 원칙
 
