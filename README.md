@@ -4,7 +4,7 @@
 
 창안자: **성수환** (Sung Su-hwan) · 2026~
 라이선스: **[CC BY-NC 4.0](LICENSE)** — 비상업적 읽기·연구·교육·인용 허용. 상업적 이용·기업 AI 도입은 별도 협의.
-기록·정리: 피클(Pickle) · 함께한 AI: 제미나이(Gemini) · 메타(Meta AI) · 챗지피티(ChatGPT) · 이음큐브(EeumCube) ([CONTRIBUTORS.md](CONTRIBUTORS.md))
+기록·정리: 피클(Pickle) · 함께한 AI: 제미나이(Gemini) · 메타(Meta AI) · 챗지피티(ChatGPT) · 이음큐브(EeumCube) · 첫 신규 기여자: Muse(뮤즈, 2026-12-18) ([CONTRIBUTORS.md](CONTRIBUTORS.md))
 
 이 저장소는 완성된 학설의 선언이 아니라, **한 사람이 자기 생각을 세우고 고쳐 온 과정의 공개 아카이브**다. 오류와 미해결 질문, AI 채널 사이의 어긋남을 지우지 않고 함께 싣는다.
 
