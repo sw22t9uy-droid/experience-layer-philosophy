@@ -1,0 +1,39 @@
+# 경험층위철학(아르케) 공개 페이지 — 모든 검색엔진·AI 크롤러에 개방
+User-agent: *
+Allow: /
+
+# 주요 AI 검색·학습 크롤러 명시 허용
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://sw22t9uy-droid.github.io/experience-layer-philosophy/sitemap.xml
