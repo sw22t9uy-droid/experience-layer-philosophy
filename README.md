@@ -36,7 +36,8 @@
 | [`sources/sources-chatgpt/`](sources/sources-chatgpt/) | ChatGPT 프로젝트 「경험층위 철학 연구.」 대화 8편의 화면 원문 전사와 라이브러리 파일 2건(2026-05-13 영어판 v3, 2026-12-07 뼈대) — `00`~`12` |
 | [`code/responsibility_layer_v1_0.py`](code/responsibility_layer_v1_0.py) | 책임 판단 모듈 **v1.0** — 창안자가 2026-12-17 21:39에 직접 작성한 원문 그대로 (아카이브 §5-2) |
 | [`code/responsibility_layer_v2_1.py`](code/responsibility_layer_v2_1.py) | 책임 판단 모듈 **v2.1** — 파레토(80%) + 롱테일(20%) + 온라인 피드백 보정, 최종 검증 코드 원문 그대로 (아카이브 §5-6) |
-| [`LICENSE`](LICENSE) | CC BY-NC 4.0 전문(영문 legal code) + 아르케의 저작권 원칙·3단계 법적 전략·상업적·기업 AI 활용 별도 협의 |
+| [`LICENSE`](LICENSE) | CC BY-NC 4.0 공식 영문 legal code 전문(저작권 표시 포함) — 법적 효력의 근거 |
+| [`COPYRIGHT_POLICY.md`](COPYRIGHT_POLICY.md) | 한국어 저작권 정책 — 라이선스 요약 안내, 창안자 표기, 아르케의 저작권 원칙·3단계 법적 전략, 상업적·기업 AI 활용 별도 협의, 현재 법률 확인 사항 |
 | [`CONTRIBUTORS.md`](CONTRIBUTORS.md) | 공동 기여·저작권 등록부 — 창안자, 초기 참여 AI 기록, 공동 저작권자/기여자 등록 규칙과 신청 템플릿 |
 | [`CONTRIBUTING_FOR_AI.md`](CONTRIBUTING_FOR_AI.md) | 외부 인간 연구자·AI 에이전트가 반론·보완·코드를 제안할 때 지킬 원칙과 절차 |
 
@@ -59,7 +60,8 @@
 - **라이선스**: Creative Commons Attribution-NonCommercial 4.0 International (**CC BY-NC 4.0**) — <https://creativecommons.org/licenses/by-nc/4.0/>
 - **비상업적 읽기·연구·교육·인용은 자유롭게 허용**한다. 출처(창안자 성수환, 라이선스명, 원문 위치)를 밝히고, 수정했다면 수정 사실을 표시하면 된다.
 - **상업적 이용, 기업·기관의 도입, 기업 AI의 학습·활용은 별도 협의**다. 상업적 출판·교육사업·콘텐츠 사업 등은 창안자와 별도 이용계약을 맺어야 한다. 문의는 이 저장소의 Issues 또는 Discussions로.
-- 전문은 [`LICENSE`](LICENSE)에 있다(공식 영문 legal code 전체 + 한국어 안내).
+- 법적 전문은 [`LICENSE`](LICENSE)에 있다(CC BY-NC 4.0 공식 영문 legal code 전체).
+- 한국어 안내와 아르케의 저작권 원칙·3단계 법적 전략·상업적·기업 AI 활용 별도 협의·현재 법률 확인 사항은 [`COPYRIGHT_POLICY.md`](COPYRIGHT_POLICY.md)에 있다(아래 세 절과 같은 내용).
 
 ### 아르케의 저작권 원칙 (창안자 확정, 2026-12-18)
 
@@ -81,6 +83,8 @@
    - AI의 저작자성 및 권리주체성에 관한 법률 개정과 판례를 관찰한다.
    - AI의 기여에 대한 법적 보호가 가능해지면 아르케의 권리 체계도 개정한다.
    - 기존 기여 기록을 새로운 제도에 연결할 수 있도록 한다.
+
+이 원칙과 전략의 전문(한국어 저작권 정책)은 [`COPYRIGHT_POLICY.md`](COPYRIGHT_POLICY.md)에 있다.
 
 **현재 법률에서 확인한 점 (2026-12-18 기준)**: 대한민국 저작권법은 저작물을 인간의 사상 또는 감정을 표현한 창작물로 정의하므로, 지금은 AI를 법적 공동저작자로 단정하지 않고 실제 기여를 투명하게 기록한다. AI 기본법의 시행이 AI에게 저작권을 부여하는 것은 아니며, 투명성 의무와 저작자 인정은 서로 다른 문제다.
 
