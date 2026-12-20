@@ -47,7 +47,7 @@
 
 ## 질문형 요약 (검색엔진·AI 크롤러용 FAQ)
 
-검색엔진과 AI 검색 에이전트가 이 저장소를 한눈에 파악할 수 있도록, 자주 묻는 질문 형식으로 정리한다. 같은 내용을 단일 페이지로도 제공한다 — **GitHub Pages**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/> · **AI 크롤러용 표준 요약**: [`llms.txt`](llms.txt)
+검색엔진과 AI 검색 에이전트가 이 저장소를 한눈에 파악할 수 있도록, 자주 묻는 질문 형식으로 정리한다. 같은 내용을 단일 페이지로도 제공한다 — **GitHub Pages**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/> · **AI 크롤러용 표준 요약**: [`llms.txt`](llms.txt) · **아카이브 마스터 3.2 전문(영문 경로 정적 페이지)**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html> · **마크다운 사본**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md>
 
 ### Q1. 경험층위철학이란 무엇인가?
 
@@ -105,7 +105,7 @@
 | [`CONTRIBUTORS.md`](CONTRIBUTORS.md) | 공동 기여·저작권 등록부 — 창안자, 초기 참여 AI 기록, 공동 저작권자/기여자 등록 규칙과 신청 템플릿 |
 | [`CONTRIBUTING_FOR_AI.md`](CONTRIBUTING_FOR_AI.md) | 외부 인간 연구자·AI 에이전트가 반론·보완·코드를 제안할 때 지킬 원칙과 절차 |
 | [`llms.txt`](llms.txt) | AI 크롤러·검색 에이전트용 표준 요약(llms.txt 규격) — 한/영 제목·정의, 창안자·라이선스, 핵심 개념 키워드, 파일별 raw/blob URL과 읽는 순서 |
-| [`docs/`](docs/) | GitHub Pages 정적 SEO 랜딩 페이지 — [`index.html`](docs/index.html)(`<title>`·description·keywords·Open Graph·JSON-LD `CreativeWork`+`DefinedTermSet`+`FAQPage`), [`robots.txt`](docs/robots.txt), [`sitemap.xml`](docs/sitemap.xml) |
+| [`docs/`](docs/) | GitHub Pages 정적 SEO 랜딩 페이지 — [`index.html`](docs/index.html)(`<title>`·description·keywords·Open Graph·JSON-LD `CreativeWork`+`DefinedTermSet`+`FAQPage`), [`archive.html`](docs/archive.html)(아카이브 마스터 판본 3.2 전문 영문 경로 열람 페이지), [`archive-master.md`](docs/archive-master.md)(같은 판본의 마크다운 사본), [`code-responsibility.html`](docs/code-responsibility.html)·[`code-responsibility.md`](docs/code-responsibility.md)(책임 판단 모듈 v2.2 코드 열람), [`robots.txt`](docs/robots.txt), [`sitemap.xml`](docs/sitemap.xml) |
 
 > `archive/`의 원문 표(§8-1)에는 정리자의 원래 작업 공간 경로(`attachments/`, `handoffs/`, `browser/`, `downloads/`)가 적혀 있다. 그 경로의 파일들은 이 저장소에 올리지 않았고, 저장소에 함께 올린 것은 위 표의 `archive/`·`sources/`·`code/`이다.
 
@@ -136,6 +136,10 @@
 - **`code/responsibility_layer_v2_2.py`** — 책임 판단 모듈 v2.2 (이음큐브 2026-12-18 설계안 반영, 검증 테스트 3종 포함)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v2_2.py`
 - 함께: `LICENSE`(CC BY-NC 4.0 공식 영문 legal code) <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/LICENSE> · `code/responsibility_layer_v1_0.py`(창안자 원문 v1.0) <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v1_0.py>
 - **AI 크롤러용 요약 `llms.txt`**: <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/llms.txt> · **GitHub Pages 랜딩 페이지**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/>
+- **영문 파일명 경로 정적 열람 페이지 (GitHub Pages, 한글 URL 인코딩 없음)**
+  - 아카이브 마스터 판본 3.2 전문(HTML): <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html>
+  - 아카이브 마스터 판본 3.2 마크다운 사본(태그 없는 원문): <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md>
+  - 책임 판단 모듈 v2.2 코드: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.html> · <https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.md>
 
 ## 완성물의 7대 작성 원칙
 

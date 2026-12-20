@@ -7,6 +7,9 @@
 - 라이선스(License): CC BY-NC 4.0 (Attribution-NonCommercial 4.0 International) — 비상업적 읽기·연구·교육·인용 허용, 상업적 이용·기업 AI 활용은 별도 협의
 - 저장소: https://github.com/sw22t9uy-droid/experience-layer-philosophy (public, branch `main`)
 - 공개 페이지(GitHub Pages): https://sw22t9uy-droid.github.io/experience-layer-philosophy/
+- 아카이브 마스터 판본 3.2 전문(영문 경로 정적 열람 페이지): https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html
+- 아카이브 마스터 판본 3.2 마크다운 사본(태그 없는 원문): https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md
+- 책임 판단 모듈 v2.2 코드(영문 경로 정적 열람 페이지): https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.html · 마크다운 사본: https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.md
 - 최신 판본: 아카이브 마스터 **3.2** (2026-12-20, 보론 판), 기록 구간 2026-05-13 ~ 2026-12-20
 - 문서 성격: 완성된 학설의 선언이 아니라, 한 사람이 자기 생각을 세우고 고쳐 온 과정의 공개 아카이브. 오류와 미해결 질문, 다섯 AI 채널 사이의 어긋남을 지우지 않고 함께 싣는다.
 - 언어: 한국어(주), 영어(English abstract)
@@ -40,6 +43,8 @@
    - §6 확정·가설·비유·미해결 분류표
    - §7 인용·검증 안내 · §8 부록
    - §9 보론 — 철학하기란? 비어 있음과 자기 수용성의 윤리 (2026-12-20)
+   - 영문 경로 정적 열람 페이지(HTML): https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html
+   - 영문 경로 마크다운 사본(동일 판본 3.2): https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md
    - GitHub 페이지: https://github.com/sw22t9uy-droid/experience-layer-philosophy/blob/main/archive/%EA%B2%BD%ED%97%98%EC%B8%B5%EC%9C%84%EC%B2%A0%ED%95%99-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%A7%88%EC%8A%A4%ED%84%B0.md
 4. **[기존-철학-대조.md](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/sources/%EA%B8%B0%EC%A1%B4-%EC%B2%A0%ED%95%99-%EB%8C%80%EC%A1%B0.md)** — 현상학·과정철학·체계이론 등 기존 철학과의 대조.
    - GitHub 페이지: https://github.com/sw22t9uy-droid/experience-layer-philosophy/blob/main/sources/%EA%B8%B0%EC%A1%B4-%EC%B2%A0%ED%95%99-%EB%8C%80%EC%A1%B0.md
@@ -49,6 +54,7 @@
 ## 실행 코드·정책 문서 (Optional)
 
 - **[code/responsibility_layer_v2_2.py](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v2_2.py)** — 책임 판단 모듈 최신판 v2.2 (이음큐브 2026-12-18 설계안 반영, 검증 테스트 3종 포함, `python3` 실행 exit 0)
+  - 영문 경로 정적 열람 페이지: https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.html · 마크다운 사본: https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.md
 - **[code/responsibility_layer_v2_1.py](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v2_1.py)** — 책임 판단 모듈 v2.1 최종 검증 코드 (아카이브 §5-6 수록판)
 - **[code/responsibility_layer_v1_0.py](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v1_0.py)** — 창안자 성수환이 2026-12-17 21:39에 직접 작성한 원문 v1.0
 - **[LICENSE](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/LICENSE)** — CC BY-NC 4.0 공식 영문 legal code
