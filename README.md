@@ -47,7 +47,7 @@
 
 ## 질문형 요약 (검색엔진·AI 크롤러용 FAQ)
 
-검색엔진과 AI 검색 에이전트가 이 저장소를 한눈에 파악할 수 있도록, 자주 묻는 질문 형식으로 정리한다. 같은 내용을 단일 페이지로도 제공한다 — **GitHub Pages**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/> · **AI 크롤러용 표준 요약**: [`llms.txt`](llms.txt) · **아카이브 마스터 3.2 전문(영문 경로 정적 페이지)**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html> · **마크다운 사본**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md>
+검색엔진과 AI 검색 에이전트가 이 저장소를 한눈에 파악할 수 있도록, 자주 묻는 질문 형식으로 정리한다. 같은 내용을 단일 페이지로도 제공한다 — **GitHub Pages**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/> · **AI 크롤러용 표준 요약**: [`llms.txt`](llms.txt) · **아카이브 마스터 3.2 전문(영문 경로 정적 페이지)**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html> · **마크다운 사본**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md> · **분할 마크다운(3분할, 각 10만 바이트 이하)**: Part 1 <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md> · Part 2 <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md> · Part 3 <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md>
 
 ### Q1. 경험층위철학이란 무엇인가?
 
@@ -105,7 +105,7 @@
 | [`CONTRIBUTORS.md`](CONTRIBUTORS.md) | 공동 기여·저작권 등록부 — 창안자, 초기 참여 AI 기록, 공동 저작권자/기여자 등록 규칙과 신청 템플릿 |
 | [`CONTRIBUTING_FOR_AI.md`](CONTRIBUTING_FOR_AI.md) | 외부 인간 연구자·AI 에이전트가 반론·보완·코드를 제안할 때 지킬 원칙과 절차 |
 | [`llms.txt`](llms.txt) | AI 크롤러·검색 에이전트용 표준 요약(llms.txt 규격) — 한/영 제목·정의, 창안자·라이선스, 핵심 개념 키워드, 파일별 raw/blob URL과 읽는 순서 |
-| [`docs/`](docs/) | GitHub Pages 정적 SEO 랜딩 페이지 — [`index.html`](docs/index.html)(`<title>`·description·keywords·Open Graph·JSON-LD `CreativeWork`+`DefinedTermSet`+`FAQPage`), [`archive.html`](docs/archive.html)(아카이브 마스터 판본 3.2 전문 영문 경로 열람 페이지), [`archive-master.md`](docs/archive-master.md)(같은 판본의 마크다운 사본), [`code-responsibility.html`](docs/code-responsibility.html)·[`code-responsibility.md`](docs/code-responsibility.md)(책임 판단 모듈 v2.2 코드 열람), [`robots.txt`](docs/robots.txt), [`sitemap.xml`](docs/sitemap.xml) |
+| [`docs/`](docs/) | GitHub Pages 정적 SEO 랜딩 페이지 — [`index.html`](docs/index.html)(`<title>`·description·keywords·Open Graph·JSON-LD `CreativeWork`+`DefinedTermSet`+`FAQPage`), [`archive.html`](docs/archive.html)(아카이브 마스터 판본 3.2 전문 영문 경로 열람 페이지), [`archive-master.md`](docs/archive-master.md)(같은 판본의 마크다운 사본), [`archive-part1.md`](docs/archive-part1.md)·[`archive-part2.md`](docs/archive-part2.md)·[`archive-part3.md`](docs/archive-part3.md)(같은 판본을 절 경계에서 3개로 나눈 마크다운, 각 10만 바이트 이하, 원문 그대로), [`code-responsibility.html`](docs/code-responsibility.html)·[`code-responsibility.md`](docs/code-responsibility.md)(책임 판단 모듈 v2.2 코드 열람), [`robots.txt`](docs/robots.txt), [`sitemap.xml`](docs/sitemap.xml) |
 
 > `archive/`의 원문 표(§8-1)에는 정리자의 원래 작업 공간 경로(`attachments/`, `handoffs/`, `browser/`, `downloads/`)가 적혀 있다. 그 경로의 파일들은 이 저장소에 올리지 않았고, 저장소에 함께 올린 것은 위 표의 `archive/`·`sources/`·`code/`이다.
 
@@ -129,6 +129,7 @@
 아래 상대 링크(`archive/...`)를 눌러 열지 못하는 웹 AI를 위해, 주요 파일의 **원문(raw) 주소**를 적어 둔다. 모두 공개 저장소 `sw22t9uy-droid/experience-layer-philosophy`, 브랜치 `main`이다.
 
 - **아카이브 마스터 3.2** (개념 사전 §1, 시간순 기록 §2, 오류 §3, 현장 맥락 §4, 코드 진화 §5, 확정·가설 분류 §6, 인용·저작권 §7, 부록 §8, 보론 §9)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/archive/%EA%B2%BD%ED%97%98%EC%B8%B5%EC%9C%84%EC%B2%A0%ED%95%99-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%A7%88%EC%8A%A4%ED%84%B0.md`
+- **아카이브 마스터 3.2 분할 마크다운** (판본 3.2 원문을 절 경계에서 3개로 나눔, 원문 그대로)<br>Part 1 (§0–§1, §2-1~2-5) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md` · Part 2 (§2-6~2-14, §3) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md` · Part 3 (§4–§9) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md`
 - **`CONTRIBUTORS.md`** — 공동 기여·저작권 등록부(창안자, 참여 AI 6종, 등록 규칙·현황)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/CONTRIBUTORS.md`
 - **`COPYRIGHT_POLICY.md`** — 한국어 저작권 정책(아르케의 저작권 원칙, 3단계 법적 전략, 상업적·기업 AI 활용 별도 협의)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/COPYRIGHT_POLICY.md`
 - **`CONTRIBUTING_FOR_AI.md`** — 외부 연구자·AI 에이전트가 반론·보완·코드를 제안할 때의 원칙과 절차<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/CONTRIBUTING_FOR_AI.md`
@@ -139,6 +140,7 @@
 - **영문 파일명 경로 정적 열람 페이지 (GitHub Pages, 한글 URL 인코딩 없음)**
   - 아카이브 마스터 판본 3.2 전문(HTML): <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html>
   - 아카이브 마스터 판본 3.2 마크다운 사본(태그 없는 원문): <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md>
+  - 아카이브 마스터 판본 3.2 분할 마크다운(각 10만 바이트 이하, 원문을 절 경계에서 나눈 것): Part 1 (§0–§1, §2-1~2-5) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md> · Part 2 (§2-6~2-14, §3) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md> · Part 3 (§4–§9) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md>
   - 책임 판단 모듈 v2.2 코드: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.html> · <https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.md>
 
 ## 완성물의 7대 작성 원칙
