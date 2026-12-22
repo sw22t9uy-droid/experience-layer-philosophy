@@ -36,6 +36,7 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
 
 - `git show v3.3 --stat`으로 태그가 가리키는 커밋을 확인할 수 있다. Git 태그 `v3.3`은 판본 3.3 확정 커밋(`753bcb79e50aeb7bb5b8f6f933453c25fb53d2db`) 위에 이 `PROVENANCE.md`와 `llms.txt`의 검증 기준을 더한 커밋을 가리킨다.
 - Git 태그 `v3.4`는 판본 3.4 확정 커밋(`7d46993e2170d398a3faf584a39e277f88b66d24`) 위에 이 `PROVENANCE.md`의 판본 3.4 항목을 더한 커밋을 가리킨다. 판본 3.4를 검증할 때는 위 예시의 `v3.3`을 `v3.4`로 바꿔 실행한다.
+- Git 태그 `v3.4.1`은 판본 3.4.1 확정 커밋(`440cb9dbf55349dd7d00a5ad22af437d602a640a`) 위에 이 `PROVENANCE.md`의 판본 3.4.1 항목을 더한 커밋을 가리킨다. 판본 3.4.1을 검증할 때는 위 예시의 `v3.3`을 `v3.4.1`로 바꿔 실행한다.
 - 위 `sha256sum` 출력이 아래 판본 항목의 파일별 SHA-256과 모두 같으면, 그 판본의 원본 파일을 그대로 받은 것이다.
 - 편집기에서 줄바꿈이 바뀌지 않도록, 해시는 저장소 원본 커밋을 그대로 체크아웃해 계산한다.
 
@@ -78,3 +79,23 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
   - code/responsibility_layer_v2_2.py: 43ace0abfd9ae969ddf054b47fe7d720e0a1bfae4a3e9fe0f086ec3e27c1ab4e
 - 이 판본에서 바뀐 것: §11 보론 Ⅲ 「인간보다 하루 더」 핵심 원칙(성수환 사유·구술·방향·최종 채택 / AI·제미나이 문안 정리, 21:06 추가 구술은 성수환 직접 작성) + §12 `[AI·클로드]` 검토·본문 뼈대 제안(제안·창안자 미채택) + §2-17(2026-12-22 저녁~밤 기록), `sources/` 원문 2건(`2026-12-22-인간보다-하루-더-핵심원칙.md`, `2026-12-22-claude-검토-및-본문뼈대.md`), 5분할(`archive-part1~5.md`, 각 100,000바이트 이하), README·CONTRIBUTORS·llms.txt·docs 갱신.
 - 외부 보관 주소: Internet Archive Wayback Machine — `archive.html` 저장본 https://web.archive.org/web/20261222121750/https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html (2026-12-22 21:17 KST 저장 확인) · `index.html` 저장본 https://web.archive.org/web/20261222121830/https://sw22t9uy-droid.github.io/experience-layer-philosophy/index.html (2026-12-22 21:18 KST 저장 확인). 루트(`/`)와 GitHub 저장소 페이지는 같은 날 20:35 KST 저장본(판본 3.3 시점)이 반환되어 판본 3.4 신규 저장은 `미확인`이다.
+
+---
+
+## 판본 3.4.1 (2026-12-22 밤 보완 — 정합성 수정 및 경고=비조력·자기 수용성 후속 대화)
+
+- 창안자: 성수환 (Sung Su-hwan)
+- 기록 구간: 2026-05-13 ~ 2026-12-22 21:16 KST (보완 반영: 2026-12-22 밤)
+- 공개 주소: https://github.com/sw22t9uy-droid/experience-layer-philosophy
+- 읽기 주소: https://sw22t9uy-droid.github.io/experience-layer-philosophy/
+- 라이선스: CC BY-NC 4.0 — 상업적 이용, 기업·기관 도입, 기업 AI 학습·활용은 별도 협의
+- 판본 확정 Git 커밋 해시: 440cb9dbf55349dd7d00a5ad22af437d602a640a
+- Git 태그: v3.4.1
+- 파일별 SHA-256 (원본 파일 기준):
+  - archive/경험층위철학-아카이브-마스터.md: 79990238951aa26a13ff1a3f5ee829851bc2d8e86b14de389cc9de00fa5f1d4f
+  - README.md: 9233143066186a0b46e31671b062a2e4d535069269ea2876c66b362b6181128d
+  - LICENSE: 145bca67bb8a396dc66c5a83feb9924ff0a327575c3c39e4e953a2a534ba7823
+  - COPYRIGHT_POLICY.md: 32f9c07d03a858ea019c05dcdd5131bf2e3e7cf551382c07cee02470ad12088b
+  - code/responsibility_layer_v2_2.py: 43ace0abfd9ae969ddf054b47fe7d720e0a1bfae4a3e9fe0f086ec3e27c1ab4e
+- 이 판본에서 바뀐 것: **3.4의 정합성 수정 + 2026-12-22 21:12~21:16 KST 후속 대화.** ① Muse(외부 검토)가 짚은 5가지 — 참여 AI 표(`README.md`·`CONTRIBUTORS.md`·아카이브 §8-5)의 Muse 행에 2026-12-22 `PROVENANCE.md` 출처 증거 기록 제안 및 저장소 검증(해시·인코딩·정합성 점검)을 이어 적음, 모델 번호 표기 문장을 "원문 기록에 모델 번호가 명시된 경우(예: Claude Sonnet 5.6)만 적고, 대화 기록에 없는 모델은 생략한다"로 통일, English abstract와 한 문장 정의에 보론 Ⅲ의 확정 뜻(물리적 시간이 아니라 눈높이와 태도 — 단절되지 않을 딱 하루만큼의 시야와 인내, 시간의 쌓임)을 함께 명시(원래 명제 표현은 역사적 기록으로 보존), "외부 해석이 해소된다"를 "창안자의 본래 뜻이 '눈높이와 태도'로 확정·명시됐다"로 낮춤, 인용 안내의 v2.1 혼선을 "초기 개념·검증의 기준점은 §1과 §5-6(v2.1), 최신 코드 구현은 `code/responsibility_layer_v2_2.py`(§5-1, 2026-12-22 빈 문자열 차단 패치 포함)"으로 정리. ② §11-4 후속 대화 — 경고=비조력·스스로 거부·자기 수용성 **실증 후보 사례(제안·미해결)**( `[인간·성수환]` 원문 보존, `[AI·클로드]` 2번 원칙 문안·21:16 답은 제안(창안자 미채택), `[AI·뮤즈 제안/검토]` 열린 과제: 경고와 조력의 경계·타인에게 닿는 악행에서 선택 반환 범위). ③ §2-17-4, §6-1·§6-2·§6-5(33·34), §7-1~§7-3, §8-1~§8-5, `sources/` 원문 1건(`2026-12-22-경고-비조력-자기수용성-후속대화.md`), 5분할(`archive-part1~5.md`, 각 100,000바이트 이하)·`docs/`·`llms.txt`·`README.md`·`CONTRIBUTORS.md` 갱신.
+- 외부 보관 주소: Internet Archive Wayback Machine — 2026-12-22 21:37 KST에 `archive.html`·루트(`/`) 저장(Save Page Now)을 요청했으나 기존 저장본(2026-12-22 21:17·20:35 KST, 판본 3.4/3.3 시점)으로 돌아갔다. 판본 3.4.1의 신규 Wayback 저장은 `미확인`이다(위 3.4 항목의 저장본은 판본 3.4 시점이다).
