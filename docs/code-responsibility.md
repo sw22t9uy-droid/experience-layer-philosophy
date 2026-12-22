@@ -1,7 +1,7 @@
 # responsibility_layer_v2_2.py — 책임 판단 모듈 v2.2 (열람용 사본)
 
 > 영문 경로 정적 사본. 원본: `code/responsibility_layer_v2_2.py` (https://github.com/sw22t9uy-droid/experience-layer-philosophy/blob/main/code/responsibility_layer_v2_2.py). 코드 내용은 원본과 같다.
-> 경험층위철학(아르케) 아카이브 마스터 판본 3.2 §5 코드 진화의 최신판(2026-12-18, `[AI·이음큐브]` 설계안 반영 → `[AI·피클]` 구현).
+> 경험층위철학(아르케) 아카이브 마스터 판본 3.3 §5 코드 진화의 최신판(2026-12-18, `[AI·이음큐브]` 설계안 반영 → `[AI·피클]` 구현).
 > 검증된 프로토타입(v1.0~v2.2)이며 어떤 서비스에도 배포된 적 없고 보안 인증을 받은 제품이 아니다.
 > 열람용 HTML: https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.html · 아카이브 전문: https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html
 

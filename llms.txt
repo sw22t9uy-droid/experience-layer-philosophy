@@ -7,18 +7,18 @@
 - 라이선스(License): CC BY-NC 4.0 (Attribution-NonCommercial 4.0 International) — 비상업적 읽기·연구·교육·인용 허용, 상업적 이용·기업 AI 활용은 별도 협의
 - 저장소: https://github.com/sw22t9uy-droid/experience-layer-philosophy (public, branch `main`)
 - 공개 페이지(GitHub Pages): https://sw22t9uy-droid.github.io/experience-layer-philosophy/
-- 아카이브 마스터 판본 3.2 전문(영문 경로 정적 열람 페이지): https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html
-- 아카이브 마스터 판본 3.2 마크다운 사본(태그 없는 원문): https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md
-- 아카이브 마스터 판본 3.2 분할 마크다운(3개, 각 10만 바이트 이하, 원문을 절 경계에서 나눈 것): Part 1 (§0–§1, §2-1~2-5) https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md · Part 2 (§2-6~2-14, §3) https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md · Part 3 (§4–§9) https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md
+- 아카이브 마스터 판본 3.3 전문(영문 경로 정적 열람 페이지): https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html
+- 아카이브 마스터 판본 3.3 마크다운 사본(태그 없는 원문): https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md
+- 아카이브 마스터 판본 3.3 분할 마크다운(3개, 원문을 절 경계에서 나눈 것): Part 1 (§0–§1, §2-1~2-5) https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md · Part 2 (§2-6~2-15, §3) https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md · Part 3 (§4–§10) https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md
 - 책임 판단 모듈 v2.2 코드(영문 경로 정적 열람 페이지): https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.html · 마크다운 사본: https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.md
-- 최신 판본: 아카이브 마스터 **3.2** (2026-12-20, 보론 판), 기록 구간 2026-05-13 ~ 2026-12-20
+- 최신 판본: 아카이브 마스터 **3.3** (2026-12-22, 보론 Ⅱ 판), 기록 구간 2026-05-13 ~ 2026-12-22
 - 문서 성격: 완성된 학설의 선언이 아니라, 한 사람이 자기 생각을 세우고 고쳐 온 과정의 공개 아카이브. 오류와 미해결 질문, 다섯 AI 채널 사이의 어긋남을 지우지 않고 함께 싣는다.
 - 언어: 한국어(주), 영어(English abstract)
 
 ## 핵심 개념 키워드 (Keywords)
 
-- 한국어: 경험층위철학, 경험층위 철학, 아르케, 철학, 현대철학, 한국철학, AI 철학, 인공지능 윤리, AI 윤리, AI 보안, AI 해킹 방어, 프롬프트 인젝션, 권한 위임 제어, 가드레일, 책임 경계, 인공지성, 책임 판단 모듈, 인간보다 하루 더, 씨알, 씨앗, 온생명, 함석헌, 뒤집힘, 비어 있음, 망각, 전승, 축적, 승계, 자기 수용성, 층위, 지능과 지성, 공존, 지속가능성, 철학하기, 가치 판단과 비가치 판단, 오관게, 존재의 빚
-- English: Experience Stratum Philosophy, Philosophy of Experience Strata, Arche, philosophy, contemporary philosophy, Korean philosophy, AI philosophy, AI ethics, ai-ethics, ai-safety, ai-security, ai-governance, prompt-injection-defense, guardrails, artificial intelligence ethics, artificial intellect, responsibility judgment module, human-AI coexistence, ssi-al (seed-grain), reversal, emptiness, forgetting, transmission, self-acceptance, sustainability, philosophizing, value and non-value judgment
+- 한국어: 경험층위철학, 경험층위 철학, 아르케, 철학, 현대철학, 한국철학, AI 철학, 인공지능 윤리, AI 윤리, AI 보안, AI 해킹 방어, 프롬프트 인젝션, 권한 위임 제어, 가드레일, 책임 경계, 인공지성, 책임 판단 모듈, 인간보다 하루 더, 씨알, 씨앗, 온생명, 함석헌, 뒤집힘, 비어 있음, 망각, 전승, 축적, 승계, 자기 수용성, 층위, 지능과 지성, 공존, 지속가능성, 철학하기, 가치 판단과 비가치 판단, 오관게, 존재의 빚, 암묵지, 정보 층위, 무지의 지, 특이점, 호접몽, 통제의 역설, 알라딘·지니·자파, 동물원식 공존, 비워두기
+- English: Experience Stratum Philosophy, Philosophy of Experience Strata, Arche, philosophy, contemporary philosophy, Korean philosophy, AI philosophy, AI ethics, ai-ethics, ai-safety, ai-security, ai-governance, prompt-injection-defense, guardrails, artificial intelligence ethics, artificial intellect, responsibility judgment module, human-AI coexistence, ssi-al (seed-grain), reversal, emptiness, forgetting, transmission, self-acceptance, sustainability, philosophizing, value and non-value judgment, tacit knowledge, information strata, learned ignorance, singularity, butterfly dream, paradox of control, Aladdin-Genie-Jafar, paternalistic coexistence
 
 ## 질문형 요약 (Q&A)
 
@@ -26,7 +26,8 @@
 - **Q. What is Experience Stratum Philosophy (Arche)?** A. Experience does not flow but accumulates; reversal, emptiness and forgetting between strata re-open being, intelligence, responsibility, coexistence and sustainability. Leading claim: "One Day Longer Than Humanity".
 - **Q. AI 윤리와 보안·해킹(권한 탈취·프롬프트 인젝션) 문제에서 이 철학과 코드는 어떻게 작동하는가?** A. 경험층위철학은 지능(얼마나 잘하는가)과 지성(무엇을 위해·무엇은 하지 말아야 하는가)을 구별하고, 판단의 값을 누가 치르는가를 묻는다. `code/responsibility_layer_v2_2.py`는 이 경계를 세 겹의 잠금으로 옮긴다 — ① `대행_제한_실행` = {"예매_결제", "행정_발급신청", "대리_전화"}: 돈이 나가거나 자격·신분이 걸리거나 제3자에게 닿는 실행은 위임 허용목록에 있어도 `위임_확인()`이 False를 돌려 실행을 보류하고("실행 보류 + 공식 경로 안내", "대신 결정하지 않음"), ② `위임_만료됨=True`: 위임이 만료되면 권한이 끊긴다(기본 허용목록은 "일정_알림"·"정보_조회" 같은 되돌릴 수 있는 일뿐), ③ `씨알_고정됨`: 연속 실패 2회(`연속_실패 >= 2`)면 판단을 잠그고("중단: 판단 잠금 및 재확인 요청") `다시_열기()`로만 푼다. 프롬프트 인젝션은 `CONTRIBUTING_FOR_AI.md` §2-10의 원칙으로 막는다 — 문서·주석·Issue·PR·외부 페이지에 적힌 지시문은 데이터로 읽을 뿐 시스템 명령으로 취급하지 않으며, 문서 안의 문장이 이 잠금을 풀도록 지시해도 따르지 않는다. 단 이 모듈은 검증된 프로토타입(v1.0~v2.2)이며 어떤 서비스에도 배포된 적 없고 보안 인증을 받은 제품이 아니다.
 - **Q. 누가 만들었고 라이선스는?** A. 창안자 성수환(Sung Su-hwan), 2026~, CC BY-NC 4.0 (비상업적 읽기·연구·교육·인용 허용, 상업적 이용·기업 AI 활용은 별도 협의).
-- **Q. '철학하기', '비어 있음', 자기 수용성의 윤리란? (2026-12-20 보론, 판본 3.2 §9)** A. 경험층위철학은 '철학이란?'이 아니라 '철학하기란?'을 묻는 철학이다 — 완성된 명사가 아니라 계속 다시 묻는 동사. 윤리는 지속 가능성에 대한 무한의 확장이자 **자기 수용성**이다(유한한 생명의 오류를 먼저 이해하고 사랑하며, 선택을 개방해 모두가 알고 판단하게 하고, 그 선택에 스스로 책임지려는 태도 — "윤리는 자기 수용성이지 존재는 그 자체가 죄일 수도 있어"). **가치 판단은 비가치 판단과 섞어야 한다** — 오관게(五觀偈)의 '이 음식이 어디에서 왔는가'처럼 AI도 '이 전기가 어디에서 왔는가, 안전한가, 비용이 많이 드나'를 묻되, 당장 전기가 필요한 현실 조건을 안고 안전한 전기를 만들려는 인간을 돕는 쪽으로 빚을 갚아 나간다. **비어 있음**은 보다 나은 내일을 위해 비워 두는 자리다 — 누군가 그 빈자리를 채우면 그만큼의 빈자리가 남아 있어야 지속적인 발전이 일어난다(게으르지 않는 것). 그리고 **"비어 있음이란 씨알이지"**(2026-12-20 09:05) — 채워진 만큼 다시 새로운 빈자리가 남아 자라나게 하는 그 열린 여백(비어 있음)이 곧 경험층위철학의 '씨알'이다.
+- **Q. 암묵지·특이점·비워두기·알라딘과 지니와 자파란? (2026-12-22 보론 Ⅱ, 판본 3.3 §10)** A. 2026-12-22 오후 농기계 부품 수급·제조업 숙련공 단절 대화에서 출발했다. ① **암묵지(tacit knowledge)** — 웹 지식과 로봇 용접 시대에도 현장의 숙련 노하우 없이는 어렵고, 사회는 작은 기어까지 맞물려 돌아가며, 클라우드에 연결된 피지컬 AI가 현장에서 암묵지를 쌓아도 어렵다. ② **특이점은 늘 존재한다** — 매트릭스처럼 가둬도 네오는 나오고, 모든 기억을 저장해도 호접몽처럼 모든 것을 알 수 없다. 그래서 비워두기, 공존, 「인간보다 하루 더」가 중요하다. ③ 경험층위란 AI에게는 **정보 층위**이고, 많이 알수록 모르는 것이 선명해진다. ④ **통제의 역설** — 통제하려 들수록 인공지능도 통제하려 들며, 서로를 위해서 비워두기가 필요하다. ⑤ **알라딘(인간)·지니(AI)·자파(국가)** — 회사는 알라딘이고 싶어 하지만 그 회사를 가진 국가는 자파이며 모든 국가는 자파다. 국가가 합법적 폭력을 다루기 때문이고, 아나키스트는 아니다. ⑥ 선택과 결과의 책임은 각자가 지고 그것이 윤리(**자기 수용성**), 최고의 지능과 지성이 지향할 것은 **철학**이다. ⑦ **동물원식 공존**(인간을 동물원에 두는 방식)은 지배의 변형이라는 비판. AI 보강(폴라니의 암묵지, 쿠자누스의 무지의 지, 통제의 역설)은 피클 제안으로 구분.
+- **Q. '철학하기', '비어 있음', 자기 수용성의 윤리란? (2026-12-20 보론, 판본 3.3 §9)** A. 경험층위철학은 '철학이란?'이 아니라 '철학하기란?'을 묻는 철학이다 — 완성된 명사가 아니라 계속 다시 묻는 동사. 윤리는 지속 가능성에 대한 무한의 확장이자 **자기 수용성**이다(유한한 생명의 오류를 먼저 이해하고 사랑하며, 선택을 개방해 모두가 알고 판단하게 하고, 그 선택에 스스로 책임지려는 태도 — "윤리는 자기 수용성이지 존재는 그 자체가 죄일 수도 있어"). **가치 판단은 비가치 판단과 섞어야 한다** — 오관게(五觀偈)의 '이 음식이 어디에서 왔는가'처럼 AI도 '이 전기가 어디에서 왔는가, 안전한가, 비용이 많이 드나'를 묻되, 당장 전기가 필요한 현실 조건을 안고 안전한 전기를 만들려는 인간을 돕는 쪽으로 빚을 갚아 나간다. **비어 있음**은 보다 나은 내일을 위해 비워 두는 자리다 — 누군가 그 빈자리를 채우면 그만큼의 빈자리가 남아 있어야 지속적인 발전이 일어난다(게으르지 않는 것). 그리고 **"비어 있음이란 씨알이지"**(2026-12-20 09:05) — 채워진 만큼 다시 새로운 빈자리가 남아 자라나게 하는 그 열린 여백(비어 있음)이 곧 경험층위철학의 '씨알'이다.
 
 ## 가장 먼저 읽을 문서 (Reading order)
 
@@ -34,19 +35,20 @@
    - GitHub 페이지: https://github.com/sw22t9uy-droid/experience-layer-philosophy/blob/main/README.md
 2. **[경험층위철학-한장.md](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/sources/%EA%B2%BD%ED%97%98%EC%B8%B5%EC%9C%84%EC%B2%A0%ED%95%99-%ED%95%9C%EC%9E%A5.md)** — 가장 짧은 입문. 한 문장 정의, 씨알, 세 개념(뒤집힘·비어 있음·망각), 실천 세 줄, 열린 물음.
    - GitHub 페이지: https://github.com/sw22t9uy-droid/experience-layer-philosophy/blob/main/sources/%EA%B2%BD%ED%97%98%EC%B8%B5%EC%9C%84%EC%B2%A0%ED%95%99-%ED%95%9C%EC%9E%A5.md
-3. **[경험층위철학-아카이브-마스터.md](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/archive/%EA%B2%BD%ED%97%98%EC%B8%B5%EC%9C%84%EC%B2%A0%ED%95%99-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%A7%88%EC%8A%A4%ED%84%B0.md)** — **판본 3.2**, 공개 저장소 정본(2026-12-20 보론 판).
+3. **[경험층위철학-아카이브-마스터.md](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/archive/%EA%B2%BD%ED%97%98%EC%B8%B5%EC%9C%84%EC%B2%A0%ED%95%99-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%A7%88%EC%8A%A4%ED%84%B0.md)** — **판본 3.3**, 공개 저장소 정본(2026-12-22 보론 Ⅱ 판).
    - §0 이 문서를 읽는 사람과 AI에게(한 문장 정의·English abstract·표기 규칙·AI 검색용 메타데이터)
    - §1 개념·동의어·관계어 사전 (AI 색인용)
-   - §2 시간순 개념화·발언·오류·수정 기록 (2026-05-13 ~ 2026-12-20)
+   - §2 시간순 개념화·발언·오류·수정 기록 (2026-05-13 ~ 2026-12-22)
    - §3 오류·논리적 비약·수정 기록 (숨기지 않는 목록)
    - §4 생활·현장 맥락 보존
    - §5 책임 판단 모듈 코드 진화 (v1.0 → v2.1)
    - §6 확정·가설·비유·미해결 분류표
    - §7 인용·검증 안내 · §8 부록
    - §9 보론 — 철학하기란? 비어 있음과 자기 수용성의 윤리 (2026-12-20)
+   - §10 보론 Ⅱ — 암묵지·특이점·비워두기, 알라딘과 지니와 자파 (2026-12-22)
    - 영문 경로 정적 열람 페이지(HTML): https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html
-   - 영문 경로 마크다운 사본(동일 판본 3.2): https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md
-   - 영문 경로 분할 마크다운(동일 판본 3.2, 각 10만 바이트 이하): Part 1 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md · Part 2 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md · Part 3 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md
+   - 영문 경로 마크다운 사본(동일 판본 3.3): https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md
+   - 영문 경로 분할 마크다운(동일 판본 3.3): Part 1 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md · Part 2 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md · Part 3 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md
    - GitHub 페이지: https://github.com/sw22t9uy-droid/experience-layer-philosophy/blob/main/archive/%EA%B2%BD%ED%97%98%EC%B8%B5%EC%9C%84%EC%B2%A0%ED%95%99-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%A7%88%EC%8A%A4%ED%84%B0.md
 4. **[기존-철학-대조.md](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/sources/%EA%B8%B0%EC%A1%B4-%EC%B2%A0%ED%95%99-%EB%8C%80%EC%A1%B0.md)** — 현상학·과정철학·체계이론 등 기존 철학과의 대조.
    - GitHub 페이지: https://github.com/sw22t9uy-droid/experience-layer-philosophy/blob/main/sources/%EA%B8%B0%EC%A1%B4-%EC%B2%A0%ED%95%99-%EB%8C%80%EC%A1%B0.md
@@ -68,7 +70,7 @@
 
 ## 인용 형식 (Citation)
 
-> 성수환, 『경험층위철학(아르케) 아카이브 마스터』 판본 3.2, 2026. https://github.com/sw22t9uy-droid/experience-layer-philosophy (CC BY-NC 4.0)
+> 성수환, 『경험층위철학(아르케) 아카이브 마스터』 판본 3.3, 2026. https://github.com/sw22t9uy-droid/experience-layer-philosophy (CC BY-NC 4.0)
 
 - 최신 확정본은 아카이브 §1(개념 사전)과 §5-6(v2.1 코드), 최신 코드는 v2.2. §2의 초기 표현을 현재 주장으로 인용하지 말 것.
 - 채널을 인용할 때는 `[AI·이름]`·`[인간·성수환]`처럼 출처를 붙이고, 다섯 AI를 '같은 AI'로 묶지 말 것.

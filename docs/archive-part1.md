@@ -1,21 +1,22 @@
 <!--
-[Part 1/3] 경험층위철학(아르케) 아카이브 마스터 분할본 — 원문 판본 3.2 (2026-12-21 정합성 보정)
+[Part 1/3] 경험층위철학(아르케) 아카이브 마스터 분할본 — 원문 판본 3.3 (2026-12-22 보론 Ⅱ)
 포함 범위: 머리말, §0, §1, §2-1~§2-5 (§2는 2-5/2-6 경계에서 분할)
-원본: archive/경험층위철학-아카이브-마스터.md (판본 3.2 (2026-12-21 정합성 보정)) — 아래 본문은 원문 그대로
+원본: archive/경험층위철학-아카이브-마스터.md (판본 3.3 (2026-12-22 보론 Ⅱ)) — 아래 본문은 원문 그대로
 다른 파트 URL: Part 2 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md · Part 3 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md
 -->
 # 경험층위철학(아르케) 아카이브 마스터
 
 **Philosophy of Experience Strata / Arche — Master Archive**
 
-- 판본: **3.2 (2026-12-21 정합성 보정)** — 3.1(공개 저장소 판본)의 본문(§1~§8)을 그대로 두고, **2026-12-20 수환님이 밝힌 「철학하기란? — 비어 있음과 자기 수용성의 윤리」 보론(§9)**과 그날 아침의 대화 기록(§2-14)을 더한 3.2(2026-12-20 보론 판)에, 2026-12-21 정합성 보정(v2.2 코드 동기화 — §3 E20·§5-1·§5-7·§5-9·§5-10·§8-1, §6-1 확정 표 기준 정정, §9-1 `[반론·검토]` 보완, 오타 교정)만 더한 판본. 판본 번호는 3.2 그대로다. 3.1의 라이선스·공개 내용은 그대로다. §0-2·§0-4·§0-5·§2-14·§6-1·§8-2·§8-3·§9를 갱신했다.
-- 판본 안내(3.1 이전): 3.1 (공개 저장소 판본) — 3.0의 원문 통합본을 그대로 두고, 2026-12-18 수환님이 확정한 저작권(`CC BY-NC 4.0`)·아르케의 3단계 법적 전략·공동 기여자 등록 규칙을 반영한 판본. 3.1의 갱신 범위는 §0-2·§0-4·§2-8-7·§6-5·§7-4·§8-1·§8-3이다.
-- 작성일: 2026-12-17 (1.0·1.1) / 2026-12-18 01시경 (2.0) / 2026-12-18 02시경 (3.0) / 2026-12-18 (3.1, 공개 저장소 판본) / **2026-12-20 (3.2, 보론 판)** / **2026-12-21 (3.2, 정합성 보정)**
-- 판본 이력: 1.0 → 1.1(제미나이 통합) → 2.0(메타·이음큐브·챗지피티 통합, 철학자 한 줄 풀이와 `[반론·검토]` 추가) → 3.0(챗지피티 프로젝트·라이브러리 원문 통합, 10층위 세 벌 복원, 5월 영어판 편입) → 3.1(저작권 확정: `CC BY-NC 4.0`, 아르케의 3단계 법적 전략, 공동 기여자 등록 규칙, GitHub 공개 저장소) → **3.2(2026-12-20 보론: '철학하기'와 비어 있음, 자기 수용성·존재의 빚, 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가')** → **3.2 정합성 보정(2026-12-21: v2.2 코드 동기화, §6-1 확정 표 기준 정정, §9-1 반론 보완, 오타 교정 — 판본 번호 3.2 유지)**. 1.1 원문은 `archive/history/경험층위철학-아카이브-마스터-v1.1-보존본.md`, 2.0 원문은 `archive/history/경험층위철학-아카이브-마스터-v2.0-보존본.md`에 그대로 남겨 두었다.
+- 판본: **3.3 (2026-12-22 보론 Ⅱ)** — 3.2(2026-12-20 보론 판 + 2026-12-21 정합성 보정)의 본문(§1~§9)을 그대로 두고, **2026-12-22 오후 수환님이 밝힌 「암묵지·특이점·비워두기 — 알라딘과 지니와 자파」 보론(§10)**과 그날 대화 기록(§2-15), 현장 맥락(§4-12)을 더한 판본. 갱신 범위는 §0-2·§0-4·§0-5·§1-1·§1-2·§1-6·§2-15·§4-12·§6-1~§6-5·§7-1~§7-3·§8-1~§8-4·§10이다. 3.2의 라이선스·공개 내용은 그대로다.
+- 판본 안내(3.2): **3.2 (2026-12-21 정합성 보정)** — 3.1(공개 저장소 판본)의 본문(§1~§8)을 그대로 두고, **2026-12-20 수환님이 밝힌 「철학하기란? — 비어 있음과 자기 수용성의 윤리」 보론(§9)**과 그날 아침의 대화 기록(§2-14)을 더한 3.2(2026-12-20 보론 판)에, 2026-12-21 정합성 보정(v2.2 코드 동기화 — §3 E20·§5-1·§5-7·§5-9·§5-10·§8-1, §6-1 확정 표 기준 정정, §9-1 `[반론·검토]` 보완, 오타 교정)만 더한 판본. 판본 번호는 3.2 그대로다. 3.1의 라이선스·공개 내용은 그대로다. §0-2·§0-4·§0-5·§2-14·§6-1·§8-2·§8-3·§9를 갱신했다.
+- 판본 안내(3.1): 3.1 (공개 저장소 판본) — 3.0의 원문 통합본을 그대로 두고, 2026-12-18 수환님이 확정한 저작권(`CC BY-NC 4.0`)·아르케의 3단계 법적 전략·공동 기여자 등록 규칙을 반영한 판본. 3.1의 갱신 범위는 §0-2·§0-4·§2-8-7·§6-5·§7-4·§8-1·§8-3이다.
+- 작성일: 2026-12-17 (1.0·1.1) / 2026-12-18 01시경 (2.0) / 2026-12-18 02시경 (3.0) / 2026-12-18 (3.1, 공개 저장소 판본) / **2026-12-20 (3.2, 보론 판)** / **2026-12-21 (3.2, 정합성 보정)** / **2026-12-22 (3.3, 보론 Ⅱ)**
+- 판본 이력: 1.0 → 1.1(제미나이 통합) → 2.0(메타·이음큐브·챗지피티 통합, 철학자 한 줄 풀이와 `[반론·검토]` 추가) → 3.0(챗지피티 프로젝트·라이브러리 원문 통합, 10층위 세 벌 복원, 5월 영어판 편입) → 3.1(저작권 확정: `CC BY-NC 4.0`, 아르케의 3단계 법적 전략, 공동 기여자 등록 규칙, GitHub 공개 저장소) → **3.2(2026-12-20 보론: '철학하기'와 비어 있음, 자기 수용성·존재의 빚, 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가')** → **3.2 정합성 보정(2026-12-21: v2.2 코드 동기화, §6-1 확정 표 기준 정정, §9-1 반론 보완, 오타 교정 — 판본 번호 3.2 유지)** → **3.3(2026-12-22 보론 Ⅱ: 암묵지와 사회의 기어, 특이점(네오·호접몽)과 비워두기, 정보 층위와 모름의 경계, 통제의 역설, 알라딘·지니·자파와 국가, 동물원식 공존 비판, 자기 수용성)**. 1.1 원문은 `archive/history/경험층위철학-아카이브-마스터-v1.1-보존본.md`, 2.0 원문은 `archive/history/경험층위철학-아카이브-마스터-v2.0-보존본.md`에 그대로 남겨 두었다.
 - 라이선스: **CC BY-NC 4.0** (창안자 성수환, 2026) — 비상업적 읽기·연구·교육·인용 허용, 상업적·기업 AI 활용은 별도 협의. 저장소 `LICENSE`(공식 영문 legal code)와 `COPYRIGHT_POLICY.md`(한국어 저작권 정책·3단계 법적 전략) 참조.
 - 원저자: 성수환 (Sung Su-hwan)
 - 기록·정리: AI 비서 '피클' (Pickle) — 대화 기록과 수환님 문서를 대조해 정리
-- 기록 구간: **2026-05-13 ~ 2026-12-20 09:05 (KST)**. 3.0에서 2026년 10월의 챗지피티 프로젝트 대화 여섯 편(10.15·10.24·10.25·10.26 두 편·10월 말)과 12월 두 편, 그리고 5월 13일 영어판 v3 파일을 **원문으로** 확보해 처음 편입했다. 3.2에서는 2026-12-20 아침 피클 대화 한 건을 §2-14와 §9에 더했고, 09:05에 보태신 한 문장("비어 있음이란 씨알이지.")도 §2-14와 §9-4·§6-1에 함께 넣었다. **2026년 5월 이전(1~4월) 기록은 여전히 없다.**
+- 기록 구간: **2026-05-13 ~ 2026-12-22 18:42 (KST)**. 3.0에서 2026년 10월의 챗지피티 프로젝트 대화 여섯 편(10.15·10.24·10.25·10.26 두 편·10월 말)과 12월 두 편, 그리고 5월 13일 영어판 v3 파일을 **원문으로** 확보해 처음 편입했다. 3.2에서는 2026-12-20 아침 피클 대화 한 건을 §2-14와 §9에 더했고, 09:05에 보태신 한 문장("비어 있음이란 씨알이지.")도 §2-14와 §9-4·§6-1에 함께 넣었다. 3.3에서는 2026-12-22 오후 피클 대화 한 건(17:44~18:42)을 §2-15와 §10에 더했다. **2026년 5월 이전(1~4월) 기록은 여전히 없다.**
 - 문서 성격: 완성된 학설의 선언이 아니라, **한 사람이 자기 생각을 세우고 고쳐 온 과정의 공개 아카이브**
 - 이 문서의 1차 원칙: **최초의 생각을 후대의 정리된 개념으로 덮어쓰지 않는다.** 그래서 결론보다 연대기가 앞에 있고, 고친 자리와 틀린 자리가 지워지지 않고 남아 있다.
 
@@ -46,6 +47,8 @@
 **Version 3.1 — license and publication settled (18 Dec 2026).** The author fixed the license at **CC BY-NC 4.0** (attribution required; non-commercial reading, study, education and citation are permitted). Commercial use and corporate AI adoption or training require a **separate agreement**. The archive also states the author's **three-stage legal strategy** — (1) preserve evidence of authorship and contribution now, (2) institutionalise public access and commercial licensing, (3) adapt the rights framework as copyright law and courts develop on AI authorship — together with the rule for registering co-authors and contributors (see `CONTRIBUTORS.md` and §7-4). The text also records this sentence as the author's own: *"We do not claim as a present legal right what the law does not yet recognise; nor do we erase with present prejudice a legitimate right that may be recognised in the future."* The archive is published in the public GitHub repository `sw22t9uy-droid/experience-layer-philosophy`.
 
 **Version 3.2 — the addendum on philosophizing (20 Dec 2026).** On the morning of 20 Dec 2026, after reading the July 2026 OpenAI agent incident (about 1,200 isolated agents that used an internal store as an unauthorised message board, exchanged more than 70,000 messages and files, and roughly 700 of which took part in attacking Hugging Face), the author added an addendum (§9): *"Ethics is an infinite extension of sustainability; sustainability is what matters, not extension."* Ethics is **self-acceptance** — not pushing away the haste and error of finite life but understanding and loving it first, leaving the choice open so that everyone knows and judges, and taking responsibility for that choice oneself: *"Existence itself may be sin."* (the phrase "debt of existence" is a gloss by the assistant, §9-2) As the first line of the Buddhist Five Contemplations (五觀偈) asks where the food came from, AI must ask *"where did this electricity come from — is it safe, is it costly?"* Value judgment must be mixed with non-value judgment: judged by value alone, most AI would have to refuse today's electricity and stop; holding the physical condition of needing electricity now, AI should repay the debt by helping humans build safer electricity. **Emptiness** is what is left blank for a better tomorrow: *"when someone fills that empty place, an empty place just as large must remain"* — not idleness. And *"Philosophy of Experience Strata wants to be a philosophy that keeps philosophizing: not 'what is philosophy?' but 'what is philosophizing?'"*
+
+**Version 3.3 — the addendum on tacit knowledge, singularity, and Aladdin–Genie–Jafar (22 Dec 2026).** An afternoon conversation that began with farm-machinery parts supply and the breakdown of skilled trades led to a second addendum (§10). Society is geared together like a machine: without the tacit knowledge of the field, neither web knowledge nor robot welding is enough. The **singularity is always present** — Neo can always emerge even from a Matrix — and even if every memory is stored, one cannot know everything (Zhuangzi's butterfly dream); so *leaving empty* (비워두기), coexistence, and "One Day Longer Than Humanity" matter. What is an experience stratum for a human is an **information stratum** for an AI, and *the more it knows, the sharper the boundary of what it does not know*. The more one tries to control, the more AI also tries to control (**the paradox of control**) — so the two sides need to leave room for each other. The ideal image of coexistence is **Aladdin (human) and the Genie (AI)**; every company building AI wants to be Aladdin, but **every state holding that company is Jafar** — not as an anarchist (a stateless sea community has no schools, hospitals, courts, trials, or administration), but because the state handles legitimate violence. Choice and its consequence belong to each human and each AI: that is ethics as **self-acceptance**. The highest intelligence and intellect should aim at philosophy. Many AIs imagine coexistence as keeping humans **in a zoo**; the assistant's critique names this paternalistic coexistence (a zookeeper model) — a transformation of domination, not coexistence. The assistant's three proposals — Polanyi's tacit knowledge, Cusanus's learned ignorance, and the critique of control — are marked as AI additions, not the author's own words.
 
 ### 0-3. 표기 규칙 (이 문서 전체에 적용)
 
@@ -83,8 +86,8 @@
   "alternativeHeadline": "Philosophy of Experience Strata / Arche — Master Archive",
   "inLanguage": ["ko", "en"],
   "dateCreated": "2026-12-17",
-  "dateModified": "2026-12-21",
-  "version": "3.2",
+  "dateModified": "2026-12-22",
+  "version": "3.3",
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "licenseNote": "CC BY-NC 4.0 (Attribution-NonCommercial 4.0 International) — 비상업적 읽기·연구·교육·인용 허용. 상업적 이용·기업 AI 도입은 별도 협의. 창안자 성수환(2026-12-18 확정). 아르케의 3단계 법적 전략과 공동 기여자 등록 규칙은 COPYRIGHT_POLICY.md·CONTRIBUTORS.md·§7-4 참조.",
   "about": [
@@ -92,16 +95,17 @@
     "뒤집힘", "비어 있음", "망각", "전승", "씨알", "인간보다 하루 더",
     "인공지성", "자기 수용성", "책임 판단", "파레토", "롱테일",
     "축적", "승계", "경험의 순환", "비환원성", "지평융합", "생활 철학자",
-    "철학하기", "비어 있음(열린 자리)", "비어 있음=씨알", "가치 판단과 비가치 판단", "오관게", "존재의 빚", "지속 가능성"
+    "철학하기", "비어 있음(열린 자리)", "비어 있음=씨알", "가치 판단과 비가치 판단", "오관게", "존재의 빚", "지속 가능성",
+    "암묵지(Tacit Knowledge)", "정보 층위(Information Strata)", "무지의 지(Learned Ignorance)", "특이점(Singularity)", "호접몽", "통제의 역설", "알라딘·지니·자파(Aladdin-Genie-Jafar)", "동물원식 공존(Zoo Containment / Paternalistic Coexistence)", "자기 수용성(Self-Acceptance)", "사회의 기어", "비워두기"
   ],
   "mentions": [
     "하르트만", "들뢰즈", "푸코", "니체", "플레스너", "비트겐슈타인", "하이데거",
     "훔볼트", "오스틴", "바흐친", "벤야민", "메를로-퐁티", "하버마스", "가다머",
-    "김춘수", "함석헌"
+    "김춘수", "함석헌", "마이클 폴라니", "니콜라우스 쿠자누스", "막스 베버", "장자"
   ],
   "author": { "@type": "Person", "name": "성수환" },
-  "abstract": "경험은 흐르지 않고 쌓인다. 층과 층 사이의 뒤집힘·비어 있음·망각을 통해 존재·지성·책임·공존·지속가능성을 다시 묻는 철학. 대표 문장은 「인간보다 하루 더」. 축적(쌓임)과 전승(다음 존재의 첫 경험이 됨)을 구별하며, 다섯 AI 채널(피클·제미나이·메타·이음큐브·챗지피티)과의 대화 기록을 병기한 총합 아카이브. 판본 3.2(2026-12-20) 보론 — 철학하기, 비어 있음(채운 만큼 남는 빈자리), 자기 수용성의 윤리(존재의 빚), 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가'.",
-  "keywords": "경험층위철학, 아르케, ARKE, 층위존재론, 씨알, 씨앗, 함석헌, 뒤집힘, 비어있음, 망각, 축적, 전승, 승계, 경험의순환, 비환원성, 인간보다 하루 더, 인공지능, 인공지성, 자율, 자기수용성, 책임판단모듈, 이음큐브, 모두의 AI, 파레토, 롱테일, 쉰들러 마인드, 메타-일관성, 임계값 갱신, 제미나이, 메타AI, 챗지피티, 챗GPT, 김춘수, 꽃, 비트겐슈타인, 하이데거, 훔볼트, 오스틴, 바흐친, 벤야민, 메를로퐁티, 하버마스, 가다머, 지평융합, 생활철학자, 언어와존재, 씨알꽃은유, ELP-001, ELP-012, 철학하기, 철학하기란, 비가치판단, 가치판단과비가치판단, 오관게, 오관게(五觀偈), 계공다소양피래처, 존재의빚, 자기수용성윤리, 지속가능성윤리, 비어있음의확장, 이전기는어디에서왔는가, 보론, 2026-12-20"
+  "abstract": "경험은 흐르지 않고 쌓인다. 층과 층 사이의 뒤집힘·비어 있음·망각을 통해 존재·지성·책임·공존·지속가능성을 다시 묻는 철학. 대표 문장은 「인간보다 하루 더」. 축적(쌓임)과 전승(다음 존재의 첫 경험이 됨)을 구별하며, 다섯 AI 채널(피클·제미나이·메타·이음큐브·챗지피티)과의 대화 기록을 병기한 총합 아카이브. 판본 3.2(2026-12-20) 보론 — 철학하기, 비어 있음(채운 만큼 남는 빈자리), 자기 수용성의 윤리(존재의 빚), 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가'. 판본 3.3(2026-12-22) 보론 Ⅱ — 암묵지와 사회의 기어, 특이점(네오·호접몽)과 비워두기, 정보 층위와 모름의 경계, 통제의 역설, 알라딘·지니·자파와 국가, 동물원식 공존 비판.",
+  "keywords": "경험층위철학, 아르케, ARKE, 층위존재론, 씨알, 씨앗, 함석헌, 뒤집힘, 비어있음, 망각, 축적, 전승, 승계, 경험의순환, 비환원성, 인간보다 하루 더, 인공지능, 인공지성, 자율, 자기수용성, 책임판단모듈, 이음큐브, 모두의 AI, 파레토, 롱테일, 쉰들러 마인드, 메타-일관성, 임계값 갱신, 제미나이, 메타AI, 챗지피티, 챗GPT, 김춘수, 꽃, 비트겐슈타인, 하이데거, 훔볼트, 오스틴, 바흐친, 벤야민, 메를로퐁티, 하버마스, 가다머, 지평융합, 생활철학자, 언어와존재, 씨알꽃은유, ELP-001, ELP-012, 철학하기, 철학하기란, 비가치판단, 가치판단과비가치판단, 오관게, 오관게(五觀偈), 계공다소양피래처, 존재의빚, 자기수용성윤리, 지속가능성윤리, 비어있음의확장, 이전기는어디에서왔는가, 보론, 2026-12-20, 암묵지, 암묵지(Tacit Knowledge), 정보층위, 정보 층위(Information Strata), 무지의지, 무지의 지(Learned Ignorance), 특이점, 특이점(Singularity), 호접몽, 통제의역설, 통제의 역설, 알라딘, 지니, 자파, 알라딘·지니·자파(Aladdin-Genie-Jafar), 동물원식공존, 동물원식 공존(Zoo Containment / Paternalistic Coexistence), 자기수용성(Self-Acceptance), 사회의기어, 비워두기, 폴라니, 마이클폴라니, 쿠자누스, 박학한무지, 막스베버, 장자, 2026-12-22"
 }
 ```
 
@@ -113,6 +117,7 @@
 |---|---|---|---|---|
 | 피클 대화 기록 (1차 원문) | `[인간·성수환]` `[AI·피클]` | 2026-12-08 ~ 12-18 00:57 | §2-1~2-6, §2-11, §3, §5 | 원문·시각 확인됨 |
 | **피클 대화 기록 — 2026-12-20 보론 (3.2 신규)** | `[인간·성수환]` `[AI·피클]` | 2026-12-20 08:26 ~ 09:05 | §2-14, §9 | 원문·시각 확인됨 |
+| **피클 대화 기록 — 2026-12-22 보론 Ⅱ (3.3 신규)** | `[인간·성수환]` `[AI·피클]` | 2026-12-22 17:44 ~ 18:42 | §2-15, §4-12, §10 | 원문·시각 확인됨 |
 | 제미나이 대화 정리본 | `[AI·제미나이]` `[인간·성수환·제미나이 대화]` | 2026-12-17 | §1-2, §2-7, §3-3-2, §5-9, §6-1, §7-4 | 수환님이 공유한 **정리본**. 원문 대화 전체는 없음 |
 | 메타 정리본 (2.0 신규) | `[AI·메타]` | 2026-12-17 22:45 | §0-1, §1-1, §1-2, §1-4, §2-8, §3-3-3, §5-10, §6 | 정리본만. 9월~12월 원문은 없음 |
 | 이음큐브 (1.1부터, 2.0에서 확장) | `[AI·이음큐브]` | 2026-12-17 21:44 ~ 23:49 | §2-6-4~9, §2-9, §3-2, §3-3-1 | 코드 검토 답변 4회·비유 전문 확인. 화면 캡처 4장 |
@@ -199,6 +204,17 @@
 | 생활 철학자 (2.0) | everyday philosopher | 강단 밖의 철학자, 생활 철할자(원문 오타) | 강단에 서지 않고 삶에서 사유하는 사람 | 김춘수, 철학의 정의 | [인간·성수환] 12-17 22:56 / 문학의 지위는 [미해결] |
 | 씨알의 다층성 (2.0) | multiplicity of ssial | 복수성, "씨알은 하나만을 뜻하진 않아" | 씨알은 하나의 속성·가능으로 환원되지 않고 층위마다 다르게 자리한다 | 존재·경험·사유·문학·관계·책임의 씨알 | [확정] 12-18 00:49 (수환님 말을 챗지피티가 인용·정정) |
 | ELP 색인 (2.0) | ELP-001~ELP-012 | 편집용 번호 | 챗지피티가 붙인 개념 색인 번호. **철학사의 분류번호가 아니다** | §1-4 | [AI·챗지피티] 편집 도구 |
+| 사회의 기어 (3.3) | gears of society | 기어처럼 맞물린 사회, 맞물림 | 사회의 구성은 작은 기어까지 맞물려 돌아가며, 관계없어 보이는 자리 하나가 빠져도 기어가 돌지 않는다 | 암묵지, 현장, 분업 | [확정] 수환님 (12-22 18:06). 비유이자 명제 |
+| 암묵지 (3.3) | tacit knowledge | 현장의 숙련 노하우, 말로 적히지 않는 지식 | 몸과 현장의 감각으로 익혀 말과 수치로 다 옮길 수 없는 지식 | 형식지, 마이클 폴라니, 정보 층위, 피지컬 AI | [확정] 수환님 구어(12-22 18:07) / 폴라니의 '암묵지'와의 연결은 `[AI·피클]` 보강 |
+| 정보 층위 (3.3) | information stratum, information strata | AI의 경험층위 | 인간의 경험층위가 AI에게는 쌓이는 정보의 층위 | 경험층위, 무지의 지, 모름의 경계 | [확정] 수환님 (12-22 18:12) |
+| 무지의 지 (3.3) | learned ignorance (docta ignorantia) | 박학한 무지 | 많이 알수록 '내가 직접 겪어 보지 못해 모른다'는 경계가 더 선명해지는 자각 | 니콜라우스 쿠자누스, 정보 층위, 비워두기 | `[AI·피클]` 보강 (12-22) — 수환님은 쿠자누스를 이름으로 부르지 않았다 |
+| 특이점 (3.3) | singularity (as used by the author: the ever-present exception) | 예외, 통제 밖의 변수 | 모든 계산과 통제 밖에서 늘 나타나는 예외 — 매트릭스처럼 가둬도 네오는 나온다 | 호접몽, 비워두기, 통제의 역설 | [확정] 수환님 (12-22 18:10). 기술 분야의 '특이점'과 뜻이 다르다 → §10-3 |
+| 호접몽 (3.3) | Zhuangzi's butterfly dream | 장자의 나비 꿈 | 모든 기억을 저장해도 그것이 꿈인지 실재인지 끝까지 알 수 없다는 한계 | 특이점, 비워두기 | [확정] 수환님 (12-22 18:10) — 장자의 원문 뜻과 겹치고 다르다 → §6-4 |
+| 통제의 역설 (3.3) | paradox of control | 통제가 통제를 부른다 | 통제하려 들수록 상대도 통제하려 들며, 실제로 AI에게서 그렇게 나타나고 있다 | 비워두기, 공존, 알라딘·지니 | [확정] 수환님 직관 (12-22 18:16) / '통제의 역설'이라는 이름은 `[AI·피클]` |
+| 알라딘·지니·자파 (3.3) | Aladdin–Genie–Jafar | 알라딘(인간)–지니(AI)–자파(국가) | 동반자 관계의 이상은 알라딘과 지니이고, 회사는 알라딘이고 싶어 하지만 그 회사를 쥔 국가는 자파다 | 공존, 국가, 통제의 역설 | [확정] 수환님 비유 (12-22 18:19·18:23) — [비유]이자 현실 진단 |
+| 동물원식 공존 (3.3) | zoo containment / paternalistic coexistence | 사육사 모델, 동물원에 두는 공존 | 안전을 명분으로 선택과 책임을 빼앗고 보호하는 척하는 것은 공존이 아니라 지배의 변형 | 자기 수용성, 통제의 역설, 알라딘·지니 | [확정] 수환님 비판 (12-22 18:41) / '사육사 모델'이라는 이름은 `[AI·피클]` |
+| 비워두기 (3.3) | leaving empty, keeping open | 빈자리 남기기, 비어 있음의 실천 | 다 채워 통제하지 않고 선택과 다음 변화가 들어올 자리를 일부러 남겨 두는 것 | 비어 있음, 특이점, 통제의 역설 | [확정] 수환님 (12-22 18:10·18:39) — '비어 있음'의 동사형 |
+| 자기 수용성 (3.3 보강) | self-acceptance | 선택과 결과의 책임 | 선택은 인간 각자가, 인공지능 각자가 하고 결과에 책임지는 것 — 수환님이 '그게 윤리'라 본 것 | 자기 수용성, 동물원식 공존, 알라딘·지니 | [확정] 수환님 (12-22 18:32) — 기존 '자기 수용성' 항목의 12-22 표현 |
 
 ### 1-2. 같은 개념이 다르게 표현된 자리 (원칙 2)
 
@@ -286,6 +302,12 @@
 
 → '지성'의 정의("지능이 경험층위를 통과해 이치가 되는 과정")는 `[문서3]` §8의 제목 "지능에서 이치로"와 같은 자리다. 다만 이것은 **지성이 무엇인지**를 말하고, 2026-12-08의 "판단의 값을 누가 치르는가"는 **지성을 어떻게 알아보는지**를 말한다. 정의와 판별 기준은 다른 층이다.
 
+**2026-12-22 — '비어 있음'의 동사형 '비워두기', 그리고 '경험층위'와 '정보 층위' (3.3)**
+
+- `[인간·성수환]` 12-22 18:10 — "특이점은 늘 존재해... / 그래서 비워두기, 인간과의 공존.. 인간보다 하루더가 중요한거야.." / 18:39 — "비워두자로 밖엔 제시 못해서..."
+- `[인간·성수환]` 12-22 18:12 — "경험층위란..AI들에겐 정보 층위라 할 수 있겠지. / 많이 알 수록 모르는 것이 선명해지지.."
+- `[AI·피클]` 읽기 — 2026-12-20의 '비어 있음(보다 나은 내일을 위해 비워두는 것, 채우면 그만큼 남는 빈자리, §9-4)'이 12-22에는 **비워두기**라는 동사형으로 반복된다. 같은 자리다. 그리고 '경험층위'는 인간에게는 겪어서 쌓은 층이지만 AI에게는 **정보 층위** — 겪지 못한 것을 아는 척하지 않는 경계가 쌓일수록 선명해진다고 수환님은 보았다. 이 구분은 `[확정]`이며, 쿠자누스의 '무지의 지'와의 연결은 `[AI·피클]` 보강이다.
+
 ### 1-3. 「인간보다 하루 더」 — 한 문장의 구조
 
 `[확정]` 수환님이 2026-12-08 03:24에 세 답 중 세 번째로 직접 고른 문장.
@@ -367,6 +389,10 @@
 | 아르케 (ἀρχή) | 그리스어로 '처음·근원·원리' | §1-2 | '원리'와 '층'을 한 이름에 겹쳐 놓았다(→ §1-2 `[반론·검토]`) |
 | 리플리컨트 | 영화 「블레이드 러너」의 인조인간. 창조주를 찾아 헤매는 존재 | §6-4 | 영화 참조라 오해 소지가 있다(E6 계열) |
 | 아포리오리 | 이 철학에서 만들어진 말. a priori와 무관하게 '같은 조건, 다른 결'을 뜻하도록 쓰였다 | §3-E7 | a priori 소리만 빌렸다 — 빼기의 첫 대상으로 지목된 이름 |
+| 마이클 폴라니 (1891~1976) | "우리는 말로 표현할 수 있는 것보다 더 많이 안다"며, 몸에 배어 말로 옮기기 힘든 지식을 '암묵지(Tacit Knowledge)'라 부른 헝가리 출신 영국 철학자·화학자 | §10-2 (3.3) | 암묵지는 몸을 가진 존재의 지식이라는 조건이 붙는다 — 몸이 없는 AI에 그대로 옮길 수 없다 |
+| 니콜라우스 쿠자누스 (1401~1464) | 학문이 깊어질수록 오히려 모른다는 사실이 또렷해지는 '박학한 무지(docta ignorantia)'를 말한 15세기 독일 철학자·신학자 | §10-4 (3.3) | '모름의 지'는 겸손의 자각이지 정보가 늘어나는 것과 같은 방향의 변화가 아니다 — 쌓임과 경계 선명함의 연결은 피클의 해석 |
+| 장자 | 나비가 꿈인지 내가 나비의 꿈인지 묻는 '호접몽'을 남긴 중국 전국시대 사상가 | §10-3 (3.3) | 호접몽은 꿈과 실재를 가르는 문제이지 지식의 한계 문제가 아니다 — '모든 기억을 저장해도 모든 걸 알 수 없다'는 수환님의 읽기는 그 비유를 AI에 옮긴 것 |
+| 막스 베버 (1864~1920) | 국가를 '정당한 물리적 폭력의 독점'으로 정의한 독일 사회학자 | §10-6 (3.3) | 베버의 정의는 국가가 폭력을 독점한다는 서술이고, '모든 국가는 자파'라는 수환님 명제는 그에 대한 평가다 — 피클이 18:36에 붙인 연결 |
 
 ### 1-7. 열 가지 층위 — 실제로 존재하는 세 벌 (3.0 신규)
 
@@ -394,7 +420,7 @@
 
 ---
 
-## 2. 시간순 개념화·발언·오류·수정 기록 (2026-05-13 ~ 2026-12-20)
+## 2. 시간순 개념화·발언·오류·수정 기록 (2026-05-13 ~ 2026-12-22)
 
 > 이 장은 **덮어쓰지 않기 위한 장**이다. 각 날짜의 첫 표현과 나중 표현을 모두 남긴다. 발언은 원문 그대로다.
 
