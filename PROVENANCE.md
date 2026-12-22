@@ -35,6 +35,7 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
 ```
 
 - `git show v3.3 --stat`으로 태그가 가리키는 커밋을 확인할 수 있다. Git 태그 `v3.3`은 판본 3.3 확정 커밋(`753bcb79e50aeb7bb5b8f6f933453c25fb53d2db`) 위에 이 `PROVENANCE.md`와 `llms.txt`의 검증 기준을 더한 커밋을 가리킨다.
+- Git 태그 `v3.4`는 판본 3.4 확정 커밋(`7d46993e2170d398a3faf584a39e277f88b66d24`) 위에 이 `PROVENANCE.md`의 판본 3.4 항목을 더한 커밋을 가리킨다. 판본 3.4를 검증할 때는 위 예시의 `v3.3`을 `v3.4`로 바꿔 실행한다.
 - 위 `sha256sum` 출력이 아래 판본 항목의 파일별 SHA-256과 모두 같으면, 그 판본의 원본 파일을 그대로 받은 것이다.
 - 편집기에서 줄바꿈이 바뀌지 않도록, 해시는 저장소 원본 커밋을 그대로 체크아웃해 계산한다.
 
@@ -57,3 +58,23 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
   - code/responsibility_layer_v2_2.py: 43ace0abfd9ae969ddf054b47fe7d720e0a1bfae4a3e9fe0f086ec3e27c1ab4e
 - 이 판본에서 바뀐 것: §10 보론 Ⅱ(암묵지·특이점·비워두기·알라딘과 지니와 자파·동물원식 공존 비판) 추가, 10대 기록·편찬 원칙 확정 및 4분할 배포, 고객 실명 비식별화·하버마스 생몰연도(1929~2026)·v2.2 위임_확인 빈 문자열 차단 보완.
 - 외부 보관 주소: Internet Archive Wayback Machine — 읽기 주소 저장본 https://web.archive.org/web/20261222113520/https://sw22t9uy-droid.github.io/experience-layer-philosophy/ (2026-12-22 20:35 KST 저장 확인) · 공개 주소 저장본 https://web.archive.org/web/20261222113557/https://github.com/sw22t9uy-droid/experience-layer-philosophy (2026-12-22 20:35 KST 저장 확인)
+
+---
+
+## 판본 3.4 (2026-12-22 밤 보론 Ⅲ 「인간보다 하루 더」 핵심 원칙 + 외부 AI 검토)
+
+- 창안자: 성수환 (Sung Su-hwan)
+- 기록 구간: 2026-05-13 ~ 2026-12-22 21:06 KST (보론 Ⅲ·Claude 검토 반영: 2026-12-22 밤)
+- 공개 주소: https://github.com/sw22t9uy-droid/experience-layer-philosophy
+- 읽기 주소: https://sw22t9uy-droid.github.io/experience-layer-philosophy/
+- 라이선스: CC BY-NC 4.0 — 상업적 이용, 기업·기관 도입, 기업 AI 학습·활용은 별도 협의
+- 판본 확정 Git 커밋 해시: 7d46993e2170d398a3faf584a39e277f88b66d24
+- Git 태그: v3.4
+- 파일별 SHA-256 (원본 파일 기준):
+  - archive/경험층위철학-아카이브-마스터.md: aa009b6f4e07da5110e1e749ef8a072f40fd54af74a3b4bb916a77029515e173
+  - README.md: 99c828b6645e31c16bb5a5588bb58bb982dea9a0457e3e6560d3504a487a6634
+  - LICENSE: 145bca67bb8a396dc66c5a83feb9924ff0a327575c3c39e4e953a2a534ba7823
+  - COPYRIGHT_POLICY.md: 32f9c07d03a858ea019c05dcdd5131bf2e3e7cf551382c07cee02470ad12088b
+  - code/responsibility_layer_v2_2.py: 43ace0abfd9ae969ddf054b47fe7d720e0a1bfae4a3e9fe0f086ec3e27c1ab4e
+- 이 판본에서 바뀐 것: §11 보론 Ⅲ 「인간보다 하루 더」 핵심 원칙(성수환 사유·구술·방향·최종 채택 / AI·제미나이 문안 정리, 21:06 추가 구술은 성수환 직접 작성) + §12 `[AI·클로드]` 검토·본문 뼈대 제안(제안·창안자 미채택) + §2-17(2026-12-22 저녁~밤 기록), `sources/` 원문 2건(`2026-12-22-인간보다-하루-더-핵심원칙.md`, `2026-12-22-claude-검토-및-본문뼈대.md`), 5분할(`archive-part1~5.md`, 각 100,000바이트 이하), README·CONTRIBUTORS·llms.txt·docs 갱신.
+- 외부 보관 주소: Internet Archive Wayback Machine — `archive.html` 저장본 https://web.archive.org/web/20261222121750/https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html (2026-12-22 21:17 KST 저장 확인) · `index.html` 저장본 https://web.archive.org/web/20261222121830/https://sw22t9uy-droid.github.io/experience-layer-philosophy/index.html (2026-12-22 21:18 KST 저장 확인). 루트(`/`)와 GitHub 저장소 페이지는 같은 날 20:35 KST 저장본(판본 3.3 시점)이 반환되어 판본 3.4 신규 저장은 `미확인`이다.
