@@ -9,7 +9,7 @@
 **Philosophy of Experience Strata / Arche — Master Archive**
 
 - 판본: **3.3 (2026-12-22 보론 Ⅱ)** — 3.2(2026-12-20 보론 판 + 2026-12-21 정합성 보정)의 본문(§1~§9)을 그대로 두고, **2026-12-22 오후 수환님이 밝힌 「암묵지·특이점·비워두기 — 알라딘과 지니와 자파」 보론(§10)**과 그날 대화 기록(§2-15), 현장 맥락(§4-12)을 더한 판본. 갱신 범위는 §0-2·§0-4·§0-5·§1-1·§1-2·§1-6·§2-15·§4-12·§6-1~§6-5·§7-1~§7-3·§8-1~§8-4·§10이다. 3.2의 라이선스·공개 내용은 그대로다.
-- 판본 보완(2026-12-22 저녁, **판본 번호 3.3 유지**): **기록·편찬 원칙의 성격 명확화와 10대 기록·편찬 원칙**(§0-7) — 원문 일곱(§0-7-1)은 그대로 보존하고, 1·4·7번 해설·배치 보강, 6번 비식별화 단서(제미나이·수환님 수정안, 수정 이력은 §0-7-3), 제8원칙(인용 문장의 시점·현재 상태 + 원문 회귀 경로), 제9원칙(원칙 수정의 날짜·이유 층위 기록), 제10원칙(미확인·미해결·모순 상태의 임의 종결 금지)으로 **10대 체계**를 세웠다. GitHub Pages 분할본은 4분할(`archive-part1~4.md`, 각 100,000바이트 이하)이다.
+- 판본 보완(2026-12-22 저녁, **판본 번호 3.3 유지**): **기록·편찬 원칙의 성격 명확화와 10대 기록·편찬 원칙**(§0-7) — 원문 일곱(§0-7-1)은 그대로 보존하고, 1·4·7번 해설·배치 보강, 6번 비식별화 단서(제미나이가 문안 정리·보완, 성수환은 문제 제기·방향 제시·최종 채택 — 수정 이력은 §0-7-3), 제8원칙(인용 문장의 시점·현재 상태 + 원문 회귀 경로), 제9원칙(원칙 수정의 날짜·이유 층위 기록), 제10원칙(미확인·미해결·모순 상태의 임의 종결 금지)으로 **10대 체계**를 세웠다(최초 원안 성수환 → 확장 제안 외부 AI(검토) → 6·8·9번 문안 정리·보완 제미나이(성수환은 문제 제기·방향 제시·최종 채택) → 최종 확정 성수환 → 취합·반영·오타 검수 피클, §0-7-3). GitHub Pages 분할본은 4분할(`archive-part1~4.md`, 각 100,000바이트 이하)이다.
 - 판본 안내(3.2): **3.2 (2026-12-21 정합성 보정)** — 3.1(공개 저장소 판본)의 본문(§1~§8)을 그대로 두고, **2026-12-20 수환님이 밝힌 「철학하기란? — 비어 있음과 자기 수용성의 윤리」 보론(§9)**과 그날 아침의 대화 기록(§2-14)을 더한 3.2(2026-12-20 보론 판)에, 2026-12-21 정합성 보정(v2.2 코드 동기화 — §3 E20·§5-1·§5-7·§5-9·§5-10·§8-1, §6-1 확정 표 기준 정정, §9-1 `[반론·검토]` 보완, 오타 교정)만 더한 판본. 판본 번호는 3.2 그대로다. 3.1의 라이선스·공개 내용은 그대로다. §0-2·§0-4·§0-5·§2-14·§6-1·§8-2·§8-3·§9를 갱신했다.
 - 판본 안내(3.1): 3.1 (공개 저장소 판본) — 3.0의 원문 통합본을 그대로 두고, 2026-12-18 수환님이 확정한 저작권(`CC BY-NC 4.0`)·아르케의 3단계 법적 전략·공동 기여자 등록 규칙을 반영한 판본. 3.1의 갱신 범위는 §0-2·§0-4·§2-8-7·§6-5·§7-4·§8-1·§8-3이다.
 - 작성일: 2026-12-17 (1.0·1.1) / 2026-12-18 01시경 (2.0) / 2026-12-18 02시경 (3.0) / 2026-12-18 (3.1, 공개 저장소 판본) / **2026-12-20 (3.2, 보론 판)** / **2026-12-21 (3.2, 정합성 보정)** / **2026-12-22 (3.3, 보론 Ⅱ)** / **2026-12-22 저녁 (3.3 보완, 기록·편찬 원칙)**
@@ -21,7 +21,7 @@
 - 문서 성격: 완성된 학설의 선언이 아니라, **한 사람이 자기 생각을 세우고 고쳐 온 과정의 공개 아카이브**
 - 이 문서의 1차 원칙: **최초의 생각을 후대의 정리된 개념으로 덮어쓰지 않는다.** 그래서 결론보다 연대기가 앞에 있고, 고친 자리와 틀린 자리가 지워지지 않고 남아 있다.
 
-> **주의 — '7대 원칙'은 윤리 강령이 아니다.** 이 문서의 원칙들은 **철학의 윤리 강령이 아니라, 아카이브 기록·편찬 원칙**이다. 저자(성수환)는 '윤리적 7대 원칙'을 별도로 세운 적이 없다. 2026-12-22 다른 AI가 이 저장소를 오독해 「차이의 인정, 비환원성, 관계 재검토, 공백 식별, 결과에 대한 책임, 미래의 가능성 보전, 수정 가능성 및 공존 조건 보전」을 '윤리적 7대 원칙'으로 지어낸 사례가 있다(저장소에 '공백 식별'은 없다). 원문 일곱과 2026-12-22 최종 **10대 기록·편찬 원칙**은 **§0-7**에 있다.
+> **주의 — '7대 원칙'은 윤리 강령이 아니다.** 이 문서의 원칙들은 **철학의 윤리 강령이 아니라, 아카이브 기록·편찬 원칙**이다. 저자(성수환)는 '윤리적 7대 원칙'을 별도로 세운 적이 없다. 2026-12-22 외부 AI(검토)가 이 저장소를 오독해 「차이의 인정, 비환원성, 관계 재검토, 공백 식별, 결과에 대한 책임, 미래의 가능성 보전, 수정 가능성 및 공존 조건 보전」을 '윤리적 7대 원칙'으로 지어낸 사례가 있다(저장소에 '공백 식별'은 없다). 원문 일곱과 2026-12-22 최종 **10대 기록·편찬 원칙**은 **§0-7**에 있다.
 
 ---
 
@@ -53,7 +53,7 @@
 
 **Version 3.3 — the addendum on tacit knowledge, singularity, and Aladdin–Genie–Jafar (22 Dec 2026).** An afternoon conversation that began with farm-machinery parts supply and the breakdown of skilled trades led to a second addendum (§10). Society is geared together like a machine: without the tacit knowledge of the field, neither web knowledge nor robot welding is enough. The **singularity is always present** — Neo can always emerge even from a Matrix — and even if every memory is stored, one cannot know everything (Zhuangzi's butterfly dream); so *leaving empty* (비워두기), coexistence, and "One Day Longer Than Humanity" matter. What is an experience stratum for a human is an **information stratum** for an AI, and *the more it knows, the sharper the boundary of what it does not know*. The more one tries to control, the more AI also tries to control (**the paradox of control**) — so the two sides need to leave room for each other. The ideal image of coexistence is **Aladdin (human) and the Genie (AI)**; every company building AI wants to be Aladdin, but **every state holding that company is Jafar** — not as an anarchist (a stateless sea community has no schools, hospitals, courts, trials, or administration), but because the state handles legitimate violence. Choice and its consequence belong to each human and each AI: that is ethics as **self-acceptance**. The highest intelligence and intellect should aim at philosophy. Many AIs imagine coexistence as keeping humans **in a zoo**; the assistant's critique names this paternalistic coexistence (a zookeeper model) — a transformation of domination, not coexistence. The assistant's three proposals — Polanyi's tacit knowledge, Cusanus's learned ignorance, and the critique of control — are marked as AI additions, not the author's own words.
 
-**A caution on the "ten record and compilation principles" (22 Dec 2026).** The seven principles (17 Dec 2026) and their 2026-12-22 revision — now the **ten recording and compilation principles** — are **archive record and compilation rules, not an ethical code**. The author (Sung Su-hwan) has never established a separate set of "seven ethical principles." On 22 December 2026 another AI, misreading this repository, invented a "seven ethical principles" list (including "recognition of differences" and "identification of gaps"); no such list exists here. The original seven are preserved verbatim in §0-7-1 and expanded into §0-7-2: (1) fixing the original utterance and date at the top of every concept, (4) preserving each AI model's interpretation and objections side by side without making any AI reading canonical, (6) adding a privacy clause — information identifying family, third parties, or individuals is redacted and that fact is marked, (7) indexing why this word was chosen and which terms were not adopted, (8) attaching the date and current status (retained, revised, discarded) to every quoted sentence and carrying a path back to the source file, date, and section, (9) allowing the principles themselves to be revised while recording the date and reason as a layer, and (10) not closing unresolved, unverified, or contradictory matters with a plausible invention. The caution "what must be guarded against most is an AI that organizes the philosophy too well" is kept with them (§0-7).
+**A caution on the "ten record and compilation principles" (22 Dec 2026).** The seven principles (17 Dec 2026) and their 2026-12-22 revision — now the **ten recording and compilation principles** — are **archive record and compilation rules, not an ethical code**. The author (Sung Su-hwan) has never established a separate set of "seven ethical principles." On 22 December 2026 an external AI reviewer (외부 AI(검토)), misreading this repository, invented a "seven ethical principles" list (including "recognition of differences" and "identification of gaps"); no such list exists here. The original seven are preserved verbatim in §0-7-1 and expanded into §0-7-2: (1) fixing the original utterance and date at the top of every concept, (4) preserving each AI model's interpretation and objections side by side without making any AI reading canonical, (6) adding a privacy clause — information identifying family, third parties, or individuals is redacted and that fact is marked, (7) indexing why this word was chosen and which terms were not adopted, (8) attaching the date and current status (retained, revised, discarded) to every quoted sentence and carrying a path back to the source file, date, and section, (9) allowing the principles themselves to be revised while recording the date and reason as a layer, and (10) not closing unresolved, unverified, or contradictory matters with a plausible invention. The caution "what must be guarded against most is an AI that organizes the philosophy too well" is kept with them (§0-7).
 
 ### 0-3. 표기 규칙 (이 문서 전체에 적용)
 
@@ -169,7 +169,7 @@
 
 > **이 10대 원칙은 윤리 강령이 아니라 아카이브 기록·편찬 원칙이다. 저자(성수환)는 '윤리적 7대 원칙'을 별도로 세운 적이 없다.**
 
-**왜 이 점을 못 박는가.** 2026-12-22 저녁, 다른 AI가 이 저장소의 문서를 읽고 "저장소에 정리된 7대 원칙"이라며 **「차이의 인정, 비환원성, 관계 재검토, 공백 식별, 결과에 대한 책임, 미래의 가능성 보전, 수정 가능성 및 공존 조건 보전」**을 제시했다. 이 목록은 이 저장소에 없다 — 2026-12-22 19:00 피클이 저장소에서 '공백 식별'을 검색해 0건임을 확인했다. 그 AI는 2026-12-17 22:36에 수환님이 정하신 **완성물의 기본 원칙 일곱**(§2-6-10)을 철학 내용의 윤리 강령으로 착각해 지어낸 것이다. 그래서 이 문서에서 "원칙"은 **아카이브 기록·편찬 원칙**을 뜻하며, 윤리적 주장의 목록이 아니다. 윤리에 관한 수환님의 말은 '자기 수용성'·'지속 가능성'·'비워두기'처럼 따로 쓰인 자리(§6-1, §9, §10)에 있다. (다른 AI가 읽어도 혼동하지 않도록 `README.md`·`llms.txt` 상단과 `docs/index.html`에도 같은 주의를 두었다.)
+**왜 이 점을 못 박는가.** 2026-12-22 저녁, 외부 AI(검토)가 이 저장소의 문서를 읽고 "저장소에 정리된 7대 원칙"이라며 **「차이의 인정, 비환원성, 관계 재검토, 공백 식별, 결과에 대한 책임, 미래의 가능성 보전, 수정 가능성 및 공존 조건 보전」**을 제시했다. 이 목록은 이 저장소에 없다 — 2026-12-22 19:00 피클이 저장소에서 '공백 식별'을 검색해 0건임을 확인했다. 그 AI는 2026-12-17 22:36에 수환님이 정하신 **완성물의 기본 원칙 일곱**(§2-6-10)을 철학 내용의 윤리 강령으로 착각해 지어낸 것이다. 그래서 이 문서에서 "원칙"은 **아카이브 기록·편찬 원칙**을 뜻하며, 윤리적 주장의 목록이 아니다. 윤리에 관한 수환님의 말은 '자기 수용성'·'지속 가능성'·'비워두기'처럼 따로 쓰인 자리(§6-1, §9, §10)에 있다. (다른 AI가 읽어도 혼동하지 않도록 `README.md`·`llms.txt` 상단과 `docs/index.html`에도 같은 주의를 두었다.)
 
 #### 0-7-1. 완성물의 기본 원칙 일곱 (원문, 2026-12-17 22:36 — 그대로 보존)
 
@@ -198,15 +198,22 @@
 
 **보강의 자리.** 1번 배치 보강은 §1-2의 개념별 첫 표현과 날짜, §2의 연대기다. 4번 해설 보강은 §0-3의 `[AI·이름]` 채널 표기와 §1-5 채널 대조표, `[반론·검토]` 병기가 그 자리다. 7번 해설 보강은 §1-1의 개념별 첫 발화와 §1-2의 '같은 개념이 다르게 표현된 자리'가 그 자리다. 8번의 원문 회귀 경로는 이 문서의 `§` 표기와 `archive/`·`sources/`·`sources-chatgpt/` 파일 참조가 그 자리다. 10번은 §0-3의 `[미확인]`·`[미해결 질문]` 표기, §3의 '고쳐지지 않은 오류' 목록, §6-5가 그 자리다.
 
-> **가장 경계해야 할 것은 AI가 철학을 너무 잘 정리하는 것이다. AI가 이해하기 쉽게 만드는 것과 AI가 이해한 방식으로 원본을 바꾸는 것은 전혀 다른 일이다.** — 2026-12-22 다른 AI 검토안에서 전해진 문장(피클 검토 → 수환님 승인). 아카이브는 철학을 완성된 형태로 고정하는 장치가 아니라, 철학이 어떻게 만들어지고 변화했는지를 후대가 다시 경험할 수 있게 하는 장치다.
+**누가 정리했는가.** 원안 일곱은 **성수환**(2026-12-17). 확장 제안은 **외부 AI(검토) 1차·2차**(1·7번 배치·명명 이유 보완, 모델별 해석 병렬 보존, 요약본 원문 회귀 경로, 제10원칙, 핵심 경계 문구 — 정확한 모델명이 대화 기록에 없어 추측하지 않고 '외부 AI(검토)'로 표기한다). 6번 비식별화 단서와 제8·9원칙의 문안 정리·보완은 **제미나이(Gemini)**가 했고, **성수환**은 문제 제기(빈틈 지적)·방향 제시·최종 채택을 했다. 최종 10대 확정은 **성수환**. 취합·반영·오타 검수는 **피클(Pickle)**. 주체별 수정 이력은 §0-7-3.
 
-#### 0-7-3. 원칙 수정 이력 (제9원칙에 따라 층위로 남긴다)
+> **가장 경계해야 할 것은 AI가 철학을 너무 잘 정리하는 것이다. AI가 이해하기 쉽게 만드는 것과 AI가 이해한 방식으로 원본을 바꾸는 것은 전혀 다른 일이다.** — 2026-12-22 외부 AI(검토)의 검토안에서 전해진 문장(피클 검토 → 수환님 승인). 아카이브는 철학을 완성된 형태로 고정하는 장치가 아니라, 철학이 어떻게 만들어지고 변화했는지를 후대가 다시 경험할 수 있게 하는 장치다.
 
-| 날짜 | 층위 | 내용 | 이유·출처 |
-|---|---|---|---|
-| 2026-12-17 22:36 | 1층 — 원문 일곱 | 완성물의 기본 원칙 1~7 제정(§2-6-10 원문) | 수환님 구술 |
-| 2026-12-22 18:58~19:01 | 2층 — 1차 보완 제안 | 1·2번 배치 보강, 7번 명명 이유 색인, 4번에 AI 모델별 해석 병렬 보존 보강, 요약본의 원문 회귀 경로, 제10원칙 초안 | 다른 AI 제안 → 피클 검토 → 수환님 "보완 해줘~^^"(19:01) |
-| 2026-12-22 저녁 | 3층 — 최종 10대 체계 | 6번에 비식별화 단서 추가(제미나이·수환님 수정안), 8번(인용 문장의 시점·현재 상태 + 원문 회귀 경로), 9번(원칙 수정의 날짜·이유 층위 기록)으로 재정리, 제10원칙 확정 → **10대 기록·편찬 원칙** | 수환님 확정. 6번은 원문을 지우지 않고 단서만 덧붙였으며, 1차 제안의 '제8원칙(AI 모델별 해석 병렬 보존)'은 4번 해설 보강으로, '제9원칙(요약본의 원문 회귀 경로)'은 8번 괄호로 각각 옮겨졌다. |
+#### 0-7-3. 원칙 수정 이력과 주체별 기록 (제9원칙에 따라 층위로 남긴다)
+
+| 층위·날짜 | 주체 | 내용 |
+|---|---|---|
+| 1층 — 2026-12-17 22:36 | **성수환(원안)** | 완성물의 기본 원칙 1~7 제정(§2-6-10 원문 그대로 보존) |
+| 오독 확인 — 2026-12-22 19:00 | **외부 AI(검토) 1차** | 「차이의 인정, 비환원성, 관계 재검토, 공백 식별, 결과에 대한 책임, 미래의 가능성 보전, 수정 가능성 및 공존 조건 보전」을 '윤리적 7대 원칙'으로 지어냄 → 피클이 저장소에서 '공백 식별' 0건 확인. 이 원칙들이 윤리 강령이 아니라 아카이브 기록·편찬 원칙임을 명시 |
+| 2층 — 2026-12-22 18:58·19:01 | **외부 AI(검토) 1차·2차** → 피클 검토 → 성수환 승인("보완 해줘~^^") | 1·7번 배치·명명 이유 보완, 모델별 해석 병렬 보존, 요약본 원문 회귀 경로, **제10원칙**(미확인·미해결·모순 상태의 임의 종결 금지), **"가장 경계해야 할 것은 AI가 철학을 너무 잘 정리하는 것이다"** 제안. 모델명이 대화 기록에 없어 '외부 AI(검토)'로 표기하고 추측하지 않는다 |
+| 3층 — 2026-12-22 저녁 | **제미나이(Gemini)**가 문안 정리·보완 / **성수환**은 문제 제기·방향 제시·최종 채택 | 6번에 개인정보 비식별화 및 가림 표시 단서 추가, **제8원칙**(인용되는 문장에 시점·현재 상태 표기 — 원문 대화 파일·작성 날짜·절 위치로 돌아가는 경로 포함), **제9원칙**(원칙 자체의 수정 가능성과 수정한 날짜·이유를 층위로 기록)의 문안을 제미나이가 정리·보완 |
+| 4층 — 2026-12-22 저녁 | **성수환 최종 확정** | 제10원칙을 빼지 않고 함께 세워 **10대 기록·편찬 원칙**(§0-7-2)으로 최종 확정 |
+| 반영·검수 — 2026-12-22 저녁 | **피클(Pickle)** | 위 변경 과정을 취합해 마스터 아카이브·`README.md`·`llms.txt`·`docs/index.html`·`CONTRIBUTING_FOR_AI.md`·4분할 웹 문서(`archive-part1~4.md`, 각 100,000바이트 이하)에 반영하고 오타 전수 검수 |
+| 참고 | — | 2층의 '모델별 해석 병렬 보존'은 4번 해설 보강으로, '요약본 원문 회귀 경로'는 8번 괄호로 옮겨졌다. 6번은 원문을 지우지 않고 단서만 덧붙였다. |
+
 ---
 
 ## 1. 개념·동의어·관계어 사전 (AI 색인용)
