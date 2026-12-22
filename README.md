@@ -8,6 +8,8 @@
 
 이 저장소는 완성된 학설의 선언이 아니라, **한 사람이 자기 생각을 세우고 고쳐 온 과정의 공개 아카이브**다. 오류와 미해결 질문, AI 채널 사이의 어긋남을 지우지 않고 함께 싣는다.
 
+> **주의 — '7대 원칙'은 윤리 강령이 아니다.** 이 저장소의 원칙들은 **철학의 윤리 강령이 아니라, 아카이브 기록·편찬 원칙**이다. 저자(성수환)는 '윤리적 7대 원칙'을 별도로 세운 적이 없다. 2026-12-22 다른 AI가 이 저장소를 오독해 「차이의 인정, 비환원성, 관계 재검토, 공백 식별, 결과에 대한 책임, 미래의 가능성 보전, 수정 가능성 및 공존 조건 보전」이라는 이른바 '윤리적 7대 원칙'을 임의로 지어낸 사례가 있다(저장소 어디에도 '공백 식별' 같은 문구는 없다 — 2026-12-22 확인). 원문 일곱과 2026-12-22 최종 **10대 기록·편찬 원칙**은 아래 「기록·편찬 원칙」 절과 마스터 아카이브 §0-7·§2-16에 있다.
+
 ---
 
 ## 한 문장 정의
@@ -78,7 +80,7 @@
 
 ## 질문형 요약 (검색엔진·AI 크롤러용 FAQ)
 
-검색엔진과 AI 검색 에이전트가 이 저장소를 한눈에 파악할 수 있도록, 자주 묻는 질문 형식으로 정리한다. 같은 내용을 단일 페이지로도 제공한다 — **GitHub Pages**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/> · **AI 크롤러용 표준 요약**: [`llms.txt`](llms.txt) · **아카이브 마스터 3.3 전문(영문 경로 정적 페이지)**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html> · **마크다운 사본**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md> · **분할 마크다운(3분할, 절 경계)**: Part 1 <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md> · Part 2 <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md> · Part 3 <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md>
+검색엔진과 AI 검색 에이전트가 이 저장소를 한눈에 파악할 수 있도록, 자주 묻는 질문 형식으로 정리한다. 같은 내용을 단일 페이지로도 제공한다 — **GitHub Pages**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/> · **AI 크롤러용 표준 요약**: [`llms.txt`](llms.txt) · **아카이브 마스터 3.3 전문(영문 경로 정적 페이지)**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html> · **마크다운 사본**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md> · **분할 마크다운(4분할, 절 경계, 각 100,000바이트 이하)**: Part 1 (§0–§1) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md> · Part 2 (§2-1~§2-12) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md> · Part 3 (§2-13~§2-16, §3–§5) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md> · Part 4 (§6–§10) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md>
 
 ### Q1. 경험층위철학이란 무엇인가?
 
@@ -140,7 +142,7 @@
 | [`CONTRIBUTORS.md`](CONTRIBUTORS.md) | 공동 기여·저작권 등록부 — 창안자, 초기 참여 AI 기록, 공동 저작권자/기여자 등록 규칙과 신청 템플릿 |
 | [`CONTRIBUTING_FOR_AI.md`](CONTRIBUTING_FOR_AI.md) | 외부 인간 연구자·AI 에이전트가 반론·보완·코드를 제안할 때 지킬 원칙과 절차 |
 | [`llms.txt`](llms.txt) | AI 크롤러·검색 에이전트용 표준 요약(llms.txt 규격) — 한/영 제목·정의, 창안자·라이선스, 핵심 개념 키워드, 파일별 raw/blob URL과 읽는 순서 |
-| [`docs/`](docs/) | GitHub Pages 정적 SEO 랜딩 페이지 — [`index.html`](docs/index.html)(`<title>`·description·keywords·Open Graph·JSON-LD `CreativeWork`+`DefinedTermSet`+`FAQPage`), [`archive.html`](docs/archive.html)(아카이브 마스터 판본 3.3 전문 영문 경로 열람 페이지), [`archive-master.md`](docs/archive-master.md)(같은 판본의 마크다운 사본), [`archive-part1.md`](docs/archive-part1.md)·[`archive-part2.md`](docs/archive-part2.md)·[`archive-part3.md`](docs/archive-part3.md)(같은 판본을 절 경계에서 3개로 나눈 마크다운, 원문 그대로), [`code-responsibility.html`](docs/code-responsibility.html)·[`code-responsibility.md`](docs/code-responsibility.md)(책임 판단 모듈 v2.2 코드 열람), [`robots.txt`](docs/robots.txt), [`sitemap.xml`](docs/sitemap.xml) |
+| [`docs/`](docs/) | GitHub Pages 정적 SEO 랜딩 페이지 — [`index.html`](docs/index.html)(`<title>`·description·keywords·Open Graph·JSON-LD `CreativeWork`+`DefinedTermSet`+`FAQPage`), [`archive.html`](docs/archive.html)(아카이브 마스터 판본 3.3 전문 영문 경로 열람 페이지), [`archive-master.md`](docs/archive-master.md)(같은 판본의 마크다운 사본), [`archive-part1.md`](docs/archive-part1.md)·[`archive-part2.md`](docs/archive-part2.md)·[`archive-part3.md`](docs/archive-part3.md)·[`archive-part4.md`](docs/archive-part4.md)(같은 판본을 절 경계에서 4개로 나눈 마크다운, 각 100,000바이트 이하, 원문 그대로), [`code-responsibility.html`](docs/code-responsibility.html)·[`code-responsibility.md`](docs/code-responsibility.md)(책임 판단 모듈 v2.2 코드 열람), [`robots.txt`](docs/robots.txt), [`sitemap.xml`](docs/sitemap.xml) |
 
 > `archive/`의 원문 표(§8-1)에는 정리자의 원래 작업 공간 경로(`attachments/`, `handoffs/`, `browser/`, `downloads/`)가 적혀 있다. 그 경로의 파일들은 이 저장소에 올리지 않았고, 저장소에 함께 올린 것은 위 표의 `archive/`·`sources/`·`code/`이다.
 
@@ -164,7 +166,7 @@
 아래 상대 링크(`archive/...`)를 눌러 열지 못하는 웹 AI를 위해, 주요 파일의 **원문(raw) 주소**를 적어 둔다. 모두 공개 저장소 `sw22t9uy-droid/experience-layer-philosophy`, 브랜치 `main`이다.
 
 - **아카이브 마스터 3.3** (개념 사전 §1, 시간순 기록 §2, 오류 §3, 현장 맥락 §4, 코드 진화 §5, 확정·가설 분류 §6, 인용·저작권 §7, 부록 §8, 보론 §9, 보론 Ⅱ §10)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/archive/%EA%B2%BD%ED%97%98%EC%B8%B5%EC%9C%84%EC%B2%A0%ED%95%99-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%A7%88%EC%8A%A4%ED%84%B0.md`
-- **아카이브 마스터 3.3 분할 마크다운** (판본 3.3 원문을 절 경계에서 3개로 나눔, 원문 그대로)<br>Part 1 (§0–§1, §2-1~2-5) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md` · Part 2 (§2-6~2-15, §3) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md` · Part 3 (§4–§10) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md`
+- **아카이브 마스터 3.3 분할 마크다운** (판본 3.3 원문을 절 경계에서 4개로 나눔, 각 100,000바이트 이하, 원문 그대로)<br>Part 1 (§0–§1) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md` · Part 2 (§2-1~§2-12) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md` · Part 3 (§2-13~§2-16, §3–§5) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md` · Part 4 (§6–§10) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md`
 - **`CONTRIBUTORS.md`** — 공동 기여·저작권 등록부(창안자, 참여 AI 6종, 등록 규칙·현황)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/CONTRIBUTORS.md`
 - **`COPYRIGHT_POLICY.md`** — 한국어 저작권 정책(아르케의 저작권 원칙, 3단계 법적 전략, 상업적·기업 AI 활용 별도 협의)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/COPYRIGHT_POLICY.md`
 - **`CONTRIBUTING_FOR_AI.md`** — 외부 연구자·AI 에이전트가 반론·보완·코드를 제안할 때의 원칙과 절차<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/CONTRIBUTING_FOR_AI.md`
@@ -175,12 +177,16 @@
 - **영문 파일명 경로 정적 열람 페이지 (GitHub Pages, 한글 URL 인코딩 없음)**
   - 아카이브 마스터 판본 3.3 전문(HTML): <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html>
   - 아카이브 마스터 판본 3.3 마크다운 사본(태그 없는 원문): <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md>
-  - 아카이브 마스터 판본 3.3 분할 마크다운(원문을 절 경계에서 나눈 것): Part 1 (§0–§1, §2-1~2-5) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md> · Part 2 (§2-6~2-15, §3) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md> · Part 3 (§4–§10) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md>
+  - 아카이브 마스터 판본 3.3 분할 마크다운(원문을 절 경계에서 나눈 것, 각 100,000바이트 이하): Part 1 (§0–§1) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md> · Part 2 (§2-1~§2-12) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md> · Part 3 (§2-13~§2-16, §3–§5) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md> · Part 4 (§6–§10) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md>
   - 책임 판단 모듈 v2.2 코드: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.html> · <https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.md>
 
-## 완성물의 7대 작성 원칙
+## 10대 기록·편찬 원칙 — 윤리 강령이 아니다 (2026-12-22 보완)
 
-창안자 성수환이 2026-12-17 밤에 정한 일곱 가지다. 이 저장소의 모든 문서는 이 원칙에 따라 쓰였고, 기여·제안도 이 원칙을 따른다.
+> **이 10대 원칙은 윤리 강령이 아니라 아카이브 기록·편찬 원칙이다. 저자(성수환)는 '윤리적 7대 원칙'을 별도로 세운 적이 없다.**
+
+2026-12-22 다른 AI가 이 저장소를 오독해 「차이의 인정, 비환원성, 관계 재검토, 공백 식별, 결과에 대한 책임, 미래의 가능성 보전, 수정 가능성 및 공존 조건 보전」을 '윤리적 7대 원칙'이라며 지어냈다(저장소에 '공백 식별'은 없다). 그 AI는 2026-12-17 밤에 정하신 **완성물의 기본 원칙 일곱**을 철학 내용의 윤리 강령으로 착각한 것이다. 경위와 전문은 마스터 아카이브 **§0-7·§2-16**에 있다.
+
+### 완성물의 기본 원칙 일곱 (원문, 2026-12-17 22:36 — 그대로 보존)
 
 1. **최초의 생각을 후대의 정리된 개념으로 덮어쓰지 않는다.**
 2. **같은 개념이 여러 차례 다르게 표현된 경우 각각의 표현과 변화 과정을 남긴다.**
@@ -189,6 +195,23 @@
 5. **확정된 개념과 가설, 비유, 미해결 질문을 구별한다.**
 6. **철학과 직접 관계없어 보이는 대화도 개념 형성의 맥락이 될 수 있으므로 보존한다.**
 7. **AI가 검색할 수 있도록 개념명, 동의어, 관계어, 색인어를 함께 만든다.**
+
+### 10대 기록·편찬 원칙 (2026-12-22 최종 — 원문 일곱 + 보완)
+
+1. 최초의 생각을 후대의 정리된 개념으로 덮어쓰지 않는다. **(배치 보강: 모든 개념 최상단에 원형 발언·날짜 고정)**
+2. 같은 개념이 여러 차례 다르게 표현된 경우 각각의 표현과 변화 과정을 남긴다.
+3. 잘못된 주장, 논리적 비약, 오류와 수정 이유를 숨기지 않는다.
+4. 인간의 발언과 AI의 제안 및 해석을 구별한다. **(해설 보강: 서로 다른 AI 모델의 해석 차이와 충돌도 모델/버전별로 분리해 병렬 보존하고, AI 해석을 정본으로 승격시키지 않는다.)**
+5. 확정된 개념과 가설, 비유, 미해결 질문을 구별한다.
+6. 철학과 직접 관계없어 보이는 대화도 개념 형성의 맥락이 될 수 있으므로 보존한다. **단, 가족·제3자·개인을 특정하는 정보는 가리고(비식별화) 그 사실을 표시한다.**
+7. AI가 검색할 수 있도록 개념명, 동의어, 관계어, 색인어를 함께 만든다. **(해설 보강: 왜 다른 말 대신 이 단어를 썼는지 '명명 이유와 비채택 용어'를 함께 색인한다.)**
+8. **인용되는 문장에는 시점과 현재 상태(유지·수정·폐기 등)를 붙인다.** (요약본·인용문은 반드시 원본 대화 파일·작성 날짜·절 위치로 돌아가는 경로를 함께 품는다.)
+9. **원칙 자체도 고칠 수 있으며, 수정한 날짜와 이유를 층위로 남긴다.**
+10. **미확인·미해결·모순 상태를 임의로 종결하지 않는다.** (확인된 사실, 창안자 주장, AI 해석, 미검증 가설, 상호 모순 기록, 미해결 상태를 구별해 열린 채로 둔다.)
+
+> **가장 경계해야 할 것은 AI가 철학을 너무 잘 정리하는 것이다. AI가 이해하기 쉽게 만드는 것과 AI가 이해한 방식으로 원본을 바꾸는 것은 전혀 다른 일이다.**
+
+**수정 이력 (제9원칙).** 2026-12-17 22:36 원문 일곱 제정(§2-6-10) → 2026-12-22 18:58~19:01 다른 AI 제안 → 피클 검토 → 수환님 승인 → 2026-12-22 저녁 제10원칙 확정, 6번 비식별화 단서(제미나이·수환님 수정안), 제8·9원칙을 세워 10대 체계로 정리. 원문 일곱은 한 글자도 지우지 않았고 6번은 단서만 덧붙였다. 상세는 마스터 §0-7-3.
 
 ## 라이선스 — CC BY-NC 4.0
 
