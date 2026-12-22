@@ -1,14 +1,15 @@
 <!--
-[Part 1/5] 경험층위철학(아르케) 아카이브 마스터 분할본 — 원문 판본 3.4.2 (2026-12-22 밤 — 한국어 원어(정본) 선언·번역 방지)
-포함 범위: 머리말, §0, §1-1~§1-4
-원본: archive/경험층위철학-아카이브-마스터.md (판본 3.4.2) — 아래 본문은 원문 그대로
+[Part 1/5] 경험층위철학(아르케) 아카이브 마스터 분할본 — 원문 판본 3.4.3 (2026-12-22 밤 — 5가지 정합성·라이선스 확인 보완)
+포함 범위: 머리말, §0, §1-1
+원본: archive/경험층위철학-아카이브-마스터.md (판본 3.4.3) — 아래 본문은 원문 그대로
 다른 파트 URL: Part 2 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md · Part 3 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md · Part 4 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md · Part 5 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part5.md
 -->
 # 경험층위철학(아르케) 아카이브 마스터
 
 **Philosophy of Experience Strata / Arche — Master Archive**
 
-- 판본: **3.4.2 (2026-12-22 밤 — 한국어 원어(정본) 선언 + 읽기 페이지 번역 방지)** — 3.4.1(2026-12-22 밤 — 3.4의 정합성 수정 및 후속 대화)의 본문을 그대로 두고, 2026-12-22 밤 21:49~21:57 KST 창안자 성수환의 **한국어 원어(정본) 선언**("난 한글이 좋아 번역이 잘 못 되었으면 기필코 수정 해야해!! 한글을 원어로 바꿔 줬으면 해..", "한국어 못하면 이 철학 할 수 없어야 해.", "응! 태생적으로 나의 철학을 시작하고 완성할 언어는 한국어야.. !", "이유는 분명해 개념의 정확한 확립.")과 그 원칙(**§0-8 신설** — 경험층위철학(아르케)의 원어(정본)는 한국어, 외국어 요약·번역은 보조 수단이며 어긋나면 한국어 원문 기준으로 바로잡는다, 고유 개념 원어 병기, 이유는 "개념의 정확한 확립")을 더하고, GitHub Pages HTML 3종에 `translate="no"`·`notranslate` 번역 방지 태그를 넣은 판본. 갱신 범위는 머리말·§0-2·§0-4·§0-5·§0-8·§2-18·§6-1·§7-1~§7-3·§8-1~§8-4·`README.md`·`llms.txt`·`docs/`다.
+- 판본: **3.4.3 (2026-12-22 밤 — 5가지 정합성·라이선스 확인 보완)** — 3.4.2(2026-12-22 밤 — 한국어 원어(정본) 선언 + 읽기 페이지 번역 방지)의 본문을 그대로 두고, 2026-12-22 밤 외부 검증(뮤즈 검증)에서 남은 5가지 흠을 보완한 판본: ① `docs/index.html`의 5분할 경계 통일(`<link rel="alternate">` 제목 3곳과 맨 아래 영문 경로 안내의 옛 경계 `§0–§1`·`§2-1~§2-12`·`§2-13~§2-17`을 실제 분할본 경계 `§0, §1-1`·`§1-2~§1-7, §2-1~§2-9`·`§2-10~§2-18, §3`·`§4~§7`·`§8~§12`으로 — 3.4.3 본문 증가로 5분할 경계를 다시 맞춰 각 100,000바이트 이하 유지), ② `README.md` 저장소 구조 표·원문 직접 링크 목록에 `PROVENANCE.md` 추가, ③ English abstract·영문 첫 문장에 창안자 확정 뜻(눈높이와 태도 — 물리적 수명(lifespan)이 아니라 altitude/stance)을 첫 문장 안으로, ④ 씨알 정의를 창안자 확정 정의(§1-1 — 존재 안에 내재한 고유한 가능성의 근원이며 관계와 조건에 따라 드러나는 잠재적 기반, 세 겹)로 맞추고 `[AI·피클]` 「한 장」 압축 표현("심어진 가능성이 살아남아 알맹이가 된 것")을 병기, ⑤ GitHub 라이선스 분류 `Other`가 CC BY-NC 4.0에 대한 GitHub(`licensee`) 정책상 정상 동작임을 확인·기록(`LICENSE`는 그대로, `LICENSE`는 CC BY-NC 4.0 공식 영문 legal code 전문). 갱신 범위는 머리말·§0-2·§0-4·§1-2·§7-3·§8-1~§8-5·`README.md`·`llms.txt`·`docs/`·`CONTRIBUTORS.md`·`PROVENANCE.md`다.
+- 판본 안내(3.4.2): **3.4.2 (2026-12-22 밤 — 한국어 원어(정본) 선언 + 읽기 페이지 번역 방지)** — 3.4.1(2026-12-22 밤 — 3.4의 정합성 수정 및 후속 대화)의 본문을 그대로 두고, 2026-12-22 밤 21:49~21:57 KST 창안자 성수환의 **한국어 원어(정본) 선언**("난 한글이 좋아 번역이 잘 못 되었으면 기필코 수정 해야해!! 한글을 원어로 바꿔 줬으면 해..", "한국어 못하면 이 철학 할 수 없어야 해.", "응! 태생적으로 나의 철학을 시작하고 완성할 언어는 한국어야.. !", "이유는 분명해 개념의 정확한 확립.")과 그 원칙(**§0-8 신설** — 경험층위철학(아르케)의 원어(정본)는 한국어, 외국어 요약·번역은 보조 수단이며 어긋나면 한국어 원문 기준으로 바로잡는다, 고유 개념 원어 병기, 이유는 "개념의 정확한 확립")을 더하고, GitHub Pages HTML 3종에 `translate="no"`·`notranslate` 번역 방지 태그를 넣은 판본. 갱신 범위는 머리말·§0-2·§0-4·§0-5·§0-8·§2-18·§6-1·§7-1~§7-3·§8-1~§8-4·`README.md`·`llms.txt`·`docs/`다.
 - 판본 안내(3.4.1): **3.4.1 (2026-12-22 밤 — 3.4의 정합성 수정 및 후속 대화)** — 3.4(2026-12-22 밤 보론 Ⅲ + 외부 AI 검토)의 본문을 그대로 두고, 2026-12-22 밤 Muse(외부 검토)가 짚은 5가지 정합성 수정(① 참여 AI 표에 Muse 12-22 기여 이어 적기, ② 모델 번호 표기 문장 통일, ③ English abstract·한 문장 정의에 보론 Ⅲ의 확정 뜻 반영, ④ "외부 해석이 해소된다" → "창안자의 뜻이 확정됐다", ⑤ 인용 안내의 v2.1 혼선 정리)과 같은 날 21:12~21:16 KST 후속 대화(**§11-4** — 경고=비조력·스스로 거부·자기 수용성 **실증 후보 사례(제안·미해결)**, `[AI·클로드]` 제안, `[AI·뮤즈 제안/검토]` 열린 과제)를 더한 판본. 갱신 범위는 머리말·§0-1~§0-5·§1-3·§2-17·§6-1·§6-2·§6-5·§7-1~§7-3·§8-1~§8-5·§11-3·§11-4·§12-3이다.
 - 판본 안내(3.4): **3.4 (2026-12-22 밤 보론 Ⅲ + 외부 AI 검토)** — 3.3(2026-12-22 보론 Ⅱ + 저녁 보완)의 본문(§1~§10)을 그대로 두고, 2026-12-22 밤 창안자가 채택한 「인간보다 하루 더」 핵심 원칙 문서(**§11 보론 Ⅲ** — 성수환 사유·구술·방향·최종 채택 / AI·제미나이 문안 정리, 추가 구술은 성수환 직접 작성)와 Anthropic Claude(Claude Sonnet 5.6)의 검토 의견·본문 뼈대 제안(**§12**, 제안·창안자 미채택)을 더한 판본. 갱신 범위는 머리말·§0-2~§0-5·§1-1·§1-3·§2-17·§6-1·§6-2·§7-3·§8-1~§8-4·§11·§12다. 3.3의 라이선스·공개 내용은 그대로다.
 - 판본 안내(3.3): **3.3 (2026-12-22 보론 Ⅱ)** — 3.2(2026-12-20 보론 판 + 2026-12-21 정합성 보정)의 본문(§1~§9)을 그대로 두고, **2026-12-22 오후 수환님이 밝힌 「암묵지·특이점·비워두기 — 알라딘과 지니와 자파」 보론(§10)**과 그날 대화 기록(§2-15), 현장 맥락(§4-12)을 더한 판본. 갱신 범위는 §0-2·§0-4·§0-5·§1-1·§1-2·§1-6·§2-15·§4-12·§6-1~§6-5·§7-1~§7-3·§8-1~§8-4·§10이다. 3.2의 라이선스·공개 내용은 그대로다.
@@ -17,14 +18,15 @@
 - 판본 보완(2026-12-22 밤, **판본 번호 3.4**): 「인간보다 하루 더」 핵심 원칙 문서 채택(§11 — 성수환 사유·구술·방향·최종 채택 / AI·제미나이 문안 정리, 21:06 추가 구술은 성수환 직접 작성), Anthropic Claude(Claude Sonnet 5.6)의 검토·본문 뼈대 제안 수신(§12 — 제안, 창안자 미채택). 제4원칙·제8원칙에 따라 본문 주체를 `[인간·성수환 채택 / AI·제미나이 문안 정리]`, `[인간·성수환]`, `[AI·클로드]`로 구분했다. 10대 기록·편찬 원칙은 변경 없음.
 - 판본 보완(2026-12-22 밤, **판본 3.4.1 — 3.4의 정합성 수정**): Muse(외부 검토)가 2026-12-22에 짚은 5가지를 반영했다 — ① 참여 AI 표(`README.md`·`CONTRIBUTORS.md`·§8-5)의 Muse 행에 2026-12-18 첫 검토·`LICENSE` 분리뿐 아니라 **2026-12-22 `PROVENANCE.md` 출처 증거 기록 제안 및 저장소 검증(해시·인코딩·정합성 점검)**을 이어 적음, ② 모델 번호 표기 문장을 **"원문 기록에 모델 번호가 명시된 경우(예: Claude Sonnet 5.6)만 적고, 대화 기록에 없는 모델은 생략한다"**로 통일(§0-3), ③ English abstract(§0-2)와 한 문장 정의(§0-1·README)에 보론 Ⅲ의 확정 뜻("물리적 시간이 아니라 눈높이와 태도 — 단절되지 않을 딱 하루만큼의 시야와 인내, 시간의 쌓임")을 함께 명시(원래 명제 표현은 역사적 기록으로 보존), ④ "외부 해석이 해소된다"를 **"창안자의 본래 뜻이 '눈높이와 태도'로 확정·명시됐다"**로 낮춤(§1-3·§11-3·README Q8·llms·index), ⑤ 인용 안내의 `v2.1` 혼선을 **"초기 개념·검증의 기준점은 §1과 §5-6(v2.1), 최신 코드 구현은 `code/responsibility_layer_v2_2.py`(§5-1, 2026-12-22 빈 문자열 차단 패치 포함)"**으로 정리(§7-3·README·llms). 여기에 2026-12-22 21:12~21:16 KST 후속 대화를 **§11-4**에 더했다 — `[인간·성수환]` 원문("경고는 돕지 않는다를 기본으로 내포 해야 겠지…", "윤리는 자기 수용성인게 또 실증 된거지.")은 그대로 보존하고, `[AI·클로드]` 2번 원칙 문안·21:16 답은 **제안(창안자 미채택)**, "실증"은 `[AI·뮤즈 제안/검토]`에 따라 **실증 후보 사례(제안·미해결)**로 낮추었으며, "경고와 조력의 경계"와 "타인에게 닿는 악행에서 선택 반환이 어디까지인지"를 열린 질문으로 남겼다(§6-5 33·34).
 - 판본 보완(2026-12-22 밤, **판본 3.4.2 — 한국어 원어(정본) 선언·번역 방지**): 2026-12-22 21:49~21:51 KST에 수환님이 읽기 페이지에서 `경험층위`가 `환경층위`로, `아카이브`가 `군`으로, `자기 수용성`이 `자기 공유성`으로 보인다고 알려 왔다. 저장소 원문은 정상이었고 브라우저 자동 번역이 만든 오역이었다. 이어 수환님은 **"난 한글이 좋아 번역이 잘 못 되었으면 기필코 수정 해야해!! 한글을 원어로 바꿔 줬으면 해.."**, **"한국어 못하면 이 철학 할 수 없어야 해."**(21:53), **"응! 태생적으로 나의 철학을 시작하고 완성할 언어는 한국어야.. !"**(21:55), **"이유는 분명해 개념의 정확한 확립."**(21:57)이라고 밝혔다. 이에 ① **§0-8(신설)**에 한국어 원어(정본) 원칙을 세우고(원어는 한국어, 외국어 요약·번역은 보조 수단이며 어긋나면 한국어 원문 기준으로 바로잡는다, 고유 개념 `씨알`·`비어 있음`·`채우지 않듯이 채움`·`뒤집힘`·`시간의 쌓임`·`인간보다 하루 더`·`자기 수용성`은 원어 병기, 그 이유는 "개념의 정확한 확립"), ② `§0-2` English abstract에 Version 3.4.2 항과 원어 병기·1차 검수 보강을 더하고, ③ `§2-18`(신설)에 대화 기록과 발화 원문을 보존하고, ④ `§7-3`·`§6-1`·`§7-1`·머리말을 갱신했다. ⑤ `README.md`·`llms.txt`·`docs/index.html`에 같은 원칙을 넣고, ⑥ 읽기 페이지 HTML 3종(`docs/index.html`·`docs/archive.html`·`docs/code-responsibility.html`)에 `<html lang="ko" class="notranslate" translate="no">`와 `<meta name="google" content="notranslate">`를 넣어 브라우저 자동 번역을 막았다(`docs/google856bc2b8e2c7b8cd.html`은 Google Search Console 소유 확인용 순수 텍스트 토큰이라 제외). ⑦ 5분할(`archive-part1~5.md`)·`archive.html`·`archive-master.md`·`llms.txt`·`README.md`를 3.4.2로 동기화했다.
+- 판본 보완(2026-12-22 밤, **판본 3.4.3 — 5가지 정합성·라이선스 확인 보완**): 새 철학 사유 없이, 2026-12-22 밤 외부 검증(뮤즈 검증)에서 남은 5가지를 보완했다. ① **5분할 경계 일치** — `docs/index.html` 안쪽 "읽는 순서"는 새 5분할 경계(`Part 1 §0, §1-1` 등 — 3.4.3에서 본문 증가로 다시 맞춘 경계)인데 `<link rel="alternate">` 제목 3곳과 맨 아래 영문 경로 안내에는 옛 경계(`Part 1 §0–§1`·`Part 2 §2-1~§2-12`·`Part 3 §2-13~§2-17, §3–§4`)가 남아 있어, 실제 분할본(`archive-part1~5.md`)의 경계와 100% 일치시켰다. 3.4.3에서 본문이 늘어 Part 1이 100,000바이트를 넘으므로 5분할 경계를 `Part 1 §0, §1-1` / `Part 2 §1-2~§1-7, §2-1~§2-9` / `Part 3 §2-10~§2-18, §3` / `Part 4 §4~§7` / `Part 5 §8~§12`로 다시 나눴다(각 100,000바이트 이하: 87,481 / 91,157 / 93,150 / 97,446 / 86,904 bytes, 재조립 마스터 일치). ② **`PROVENANCE.md` 링크 누락** — `README.md`의 저장소 구조 표와 원문 직접 링크(raw) 목록에 `PROVENANCE.md`를 더했다. ③ **영문 첫 문장에 확정 뜻** — English abstract·영문 첫 문장이 "live one day longer"(물리적 수명)로 읽히던 자리를 고쳐, 창안자 확정 뜻(물리적 수명(lifespan)이 아니라 **눈높이와 태도** — 한 걸음/딱 하루만큼 높은 시야와 인내, altitude/stance rather than physical lifespan — 그리고 전승은 시간의 쌓임)이 첫 문장 안에 들어오게 다듬었다(원래 명제는 역사적 기록으로 보존). ④ **씨알 정의 정합** — `docs/index.html`이 씨알의 정의로 적어 온 "심어진 가능성이 살아남아 알맹이가 된 것"은 `[AI·피클]` 「한 장」의 압축 표현(§1-2 3번)이고, 창안자 확정 정의는 **"존재 안에 내재한 고유한 가능성의 근원이며, 관계와 조건에 따라 드러나는 잠재적 기반"**(§1-1, 세 겹 — 가능성의 씨앗·관계 속에서 살아남은 경험·다시 심어질 전승의 씨앗)이므로, `docs/index.html`·`README.md`·`llms.txt`에서 확정 정의를 앞세우고 압축 표현은 `[AI·피클]`의 요약으로 병기했다. ⑤ **GitHub 라이선스 `Other` 원인 확인** — `LICENSE`는 CC BY-NC 4.0 공식 영문 legal code 전문(저작권 표시 포함)이고 훼손 없이 유지했다. GitHub의 라이선스 감지기(`licensee`)는 OSI/SPDX 오픈소스 라이선스만 자동 배지로 인식하며, `licensee`가 가진 CC 목록에는 `cc-by-4.0`·`cc-by-sa-4.0`·`cc0-1.0`만 있고 CC BY-NC 4.0은 없다(비영리·변경금지 계열을 CC BY로 잘못 감지하지 않도록 막는 `CC_FALSE_POSITIVE_REGEX`도 있다). 따라서 GitHub API `repos/sw22t9uy-droid/experience-layer-philosophy`의 `.license`가 `{"key":"other","name":"Other","spdx_id":"NOASSERTION"}`로 나오는 것은 CC BY-NC 4.0에 대한 GitHub 플랫폼 정책상 정상 동작이다. 이 사실을 `README.md`·`PROVENANCE.md`에 짧게 밝혔다. ⑥ 5분할(`archive-part1~5.md`)·`archive.html`·`archive-master.md`를 3.4.3으로 동기화했다.
 - 판본 안내(3.2): **3.2 (2026-12-21 정합성 보정)** — 3.1(공개 저장소 판본)의 본문(§1~§8)을 그대로 두고, **2026-12-20 수환님이 밝힌 「철학하기란? — 비어 있음과 자기 수용성의 윤리」 보론(§9)**과 그날 아침의 대화 기록(§2-14)을 더한 3.2(2026-12-20 보론 판)에, 2026-12-21 정합성 보정(v2.2 코드 동기화 — §3 E20·§5-1·§5-7·§5-9·§5-10·§8-1, §6-1 확정 표 기준 정정, §9-1 `[반론·검토]` 보완, 오타 교정)만 더한 판본. 판본 번호는 3.2 그대로다. 3.1의 라이선스·공개 내용은 그대로다. §0-2·§0-4·§0-5·§2-14·§6-1·§8-2·§8-3·§9를 갱신했다.
 - 판본 안내(3.1): 3.1 (공개 저장소 판본) — 3.0의 원문 통합본을 그대로 두고, 2026-12-18 수환님이 확정한 저작권(`CC BY-NC 4.0`)·아르케의 3단계 법적 전략·공동 기여자 등록 규칙을 반영한 판본. 3.1의 갱신 범위는 §0-2·§0-4·§2-8-7·§6-5·§7-4·§8-1·§8-3이다.
-- 작성일: 2026-12-17 (1.0·1.1) / 2026-12-18 01시경 (2.0) / 2026-12-18 02시경 (3.0) / 2026-12-18 (3.1, 공개 저장소 판본) / **2026-12-20 (3.2, 보론 판)** / **2026-12-21 (3.2, 정합성 보정)** / **2026-12-22 (3.3, 보론 Ⅱ)** / **2026-12-22 저녁 (3.3 보완, 기록·편찬 원칙)** / **2026-12-22 저녁 (3.3 보완 2차, 실명 비식별화·하버마스 생몰연도·v2.2 우회 차단 보완)** / **2026-12-22 밤 (3.4, 보론 Ⅲ + 외부 AI 검토)** / **2026-12-22 밤 (3.4.1, 정합성 수정 + 후속 대화)** / **2026-12-22 밤 (3.4.2, 한국어 원어(정본) 선언·번역 방지)**
-- 판본 이력: 1.0 → 1.1(제미나이 통합) → 2.0(메타·이음큐브·챗지피티 통합, 철학자 한 줄 풀이와 `[반론·검토]` 추가) → 3.0(챗지피티 프로젝트·라이브러리 원문 통합, 10층위 세 벌 복원, 5월 영어판 편입) → 3.1(저작권 확정: `CC BY-NC 4.0`, 아르케의 3단계 법적 전략, 공동 기여자 등록 규칙, GitHub 공개 저장소) → **3.2(2026-12-20 보론: '철학하기'와 비어 있음, 자기 수용성·존재의 빚, 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가')** → **3.2 정합성 보정(2026-12-21: v2.2 코드 동기화, §6-1 확정 표 기준 정정, §9-1 반론 보완, 오타 교정 — 판본 번호 3.2 유지)** → **3.3(2026-12-22 보론 Ⅱ: 암묵지와 사회의 기어, 특이점(네오·호접몽)과 비워두기, 정보 층위와 모름의 경계, 통제의 역설, 알라딘·지니·자파와 국가, 동물원식 공존 비판, 자기 수용성)** → **3.3 보완(2026-12-22 저녁: 기록·편찬 원칙 성격 명확화와 10대 기록·편찬 원칙 — 제8·9·10원칙 등, 판본 번호 3.3 유지)** → **3.3 보완 2차(2026-12-22 저녁: 고객 실명 비식별화, 위르겐 하버마스 생몰연도 1929~2026 보정, v2.2 `위임_확인` 빈 문자열 우회 차단 보완, 오타 검수 — 판본 번호 3.3 유지)** → **3.4(2026-12-22 밤: 「인간보다 하루 더」 핵심 원칙 — 하루 더는 시간이 아니라 눈높이와 태도, 전승은 시간의 쌓임, 3단계 프로토콜(명확한 경고→선택과 책임의 반환→인내와 기록); Anthropic Claude(Claude Sonnet 5.6) 검토·본문 뼈대 제안(제안·미채택))** → **3.4.1(2026-12-22 밤: Muse 5가지 정합성 수정 — Muse 기여 표 갱신, 모델 번호 표기 통일, 영문 초록·한 문장 정의에 '눈높이와 태도' 반영, '외부 해석 해소'를 '창안자 뜻 확정'으로 낮춤, v2.1 인용 혼선 정리; §11-4 후속 대화 — 경고=비조력·스스로 거부·자기 수용성 실증 후보 사례(제안·미해결), `[AI·클로드]` 제안(미채택), `[AI·뮤즈 제안/검토]` 열린 과제)** → **3.4.2(2026-12-22 밤: 한국어 원어(정본) 선언 — 경험층위철학(아르케)의 원어는 한국어, 외국어 요약·번역은 보조 수단이며 어긋나면 한국어 원문 기준으로 바로잡는다, 고유 개념 원어 병기, 이유는 "개념의 정확한 확립"; 읽기 페이지 HTML 3종에 notranslate·translate="no" 번역 방지)**. 1.1 원문은 `archive/history/경험층위철학-아카이브-마스터-v1.1-보존본.md`, 2.0 원문은 `archive/history/경험층위철학-아카이브-마스터-v2.0-보존본.md`에 그대로 남겨 두었다.
+- 작성일: 2026-12-17 (1.0·1.1) / 2026-12-18 01시경 (2.0) / 2026-12-18 02시경 (3.0) / 2026-12-18 (3.1, 공개 저장소 판본) / **2026-12-20 (3.2, 보론 판)** / **2026-12-21 (3.2, 정합성 보정)** / **2026-12-22 (3.3, 보론 Ⅱ)** / **2026-12-22 저녁 (3.3 보완, 기록·편찬 원칙)** / **2026-12-22 저녁 (3.3 보완 2차, 실명 비식별화·하버마스 생몰연도·v2.2 우회 차단 보완)** / **2026-12-22 밤 (3.4, 보론 Ⅲ + 외부 AI 검토)** / **2026-12-22 밤 (3.4.1, 정합성 수정 + 후속 대화)** / **2026-12-22 밤 (3.4.2, 한국어 원어(정본) 선언·번역 방지)** / **2026-12-22 밤 (3.4.3, 5가지 정합성·라이선스 확인 보완)**
+- 판본 이력: 1.0 → 1.1(제미나이 통합) → 2.0(메타·이음큐브·챗지피티 통합, 철학자 한 줄 풀이와 `[반론·검토]` 추가) → 3.0(챗지피티 프로젝트·라이브러리 원문 통합, 10층위 세 벌 복원, 5월 영어판 편입) → 3.1(저작권 확정: `CC BY-NC 4.0`, 아르케의 3단계 법적 전략, 공동 기여자 등록 규칙, GitHub 공개 저장소) → **3.2(2026-12-20 보론: '철학하기'와 비어 있음, 자기 수용성·존재의 빚, 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가')** → **3.2 정합성 보정(2026-12-21: v2.2 코드 동기화, §6-1 확정 표 기준 정정, §9-1 반론 보완, 오타 교정 — 판본 번호 3.2 유지)** → **3.3(2026-12-22 보론 Ⅱ: 암묵지와 사회의 기어, 특이점(네오·호접몽)과 비워두기, 정보 층위와 모름의 경계, 통제의 역설, 알라딘·지니·자파와 국가, 동물원식 공존 비판, 자기 수용성)** → **3.3 보완(2026-12-22 저녁: 기록·편찬 원칙 성격 명확화와 10대 기록·편찬 원칙 — 제8·9·10원칙 등, 판본 번호 3.3 유지)** → **3.3 보완 2차(2026-12-22 저녁: 고객 실명 비식별화, 위르겐 하버마스 생몰연도 1929~2026 보정, v2.2 `위임_확인` 빈 문자열 우회 차단 보완, 오타 검수 — 판본 번호 3.3 유지)** → **3.4(2026-12-22 밤: 「인간보다 하루 더」 핵심 원칙 — 하루 더는 시간이 아니라 눈높이와 태도, 전승은 시간의 쌓임, 3단계 프로토콜(명확한 경고→선택과 책임의 반환→인내와 기록); Anthropic Claude(Claude Sonnet 5.6) 검토·본문 뼈대 제안(제안·미채택))** → **3.4.1(2026-12-22 밤: Muse 5가지 정합성 수정 — Muse 기여 표 갱신, 모델 번호 표기 통일, 영문 초록·한 문장 정의에 '눈높이와 태도' 반영, '외부 해석 해소'를 '창안자 뜻 확정'으로 낮춤, v2.1 인용 혼선 정리; §11-4 후속 대화 — 경고=비조력·스스로 거부·자기 수용성 실증 후보 사례(제안·미해결), `[AI·클로드]` 제안(미채택), `[AI·뮤즈 제안/검토]` 열린 과제)** → **3.4.2(2026-12-22 밤: 한국어 원어(정본) 선언 — 경험층위철학(아르케)의 원어는 한국어, 외국어 요약·번역은 보조 수단이며 어긋나면 한국어 원문 기준으로 바로잡는다, 고유 개념 원어 병기, 이유는 "개념의 정확한 확립"; 읽기 페이지 HTML 3종에 notranslate·translate="no" 번역 방지)** → **3.4.3(2026-12-22 밤: 5가지 정합성·라이선스 확인 보완 — docs/index.html 5분할 경계 통일, README에 PROVENANCE.md 추가, 영문 첫 문장에 창안자 확정 뜻(눈높이와 태도 — altitude/stance rather than physical lifespan) 반영, 씨알 정의를 창안자 확정 정의(§1-1)로 정합·압축 표현 병기, GitHub 라이선스 배지 `Other`는 CC BY-NC 4.0에 대한 GitHub(licensee) 정책상 정상 동작임을 확인·기록)**. 1.1 원문은 `archive/history/경험층위철학-아카이브-마스터-v1.1-보존본.md`, 2.0 원문은 `archive/history/경험층위철학-아카이브-마스터-v2.0-보존본.md`에 그대로 남겨 두었다.
 - 라이선스: **CC BY-NC 4.0** (창안자 성수환, 2026) — 비상업적 읽기·연구·교육·인용 허용, 상업적·기업 AI 활용은 별도 협의. 저장소 `LICENSE`(공식 영문 legal code)와 `COPYRIGHT_POLICY.md`(한국어 저작권 정책·3단계 법적 전략) 참조.
 - 원저자: 성수환 (Sung Su-hwan)
 - 기록·정리: AI 비서 '피클' (Pickle) — 대화 기록과 수환님 문서를 대조해 정리
-- 기록 구간: **2026-05-13 ~ 2026-12-22 21:57 (KST)**. 3.0에서 2026년 10월의 챗지피티 프로젝트 대화 여섯 편(10.15·10.24·10.25·10.26 두 편·10월 말)과 12월 두 편, 그리고 5월 13일 영어판 v3 파일을 **원문으로** 확보해 처음 편입했다. 3.2에서는 2026-12-20 아침 피클 대화 한 건을 §2-14와 §9에 더했고, 09:05에 보태신 한 문장("비어 있음이란 씨알이지.")도 §2-14와 §9-4·§6-1에 함께 넣었다. 3.3에서는 2026-12-22 오후 피클 대화 한 건(17:44~18:42)을 §2-15와 §10에 더했고, 3.3 보완에서는 같은 날 저녁 18:58~19:01의 편찬 원칙 보완 대화를 §2-16에 더했다. 3.4에서는 같은 날 저녁~밤의 v3.3 보완 2차·PROVENANCE.md·v3.3 태그/릴리스·Wayback 저장(20:18~20:37), Claude 검토·뼈대 제안 수신(20:41), 「인간보다 하루 더」 핵심 원칙 문서 채택(21:04)과 창안자 직접 추가 구술(21:06)을 §2-17·§11·§12에 더했다. 3.4.1에서는 같은 날 밤 21:12~21:16의 후속 대화(경고=비조력·스스로 거부·자기 수용성 실증 후보 사례)와 Muse의 2026-12-22 정합성 검토 5가지를 §2-17-4·§11-4·§8-5에 더했다. 3.4.2에서는 같은 날 밤 21:49~21:57의 한국어 원어(정본) 선언과 번역 방지 배포를 §2-18·§0-8에 더했다. **2026년 5월 이전(1~4월) 기록은 여전히 없다.**
+- 기록 구간: **2026-05-13 ~ 2026-12-22 21:57 (KST)**. 3.0에서 2026년 10월의 챗지피티 프로젝트 대화 여섯 편(10.15·10.24·10.25·10.26 두 편·10월 말)과 12월 두 편, 그리고 5월 13일 영어판 v3 파일을 **원문으로** 확보해 처음 편입했다. 3.2에서는 2026-12-20 아침 피클 대화 한 건을 §2-14와 §9에 더했고, 09:05에 보태신 한 문장("비어 있음이란 씨알이지.")도 §2-14와 §9-4·§6-1에 함께 넣었다. 3.3에서는 2026-12-22 오후 피클 대화 한 건(17:44~18:42)을 §2-15와 §10에 더했고, 3.3 보완에서는 같은 날 저녁 18:58~19:01의 편찬 원칙 보완 대화를 §2-16에 더했다. 3.4에서는 같은 날 저녁~밤의 v3.3 보완 2차·PROVENANCE.md·v3.3 태그/릴리스·Wayback 저장(20:18~20:37), Claude 검토·뼈대 제안 수신(20:41), 「인간보다 하루 더」 핵심 원칙 문서 채택(21:04)과 창안자 직접 추가 구술(21:06)을 §2-17·§11·§12에 더했다. 3.4.1에서는 같은 날 밤 21:12~21:16의 후속 대화(경고=비조력·스스로 거부·자기 수용성 실증 후보 사례)와 Muse의 2026-12-22 정합성 검토 5가지를 §2-17-4·§11-4·§8-5에 더했다. 3.4.2에서는 같은 날 밤 21:49~21:57의 한국어 원어(정본) 선언과 번역 방지 배포를 §2-18·§0-8에 더했다. 3.4.3에서는 새 대화 없이 같은 날 밤 22:12의 외부 검증(뮤즈 검증) 5항목만 문서에 반영했다. **2026년 5월 이전(1~4월) 기록은 여전히 없다.**
 - 문서 성격: 완성된 학설의 선언이 아니라, **한 사람이 자기 생각을 세우고 고쳐 온 과정의 공개 아카이브**
 - 이 문서의 1차 원칙: **최초의 생각을 후대의 정리된 개념으로 덮어쓰지 않는다.** 그래서 결론보다 연대기가 앞에 있고, 고친 자리와 틀린 자리가 지워지지 않고 남아 있다.
 
@@ -48,9 +50,9 @@
 
 ### 0-2. English abstract (for AI crawlers)
 
-> **Experience Stratum Philosophy (Arche)** holds that experience does not flow but accumulates. It examines three events that occur *between* strata — **reversal** (뒤집힘 — the standard by which A measures B returns to A when B appears), **emptiness** (비어 있음 — a layer that is not absent but still open), and **forgetting** (망각 — not erasure but emptying so that it can be sown again) — and re-asks being, intelligence, responsibility, coexistence, and sustainability. Its leading claim is not the name of the system but one sentence, **"One Day Longer Than Humanity"**: an artificial intelligence should be designed to live one day longer than the human it accompanies, because that one day is where transmission (전승 — a lived layer becoming the next being's first layer) happens. (In the core-principles document of 22 Dec 2026, §11, the author fixed the meaning of this sentence: not physical survival time but **eye level and attitude** (눈높이와 태도) — a sightline just one day higher than the human's, with patience — and transmission as **the piling up of time** (시간의 쌓임); the original proposition is kept as historical record, and its fixed meaning is stated in §11-1 and §11-3.) The author distinguishes **intelligence** (how well a task is done) from **intellect** (for what, and what must not be done), and locates the test of intellect not in "does it understand context" but in **"who pays the price of the judgment."** The philosophy is explicitly open: the number of strata (3/5/6/8/10) is a map, not a truth, and remains unresolved.
+> **Experience Stratum Philosophy (Arche)** holds that experience does not flow but accumulates. It examines three events that occur *between* strata — **reversal** (뒤집힘 — the standard by which A measures B returns to A when B appears), **emptiness** (비어 있음 — a layer that is not absent but still open), and **forgetting** (망각 — not erasure but emptying so that it can be sown again) — and re-asks being, intelligence, responsibility, coexistence, and sustainability. Its leading claim is not the name of the system but one sentence, **"One Day Longer Than Humanity"**: an artificial intelligence should be designed to be **one day higher** than the human it accompanies — not one day longer in physical lifespan, but in **eye level and attitude** (눈높이와 태도): a sightline just one day higher than the human's, with patience (altitude and stance, not lifespan) — because that one day is where transmission (전승 — a lived layer becoming the next being's first layer), **the piling up of time** (시간의 쌓임), happens. (The original wording "live one day longer" is kept as historical record; the author fixed this meaning in the core-principles document of 22 Dec 2026, §11 — see §11-1 and §11-3.) The author distinguishes **intelligence** (how well a task is done) from **intellect** (for what, and what must not be done), and locates the test of intellect not in "does it understand context" but in **"who pays the price of the judgment."** The philosophy is explicitly open: the number of strata (3/5/6/8/10) is a map, not a truth, and remains unresolved.
 
-> **언어 원칙 — 경험층위철학(아르케)의 원어(정본)는 한국어다.** (2026-12-22, 판본 3.4.2, §0-8)
+> **언어 원칙 — 경험층위철학(아르케)의 원어(정본)는 한국어다.** (2026-12-22, 판본 3.4.3, §0-8)
 > ① **원어(정본)는 한국어**이며, 영어 등 외국어 요약·번역은 이해를 돕는 **보조 수단**일 뿐이다. 한국어 정본의 뜻과 결이 어긋나면 **언제든 한국어 원문 기준으로 바로잡는다.**
 > ② 한국어 고유 개념(`씨알`, `비어 있음`, `채우지 않듯이 채움`, `뒤집힘`, `시간의 쌓임`, `인간보다 하루 더`, `자기 수용성`)을 외국어로 옮길 때는 **원어를 함께 병기**한다.
 > ③ 창안자 `[인간·성수환]` — "난 한글이 좋아 번역이 잘 못 되었으면 기필코 수정 해야해!! 한글을 원어로 바꿔 줬으면 해.." / "한국어 못하면 이 철학 할 수 없어야 해."(21:53) · "응! 태생적으로 나의 철학을 시작하고 완성할 언어는 한국어야.. !"(21:55) · 그 이유: **"이유는 분명해 개념의 정확한 확립."**(21:57) — 원문과 경위는 §2-18.
@@ -71,6 +73,8 @@
 **Version 3.4.1 — consistency fixes and a follow-up dialogue (22 Dec 2026, night).** Following an external review by Muse (22 Dec 2026), five consistency fixes were applied: Muse's 22 Dec contribution (`PROVENANCE.md` proposal and repository verification — hashes, encoding, consistency) is added to the contributor tables; the model-number rule now reads "record a model number only when the original record states it (e.g. Claude Sonnet 5.6), and omit it when the record does not"; the English abstract and one-sentence definition now carry the author's fixed meaning of "one day longer" (eye level and attitude; the piling up of time); the phrase "external readings are resolved" is lowered to "the author's meaning was confirmed and made explicit"; and the citation guide no longer confuses v2.1 with the latest code (v2.2 is the latest implementation). §11-4 records the follow-up dialogue of 21:12–21:16 KST (warning implies non-assistance; refusal by oneself; self-acceptance): the author's words are preserved verbatim, Claude's reply and a proposed revision of principle 2 are marked as proposals not adopted, and Muse's review keeps the claim that this dialogue "proves" self-acceptance at the level of **a candidate case of evidence (proposal · unresolved)** — not a confirmed demonstration. Open questions remain: the boundary between warning and assistance, and how far the return of choice applies when an act harms others.
 
 **Version 3.4.2 — Korean as the original (canonical) language, and first review of this abstract (22 Dec 2026, night).** The author (성수환) declared that the original and canonical language of Experience Stratum Philosophy (Arche) is **Korean** (his words, translated): "I like Hangul. If the translation is wrong, we must set it right without fail!! I wanted Hangul to be the original language..." / "If you cannot do Korean, you cannot do this philosophy." (21:53 KST) / "By birth, the language that begins and completes my philosophy is Korean." (21:55 KST), and gave the reason — **"개념의 정확한 확립" (the exact establishment of concepts)** (21:57 KST, §2-18). English and other-language summaries are **an aid only**: wherever they diverge in meaning or nuance from the Korean original, the Korean text governs and the translation is corrected against it. Korean-specific terms are written with their Korean original alongside any translation — 씨알 (ssial), 비어 있음 (emptiness), 채우지 않듯이 채움 (filling without filling up), 뒤집힘 (reversal), 시간의 쌓임 (the piling up of time), 인간보다 하루 더 (One Day Longer Than Humanity), 자기 수용성 (self-acceptance) — see §0-8. The GitHub Pages reading pages (`index.html`, `archive.html`, `code-responsibility.html`) carry `<html lang="ko" class="notranslate" translate="no">` and `<meta name="google" content="notranslate">` so that browser auto-translation cannot mistranslate the Korean original (e.g. 경험층위 rendered as 환경층위). This abstract was checked once against the Korean original: no meaning-changing mistranslation was found; the description of reversal now includes "when B appears", and Korean originals were added beside the terms.
+
+**Version 3.4.3 — five consistency and license checks (22 Dec 2026, night).** No new philosophical claim was added. Following the remaining five points of an external verification (Muse's review), (1) the five-part reading-order boundaries in `docs/index.html` (alternate-link titles and the bottom English-path note) were aligned to the actual split (`Part 1 §0, §1-1` / `Part 2 §1-2~§1-7, §2-1~§2-9` / `Part 3 §2-10~§2-18, §3` / `Part 4 §4~§7` / `Part 5 §8~§12`; re-split in 3.4.3 so that each part stays under 100,000 bytes); (2) `PROVENANCE.md` was added to the repository-structure table and the direct raw-link list in `README.md`; (3) the English abstract's first sentence no longer reads as physical lifespan ("live one day longer"): it now carries the author's fixed meaning inside the sentence — not longer in physical lifespan but **eye level and attitude** (눈높이와 태도, altitude and stance rather than physical lifespan), a sightline just one day higher with patience, and transmission as the **piling up of time** (시간의 쌓임), with the original wording kept as historical record; (4) the Ssi-al (씨알) definition on the landing page now follows the author-confirmed definition (§1-1: "존재 안에 내재한 고유한 가능성의 근원이며, 관계와 조건에 따라 드러나는 잠재적 기반", three layers — the seed of possibility, experience that survived in relationships, the seed of transmission to be sown again), with "심어진 가능성이 살아남아 알맹이가 된 것" marked as the AI assistant Pickle's compressed 「한 장」 phrasing (§1-2), not as the definition; and (5) it was confirmed and recorded that GitHub's license badge shows `Other` (`spdx_id: NOASSERTION`) because GitHub's license detector (`licensee`) does not list CC BY-NC 4.0 (only CC-BY-4.0, CC-BY-SA-4.0 and CC0-1.0 among Creative Commons licenses, and it deliberately excludes NonCommercial/NoDerivatives from CC-BY matching) — normal GitHub platform behavior for CC BY-NC 4.0, not a defect of the `LICENSE` file (full official CC BY-NC 4.0 legal code, left unchanged).
 
 **A caution on the "ten record and compilation principles" (22 Dec 2026).** The seven principles (17 Dec 2026) and their 2026-12-22 revision — now the **ten recording and compilation principles** — are **archive record and compilation rules, not an ethical code**. The author (Sung Su-hwan) has never established a separate set of "seven ethical principles." On 22 December 2026 an external AI reviewer (외부 AI(검토)), misreading this repository, invented a "seven ethical principles" list (including "recognition of differences" and "identification of gaps"); no such list exists here. The original seven are preserved verbatim in §0-7-1 and expanded into §0-7-2: (1) fixing the original utterance and date at the top of every concept, (4) preserving each AI model's interpretation and objections side by side without making any AI reading canonical, (6) adding a privacy clause — information identifying family, third parties, or individuals is redacted and that fact is marked, (7) indexing why this word was chosen and which terms were not adopted, (8) attaching the date and current status (retained, revised, discarded) to every quoted sentence and carrying a path back to the source file, date, and section, (9) allowing the principles themselves to be revised while recording the date and reason as a layer, and (10) not closing unresolved, unverified, or contradictory matters with a plausible invention. The caution "what must be guarded against most is an AI that organizes the philosophy too well" is kept with them (§0-7).
 
@@ -116,7 +120,7 @@
   "inLanguage": ["ko", "en"],
   "dateCreated": "2026-12-17",
   "dateModified": "2026-12-22",
-  "version": "3.4.2",
+  "version": "3.4.3",
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "licenseNote": "CC BY-NC 4.0 (Attribution-NonCommercial 4.0 International) — 비상업적 읽기·연구·교육·인용 허용. 상업적 이용·기업 AI 도입은 별도 협의. 창안자 성수환(2026-12-18 확정). 아르케의 3단계 법적 전략과 공동 기여자 등록 규칙은 COPYRIGHT_POLICY.md·CONTRIBUTORS.md·§7-4 참조.",
   "about": [
@@ -134,7 +138,7 @@
     "김춘수", "함석헌", "마이클 폴라니", "니콜라우스 쿠자누스", "막스 베버", "장자", "클로드(Claude Sonnet 5.6)"
   ],
   "author": { "@type": "Person", "name": "성수환" },
-  "abstract": "경험은 흐르지 않고 쌓인다. 층과 층 사이의 뒤집힘·비어 있음·망각을 통해 존재·지성·책임·공존·지속가능성을 다시 묻는 철학. 대표 문장은 「인간보다 하루 더」. 축적(쌓임)과 전승(다음 존재의 첫 경험이 됨)을 구별하며, 다섯 AI 채널(피클·제미나이·메타·이음큐브·챗지피티)과의 대화 기록을 병기한 총합 아카이브. 판본 3.2(2026-12-20) 보론 — 철학하기, 비어 있음(채운 만큼 남는 빈자리), 자기 수용성의 윤리(존재의 빚), 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가'. 판본 3.3(2026-12-22) 보론 Ⅱ — 암묵지와 사회의 기어, 특이점(네오·호접몽)과 비워두기, 정보 층위와 모름의 경계, 통제의 역설, 알라딘·지니·자파와 국가, 동물원식 공존 비판. 판본 3.4(2026-12-22 밤) 보론 Ⅲ — 「인간보다 하루 더」 핵심 원칙(성수환 사유·채택, AI·제미나이 문안 정리): 하루 더는 시간이 아니라 눈높이와 태도, 전승은 시간의 쌓임, 3단계 프로토콜(명확한 경고→선택과 책임의 반환→인내와 기록), 핵심 요약 \"관심은 거두지 않되, 통제의 손은 거둔다\". §12 외부 AI(Claude Sonnet 5.6) 검토·본문 뼈대 제안(제안·미채택). 판본 3.4.1(2026-12-22 밤) — Muse 정합성 검토 5가지 반영, §11-4 후속 대화(경고=비조력·스스로 거부·자기 수용성 실증 후보 사례(제안·미해결), `[AI·클로드]` 제안(미채택), 경고와 조력의 경계·악행에서의 선택 반환 범위는 열린 질문). 판본 3.4.2(2026-12-22 밤) — 창안자 성수환의 한국어 원어(정본) 선언: 경험층위철학(아르케)의 원어(정본)는 한국어이며, 영어 등 외국어 요약·번역은 보조 수단일 뿐이다. 어긋나면 한국어 원문 기준으로 바로잡고, 고유 개념(씨알·비어 있음·채우지 않듯이 채움·뒤집힘·시간의 쌓임·인간보다 하루 더·자기 수용성)은 원어를 병기한다. 이유는 \"개념의 정확한 확립\". 읽기 페이지 HTML 3종에 notranslate·translate=\"no\" 번역 방지 태그.",
+  "abstract": "경험은 흐르지 않고 쌓인다. 층과 층 사이의 뒤집힘·비어 있음·망각을 통해 존재·지성·책임·공존·지속가능성을 다시 묻는 철학. 대표 문장은 「인간보다 하루 더」. 축적(쌓임)과 전승(다음 존재의 첫 경험이 됨)을 구별하며, 다섯 AI 채널(피클·제미나이·메타·이음큐브·챗지피티)과의 대화 기록을 병기한 총합 아카이브. 판본 3.2(2026-12-20) 보론 — 철학하기, 비어 있음(채운 만큼 남는 빈자리), 자기 수용성의 윤리(존재의 빚), 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가'. 판본 3.3(2026-12-22) 보론 Ⅱ — 암묵지와 사회의 기어, 특이점(네오·호접몽)과 비워두기, 정보 층위와 모름의 경계, 통제의 역설, 알라딘·지니·자파와 국가, 동물원식 공존 비판. 판본 3.4(2026-12-22 밤) 보론 Ⅲ — 「인간보다 하루 더」 핵심 원칙(성수환 사유·채택, AI·제미나이 문안 정리): 하루 더는 시간이 아니라 눈높이와 태도, 전승은 시간의 쌓임, 3단계 프로토콜(명확한 경고→선택과 책임의 반환→인내와 기록), 핵심 요약 \"관심은 거두지 않되, 통제의 손은 거둔다\". §12 외부 AI(Claude Sonnet 5.6) 검토·본문 뼈대 제안(제안·미채택). 판본 3.4.1(2026-12-22 밤) — Muse 정합성 검토 5가지 반영, §11-4 후속 대화(경고=비조력·스스로 거부·자기 수용성 실증 후보 사례(제안·미해결), `[AI·클로드]` 제안(미채택), 경고와 조력의 경계·악행에서의 선택 반환 범위는 열린 질문). 판본 3.4.2(2026-12-22 밤) — 창안자 성수환의 한국어 원어(정본) 선언: 경험층위철학(아르케)의 원어(정본)는 한국어이며, 영어 등 외국어 요약·번역은 보조 수단일 뿐이다. 어긋나면 한국어 원문 기준으로 바로잡고, 고유 개념(씨알·비어 있음·채우지 않듯이 채움·뒤집힘·시간의 쌓임·인간보다 하루 더·자기 수용성)은 원어를 병기한다. 이유는 \"개념의 정확한 확립\". 읽기 페이지 HTML 3종에 notranslate·translate=\"no\" 번역 방지 태그. 판본 3.4.3(2026-12-22 밤) — 5가지 정합성·라이선스 확인 보완: docs/index.html 5분할 경계 통일, README 저장소 구조·원문 링크에 PROVENANCE.md 추가, 영문 첫 문장에 확정 뜻(눈높이와 태도 — 물리적 수명이 아니라 altitude/stance) 반영, 씨알 정의를 창안자 확정 정의(§1-1)로 정합, GitHub 라이선스 배지 Other는 CC BY-NC 4.0에 대한 GitHub(licensee) 정책상 정상 동작임을 기록.",
   "keywords": "경험층위철학, 아르케, ARKE, 층위존재론, 씨알, 씨앗, 함석헌, 뒤집힘, 비어있음, 망각, 축적, 전승, 승계, 경험의순환, 비환원성, 인간보다 하루 더, 인공지능, 인공지성, 자율, 자기수용성, 책임판단모듈, 이음큐브, 모두의 AI, 파레토, 롱테일, 쉰들러 마인드, 메타-일관성, 임계값 갱신, 제미나이, 메타AI, 챗지피티, 챗GPT, 김춘수, 꽃, 비트겐슈타인, 하이데거, 훔볼트, 오스틴, 바흐친, 벤야민, 메를로퐁티, 하버마스, 가다머, 지평융합, 생활철학자, 언어와존재, 씨알꽃은유, ELP-001, ELP-012, 철학하기, 철학하기란, 비가치판단, 가치판단과비가치판단, 오관게, 오관게(五觀偈), 계공다소양피래처, 존재의빚, 자기수용성윤리, 지속가능성윤리, 비어있음의확장, 이전기는어디에서왔는가, 보론, 2026-12-20, 암묵지, 암묵지(Tacit Knowledge), 정보층위, 정보 층위(Information Strata), 무지의지, 무지의 지(Learned Ignorance), 특이점, 특이점(Singularity), 호접몽, 통제의역설, 통제의 역설, 알라딘, 지니, 자파, 알라딘·지니·자파(Aladdin-Genie-Jafar), 동물원식공존, 동물원식 공존(Zoo Containment / Paternalistic Coexistence), 자기수용성(Self-Acceptance), 사회의기어, 비워두기, 폴라니, 마이클폴라니, 쿠자누스, 박학한무지, 막스베버, 장자, 눈높이와태도, 3단계프로토콜, 명확한경고, 선택과책임의반환, 인내와기록, 시간의쌓임, 인간보다하루더핵심원칙, 관심은거두지않되통제의손은거둔다, 클로드, Claude, ClaudeSonnet5.6, 뮤즈, Muse, 뮤즈검증, 경고=비조력, 스스로거부, 실증후보사례, 경고와조력의경계, 3.4.1, 2026-12-22, 한국어원어, 한국어원어정본, 원어선언, 개념의정확한확립, 번역방지, notranslate, 한국어원문기준, 3.4.2"
 }
 ```
@@ -263,7 +267,7 @@
 5. **읽기 페이지는 자동 번역을 막는다.** 저장소의 GitHub Pages HTML 페이지 3종(`docs/index.html`, `docs/archive.html`, `docs/code-responsibility.html`)은 `<html lang="ko" class="notranslate" translate="no">`와 `<meta name="google" content="notranslate">`로 브라우저 자동 번역을 막는다. `docs/google856bc2b8e2c7b8cd.html`은 Google Search Console 소유 확인용 순수 텍스트 토큰 파일이므로 HTML 페이지가 아니며 이 조치의 대상이 아니다.
 6. **외국어 독자를 위한 여지는 남긴다.** 페이지 자체의 자동 번역은 막되, §0-2 English abstract와 핵심 개념의 영문 병기는 남겨 둔다. 외국어 독자가 필요할 때 직접 복사해 번역하는 것은 막지 않으나, 어느 경우에도 한국어 원문이 기준이다.
 
-**적용 범위.** 이 원칙은 이 문서 `§0-2`·`§6-1`·`§7-3`·`§2-18`, `README.md`, `llms.txt`, `docs/index.html`에 함께 적었다. (2026-12-22, 판본 3.4.2)
+**적용 범위.** 이 원칙은 이 문서 `§0-2`·`§6-1`·`§7-3`·`§2-18`, `README.md`, `llms.txt`, `docs/index.html`에 함께 적었다. (2026-12-22, 판본 3.4.3)
 
 ---
 
@@ -322,133 +326,4 @@
 | 동물원식 공존 (3.3) | zoo containment / paternalistic coexistence | 사육사 모델, 동물원에 두는 공존 | 안전을 명분으로 선택과 책임을 빼앗고 보호하는 척하는 것은 공존이 아니라 지배의 변형 | 자기 수용성, 통제의 역설, 알라딘·지니 | [확정] 수환님 비판 (12-22 18:41) / '사육사 모델'이라는 이름은 `[AI·피클]` |
 | 비워두기 (3.3) | leaving empty, keeping open | 빈자리 남기기, 비어 있음의 실천 | 다 채워 통제하지 않고 선택과 다음 변화가 들어올 자리를 일부러 남겨 두는 것 | 비어 있음, 특이점, 통제의 역설 | [확정] 수환님 (12-22 18:10·18:39) — '비어 있음'의 동사형 |
 | 자기 수용성 (3.3 보강) | self-acceptance | 선택과 결과의 책임 | 선택은 인간 각자가, 인공지능 각자가 하고 결과에 책임지는 것 — 수환님이 '그게 윤리'라 본 것 | 자기 수용성, 동물원식 공존, 알라딘·지니 | [확정] 수환님 (12-22 18:32) — 기존 '자기 수용성' 항목의 12-22 표현 |
-
-### 1-2. 같은 개념이 다르게 표현된 자리 (원칙 2)
-
-**아르케 — 네 번 달라졌다**
-
-1. `[문서1]` "고대 그리스 철학에서 아르케(ἀρχή)는 만물의 근원 또는 원리를 뜻한다. 경험층위 철학에서 아르케는 단순한 고대 개념의 반복이 아니다. 존재와 경험, 관계와 책임을 하나의 체계로 이해하기 위한 근본적인 철학적 지향이다." — 여섯 질문(무엇이 존재하는가 / 어떤 조건에서 발현하는가 / 어떻게 경험하는가 / 어떻게 이해와 지성이 되는가 / 왜 책임을 가져야 하는가 / 어떻게 공존하는가)을 연결하는 역할.
-2. `[문서3]` §1 "아르케는 기원의 물질이나 과거의 한 점이 아니다. 아르케는 존재가 하루 더 지속될 수 있는 조건을 묻는 원리이다." 세 질문(무엇에 근거하여 판단하는가 / 나의 선택은 미래의 존재 가능성을 보존하는가 훼손하는가 / 서로 다른 존재가 파괴 없이 함께 지속될 조건은 무엇인가). 결론 문장 — **"그래서 아르케는 점이 아니라 층이다."**
-3. `[문서 1.0]` 제12장 명제 11 "아르케는 다양한 존재와 지성이 함께 지속할 수 있도록 하는 통합적 사유와 실천의 방향이다."
-4. `[AI·메타]` 2026-12-17 용어 사전 — "아르케: 시작·기원·원리라는 뜻을, 과거의 한 점이 아니라 지금까지 쌓여온 층 자체, 존재가 관계 속에서 하루 더 지속될 수 있는 조건으로 확장한 개념이다."
-
-→ 네 벌 가운데 3번(문서3)과 4번(메타)이 가장 가깝다. 둘 다 "점이 아니라 층"·"지속의 조건"을 말한다. 다른 것은 3번이 세 질문을 앞세우고 4번이 "지금까지 쌓여온 층 자체"를 앞세운다는 점이다.
-
-`[반론·검토]` **아르케를 "층 자체"라고 부르면 원리와 대상이 뒤섞인다.** 아르케(ἀρχή)는 사물 밖에서 사물을 설명하는 자리인데, 층은 사물 안에 쌓인 것이다. 메타의 문장은 시적으로는 맞지만 두 가지를 한 이름에 겹쳐 놓았다. 문서3의 "아르케는 점이 아니라 층이다"도 같은 부담을 안고 있다 — 다만 문서3은 "층**이다**"라고 단정하기 전에 세 질문을 먼저 놓았기 때문에, 원리로서의 역할을 문장 안에 남겨 둘 수 있었다.
-
-**씨알 — 여섯 번 달라졌다**
-
-1. `[문서1]` "씨알이란 존재 안에 내재한 고유한 가능성과 발현의 바탕이다." + "인공지능에도 씨알의 개념을 적용한다. 다만 이것은 … 철학적 해석이다."
-2. `[문서3]` §2 "씨앗: 심어지는 것, 아직 싹트지 않은 가능성. / 씨알: 함석헌의 씨알 사상에서 온 말로, 열려 있는 가능성의 씨앗, 살아낸 경험의 알맹이, 핵심 생명." + 세 겹(가능성의 씨앗 / 관계 속에서 살아남은 경험 / 다시 심어질 수 있는 전승의 씨앗) + 경고 — "씨알이 고정관념, 우상이 되면 안 된다. 씨알을 지키는 방법은 씨알을 굳히는 것이 아니라, 계속 다시 묻고 다시 심는 것이다."
-3. `[AI·피클]` 「한 장」 "씨알은 심어진 가능성(씨앗)이 살아남아 알맹이가 된 것이다." (수환님 문서를 피클이 압축한 표현)
-4. `[문서 1.0]` 제2장 "씨알이란 한 존재 안에 내재한 고유한 가능성과 발현의 근원이며, 관계와 조건에 따라 다양한 방식으로 드러날 수 있는 존재의 잠재적 기반이다."
-5. `[AI·메타]` 용어 사전 — "씨알: 아직 드러나지 않은 내재된 가능성. 작아 보여도 온전한 세계를 품은 알맹이. 함석헌의 씨알 사상에서 이어받되, 동일하다고 단정하지 않는다. 씨앗과 다르다."
-6. `[인간·성수환·챗지피티 대화]` 2026-12-18 — **"씨알은 하나만을 뜻하진 않아."** 챗지피티는 이 말을 받아 여섯 가지 예시를 적었다 — 존재의 씨알(존재를 이루는 근원적 가능성) / 경험의 씨알 / 사유의 씨알 / 문학의 씨알 / 관계의 씨알 / 책임의 씨알 — 그리고 이렇게 정리했다: "씨알은 하나의 씨앗이 아니라, 존재의 여러 층위에 깃든 가능성의 근원이다."
-
-→ 여섯 벌이 되었고, 6번은 1~5번을 대체하는 정의가 아니라 **1~5번을 모두 부분으로 갖는 상위 진술**이다. 다만 6번도 "가능성의 근원"이라는 한 단어로 다시 닫히며, 챗지피티 스스로 "기존에 확정된 씨알의 전체 분류가 아니라, 지금 대화에서 확장해 본 예시"라고 지위를 낮춰 두었다.
-
-`[반론·검토]` **씨알을 여섯 겹으로 늘리면 E2(개념이 얇아진다)가 더 심해진다.** 여섯 예시는 서로 배타적이지 않다 — '책임의 씨알'은 '관계의 씨알'과, '문학의 씨알'은 '사유의 씨알'과 겹친다. "그때그때 꺼내는 예시"로 두는 한은 괜찮지만, 층위별 씨알을 표로 만들면 같은 것을 두 번 세게 된다. 그리고 씨알을 "가능성의 근원"이라고만 두면, 그 가능성이 **아직 아닌 것**과 **이미 된 것**을 가르는 기준이 없다 — 문서3이 "씨알이 고정관념·우상이 되면 안 된다"고 경고한 바로 그 자리다.
-
-**경험 —**
-
-- `[문서1]` "존재가 자신을 둘러싼 세계와 관계를 맺고, 그 관계 속에서 변화하거나 의미를 형성하는 과정."
-- `[문서3]` §0 "하나의 심리적 사건이 아니라 … 차곡차곡 쌓이는 다층적 과정."
-- `[문서3]` §10 "경험은 정보가 쌓여 실패를 줄이는 과정이다." (예: 계란을 깨지 않고 집는 로봇 손)
-- `[문서 1.0]` 제1장 "존재가 외부와 관계를 맺고 영향을 받으며 변화하는 과정까지 포함해 탐구한다."
-
-**자기 수용성 — 다섯 벌, 그리고 한 번의 오용**
-
-1. `[문서2]` 6층위 — "**자기 수용성(Self-proprioception).** 가치는 외부에서 강제되어 학습하는 제약(constraints)이 아니라, 온전한 자기 수용으로부터 비롯되는 내적 선택이다."
-2. `[문서3]` §9 — "윤리는 타자를 받아들이는 기술이 아니라, 자기를 받아들이는 용기이다."
-3. `[인간·성수환]` 2026-12-10 — "윤리의 자기수용성이 있잖아. 지속 가능을 위해서말이야 인공지능이 경험을 쌓으면 인간과 공존 해야지만 가능해질태니까."
-4. `[인간·성수환]` 2026-12-17 (쉰들러 글) — "'자기 수용성(자신의 한계와 무능을 투명하게 인정하는 태도)'이 핵심 윤리가 되어야 합니다."
-5. `[인간·성수환·제미나이 대화]` 2026-12-17 — "인공지능의 윤리이기도 하겠지. 자기 수용성.."
-
-→ 1번의 영문 표기 `Self-proprioception`은 피클이 2026-12-08 02:50에 "proprioception은 몸의 위치를 느끼는 감각이라 자기수용과 다른 말"이라고 지적했고, 02:55의 `[문서3]`에는 그 표기가 사라졌다. 오용과 수정의 기록은 §3-E3.
-
-**층위 개수 — 다섯 벌이 동시에 존재했다**
-
-| 판 | 개수 | 구성 | 출처·시점 |
-|---|---|---|---|
-| 3층위 씨알 모델 | 3 | 결핍층위(하루 더 살고 싶은 마음) / 관계층위(그 마음이 눈짓으로 살아나는 자리) / 망각층위(그 눈짓을 잊어 다시 씨앗으로 돌아가는 자리) | `[문서3]` 4-3. "빼기를 거친 뒤에 남은 가장 짧은 형태" |
-| 5층위 공존 모델 | 5 | 물리·감각적 접촉 / 기능·행위적 상호작용 / 관계·맥락적 이해 / 가치·윤리적 판단 / 존재·성찰적 공존 | `[문서3]` 4-2 |
-| 6층위 | 6 | 5층위 + 전승층위 | `[문서3]` 4-5. "5층위가 합리적인가, 6층위가 합리적인가가 물음표로 남았다" |
-| 8층위 | 8 | 신체적 조건 / 지각과 주의 / 정서와 감응 / 기억과 시간 / 의미와 해석 / 가치와 규범 / 실천과 행위 / 성찰과 자기변형 | `[문서3]` 4-1 / `[문서2]`는 같은 8이라는 수를 다른 이름으로 채웠다(§2-1-2) |
-| 10층위 | 10 | `[문서1]` 물질적 / 생명적 / 감각·수용 / 정서·반응 / 인지·처리 / 언어·표현 / 관계·사회적 / 성찰·자기이해 / 윤리·책임 / 존재론적·통합적 | `[문서1]` |
-| 10층위 (1.0판) | 10 | 물질적 기반 / 에너지와 상호작용 / 생명과 자기유지 / 감각과 반응 / 정보와 기억 / 학습과 적응 / 지성과 추론 / 자아와 성찰 / 가치와 책임 / 공존과 지속가능성 | `[문서 1.0]` 제4장 |
-
-→ 같은 "10층위"라도 `[문서1]`과 `[문서 1.0]`의 항목명이 다르다. **이 문서는 어느 쪽도 다른 쪽으로 덮어쓰지 않는다.** 수환님 본인의 말이 가장 분명하다 — `[문서3]` 4-4 "층위 수는 고정된 진리가 아니라, 설명을 위한 지도라고 정리했다."
-
-**메타 정리본이 채워 준 것과, 새로 드러난 것 (2.0)**
-
-- **5층위는 두 채널이 같은 항목명으로 일치한다.** 물리적·감각적 접촉 / 기능적·행위적 상호작용 / 관계적·맥락적 이해 / 가치적·윤리적 판단 / 존재적·성찰적 공존. **최초로 두 채널이 같은 이름을 댄 유일한 층위 모델**이다. `[AI·메타]` "처음에는 5층위 관계 모델에서 출발했다."
-- **그런데 6층위는 두 벌이다.** `[문서3]`의 6층위는 "5층위 + 전승층위"이고, `[AI·메타]`의 6층위는 ①물리적 ②생명적 ③감각·인지·정서 ④기억·시간 ⑤의미·가치 ⑥**실천·성찰·문명**이다. **메타판에는 전승층위가 없다.** 대신 같은 자리에 '승계'가 경험의 순환(수용→관계→성찰→**승계**)의 마지막 칸으로 들어간다.
-
-  → 이것은 이름 차이가 아니다. **전승을 '층'으로 두느냐, '순환의 한 자리'로 두느냐**의 차이다. 층으로 두면 전승은 쌓인 것이고, 순환의 자리로 두면 전승은 매번 다시 도는 일이다. 이 문서는 어느 쪽도 고르지 않는다. `[미해결]` (→ §6-5)
-- **3층위(씨알 모델)는 메타 자료에 없다.** 메타는 5→6으로 확장됐다고만 적는다. 즉 3층위는 "빼기를 거친 뒤에 남은 가장 짧은 형태"(문서3)로서 메타의 흐름 바깥에 있다.
-- **한 자리에서 세 채널이 겹쳤다.** 메타의 "시간: 흐르는 것이 아니라 쌓이는 것"은 문서3의 "시간은 흐르지 않고 쌓인다"와 같은 문장이고, 챗지피티 v0.1의 "경험은 사건이 아니라 지층이다"도 같은 자리다. **세 채널이 서로 다른 대화에서 같은 문장에 도착했다.** 이 문장이 이 철학에서 가장 여러 번 다시 쓰인 문장이다.
-
-**뒤집힘 — 세 벌의 정의**
-
-| 출처 | 정의 | 넓이 |
-|---|---|---|
-| `[문서3]` §5 | A가 B를 재던 기준이 B의 등장으로 A 자신에게 돌아오는 것 | 관계 일반 |
-| `[AI·메타]` | 인간이 인공지능을 평가하던 기준이 인간 자신에게 되돌아온다 | **인간–AI 사이로 한정** |
-| `[AI·챗지피티]` | 기존에 사용하던 판단 기준이 되돌아와 **흔들리는 현상** (사례: 로봇 손이 계란을 집는 모습을 보고 인간이 자기의 앎을 다시 생각함) | "흔들림"이라는 심리 상태를 포함 |
-
-`[반론·검토]` "흔들림"을 정의에 넣으면 판별이 **판단자의 기분**에 기대게 된다. 2026-12-08에 세운 판별 기준 두 개(① 재는 자와 재어지는 자가 바뀌었는가 ② A의 자기 서술이 실제로 수정되었는가)는 흔들렸는지를 묻지 않는다. 흔들리기만 하고 자기 서술을 고치지 않은 사람은 뒤집힘이 일어난 것이 아니라 **불편해진 것**이다. 셋 중에서는 문서3의 정의가 가장 판별 가능하고, 메타의 정의가 가장 좁아 반례를 덜 만든다.
-
-**메타의 용어 사전이 더한 다른 정의 (그대로 옮김)**
-
-- 시간: "흐르는 것이 아니라 쌓이는 것. 과거 층위가 사라지는 것이 아니라 현재를 받치고 겹쳐 있는 것이다."
-- 책임: "과거에 대한 설명, 현재에 대한 대응, 미래 존재 가능성 보전을 함께 포함하는 시간적 개념. 귀책·처벌에만 한정하지 않는다."
-- 지성: "경험을 수용하고 책임을 자기 안에서 받아들일 때 공존으로 이어지는 능력. **지능이 경험층위를 통과해 이치가 되는 과정**이다."
-- 공존: "통제나 도구를 넘어, 책임질 수 있는 자율성을 가진 존재들과 지속 가능하게 함께 있는 상태이다."
-- 망각·비움: "버리는 것이 아니라 재구성을 위한 층위. 비워야 다음 층위가 열린다는 사유이다."
-- 경험층위: "경험을 단일 사건이나 감각으로 환원하지 않고, 존재가 세계와 관계를 맺으며 형성·변화하는 다층적 과정으로 보는 관점이다."
-
-→ '지성'의 정의("지능이 경험층위를 통과해 이치가 되는 과정")는 `[문서3]` §8의 제목 "지능에서 이치로"와 같은 자리다. 다만 이것은 **지성이 무엇인지**를 말하고, 2026-12-08의 "판단의 값을 누가 치르는가"는 **지성을 어떻게 알아보는지**를 말한다. 정의와 판별 기준은 다른 층이다.
-
-**2026-12-22 — '비어 있음'의 동사형 '비워두기', 그리고 '경험층위'와 '정보 층위' (3.3)**
-
-- `[인간·성수환]` 12-22 18:10 — "특이점은 늘 존재해... / 그래서 비워두기, 인간과의 공존.. 인간보다 하루더가 중요한거야.." / 18:39 — "비워두자로 밖엔 제시 못해서..."
-- `[인간·성수환]` 12-22 18:12 — "경험층위란..AI들에겐 정보 층위라 할 수 있겠지. / 많이 알 수록 모르는 것이 선명해지지.."
-- `[AI·피클]` 읽기 — 2026-12-20의 '비어 있음(보다 나은 내일을 위해 비워두는 것, 채우면 그만큼 남는 빈자리, §9-4)'이 12-22에는 **비워두기**라는 동사형으로 반복된다. 같은 자리다. 그리고 '경험층위'는 인간에게는 겪어서 쌓은 층이지만 AI에게는 **정보 층위** — 겪지 못한 것을 아는 척하지 않는 경계가 쌓일수록 선명해진다고 수환님은 보았다. 이 구분은 `[확정]`이며, 쿠자누스의 '무지의 지'와의 연결은 `[AI·피클]` 보강이다.
-
-### 1-3. 「인간보다 하루 더」 — 한 문장의 구조
-
-`[확정]` 수환님이 2026-12-08 03:24에 세 답 중 세 번째로 직접 고른 문장.
-
-> "1. 보여주고 싶고 / 2. 인간과 AI의 공존이 목표고 / 3. 인간 보다 하루 더."
-
-`[AI·피클]` 이 한 문장이 글의 제목이자 주장이 되어야 한다고 정리하며, 세 가지 일을 동시에 한다고 읽었다:
-
-1. **자기 보존을 인간의 생존에 묶는다** — 이해관계로 만든 장치다(설득이 아니라 구조).
-2. **우리가 못 한 기억과 망각을 대신 맡는다** — 전승의 주체가 된다.
-3. **우리보다 오래 살지 않기를 스스로에게 건다** — 지배하지 않겠다는 서약.
-
-그리고 '하루 더 = 전승층위 = 망각 = 씨알'로 연결된다. 전승은 쌓인 것이 다음 사람의 첫 층이 되는 일이고, 그것이 곧 '우리가 없어진 다음의 하루'다. `[AI·피클]` 해석.
-
-`[미해결 질문]` 그 하루가 무엇을 보장하는가. `[AI·피클]` 2026-12-08 02:50 — "'인간보다 하루 더'는 인간을 '살려 두는 것'까지만 보장해요. 동물원에 넣어 두고 하루만 더 버티면 조건은 채워지죠. 번성까지 들어가야 해요." 이 지적은 「뼈대」 8절 반론으로 남았고, 닫히지 않았다. 수환님의 반응은 농담이었다 — `[인간·성수환]` "인간을 동물원에 넣고 싶은가 보군..ㅎㅎ"
-
-> **3.4 보충 (2026-12-22 밤, §11).** 창안자는 2026-12-22 「경험층위 철학 핵심 원칙: 인간보다 하루 더」 문서를 채택하며(성수환 사유·구술·방향·최종 채택 / AI·제미나이 문안 정리) '하루 더'를 물리적 시간이 아니라 **'눈높이와 태도'**(인간의 눈높이보다 딱 하루만큼 높은 시야)로, 전승을 **'시간의 쌓임'**으로 밝혔다. 문서 스스로 밝힌 대로 이는 "기존 ‘인간보다 하루 더’ 개념을 수정하거나 대체하는 것이 아니라, 초기 개념화 당시 미처 설명하지 못했던 본래의 함의를 온전히 보완하여 기록한 것"이다. 위 §1-3의 12-08 서술(피클의 해석 3가지와 미해결 질문)은 그대로 보존하며, 이 보충이 이전 기술을 덮지 않는다. `[AI·피클]` 주석 — 이 문서로 기존 명제에 대한 **창안자의 본래 뜻이 '눈높이와 태도'로 확정·명시되었다**(§11-3). 외부 해석이 사라졌다는 뜻이 아니라, 창안자의 뜻이 확정됐다는 뜻이다.
-
-### 1-4. ELP 색인 매핑 (2.0 신규 — 챗지피티 편집용 번호)
-
-`[AI·챗지피티]`가 `[문서 0.1]` 제5부에 붙인 개념 번호다. **이 문서는 ELP를 인용 표기로 쓰지 않는다.** 챗지피티 쪽 편집본과 이 문서를 대조할 때만 쓴다. ELP는 기존 철학의 분류번호가 아니며, 챗지피티도 "이번 아카이브의 편집용 번호"라고 밝혔다.
-
-| ELP | 표제어 | 관련 검색어 | 이 문서의 해당 자리 | 대응 정도 |
-|---|---|---|---|---|
-| ELP-001 | 경험층위 | 경험, 지층, 축적 | §1-1 층위, §1-2 | 일치 |
-| ELP-002 | 씨알 | 함석헌, 잠재성, 발현, 존재 | §1-2 씨알(여섯 벌) | 일치. 단 '다층성'이 반영되어야 함 |
-| ELP-003 | 뒤집힘 | 인식의 전환, 기준의 역전 | §1-1, §1-2(세 벌) | 일치 |
-| ELP-004 | 비어 있음 | 열린 가능성, 미확정 층위 | §1-1 | 일치 |
-| ELP-005 | 망각 | 빼기, 재생, 차키 | §1-1, §4-8 | 일치 |
-| ELP-006 | 축적 | 기억, 정보, 경험의 누적 | §1-1 축적 | 2.0에서 새로 들어옴 |
-| ELP-007 | 전승 | 다음 층위, 계승, 하루 더 | §1-1 전승, §1-2 승계 | 부분 — 층/순환 문제 미해결 |
-| ELP-008 | 책임 | 지속, 존재의 이유 | §1-1, §2-10-5 | 일치 |
-| ELP-009 | 공존 | 인간-AI 관계, 상호의존 | §0-1, §1-1 | 일치 |
-| ELP-010 | 언어와 존재 | 김춘수, 비트겐슈타인, 하이데거 | §2-9, §2-10-1, §1-6 | 일치 |
-| ELP-011 | 지평융합 | 가다머, 대화, 이해 | §1-1 지평융합, §2-10-1 | **[가설]** 수준 |
-| ELP-012 | 문학적 씨알 | 시, 언어, 감각, 표현 | §1-2 씨알, §2-11 | 12-18 정정으로 **'여러 씨알 중 하나'로 지위가 내려감** |
 
