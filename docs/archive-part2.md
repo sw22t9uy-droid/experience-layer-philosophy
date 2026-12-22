@@ -1,7 +1,7 @@
 <!--
-[Part 2/5] 경험층위철학(아르케) 아카이브 마스터 분할본 — 원문 판본 3.4.4 (2026-12-22 밤 — 씨알 정의 차이 3AI 의견 및 미해결 보류 반영)
+[Part 2/5] 경험층위철학(아르케) 아카이브 마스터 분할본 — 원문 판본 3.4.5 (2026-12-22 밤 — 「하루 더 살도록」 옛 표현 취소선 처리 및 확정 뜻 병기)
 포함 범위: §1-2~§1-7, §2-1~§2-9
-원본: archive/경험층위철학-아카이브-마스터.md (판본 3.4.4) — 아래 본문은 원문 그대로
+원본: archive/경험층위철학-아카이브-마스터.md (판본 3.4.5) — 아래 본문은 원문 그대로
 다른 파트 URL: Part 1 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md · Part 3 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md · Part 4 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md · Part 5 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part5.md
 -->
 ### 1-2. 같은 개념이 다르게 표현된 자리 (원칙 2)
