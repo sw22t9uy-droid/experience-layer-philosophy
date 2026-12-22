@@ -40,6 +40,7 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
 - Git 태그 `v3.4.1`은 판본 3.4.1 확정 커밋(`440cb9dbf55349dd7d00a5ad22af437d602a640a`) 위에 이 `PROVENANCE.md`의 판본 3.4.1 항목을 더한 커밋을 가리킨다. 판본 3.4.1을 검증할 때는 위 예시의 `v3.3`을 `v3.4.1`로 바꿔 실행한다.
 - Git 태그 `v3.4.2`는 판본 3.4.2 확정 커밋(`a354ce0663b8c5d570fe491eca8a05e87d7d50ee`) 위에 이 `PROVENANCE.md`의 판본 3.4.2 항목을 더한 커밋을 가리킨다. 판본 3.4.2를 검증할 때는 위 예시의 `v3.3`을 `v3.4.2`로 바꿔 실행한다.
 - Git 태그 `v3.4.3`는 판본 3.4.3 확정 커밋(`c647b860de45283879ec117b7326652bf86192ec`) 위에 이 `PROVENANCE.md`의 판본 3.4.3 항목을 더한 커밋을 가리킨다. 판본 3.4.3을 검증할 때는 위 예시의 `v3.3`을 `v3.4.3`으로 바꿔 실행한다.
+- Git 태그 `v3.4.4`는 판본 3.4.4 확정 커밋(`b19918a206b1d11dce57de0f35951d84516620fa`) 위에 이 `PROVENANCE.md`의 판본 3.4.4 항목을 더한 커밋을 가리킨다. 판본 3.4.4를 검증할 때는 위 예시의 `v3.3`을 `v3.4.4`로 바꿔 실행한다.
 - 위 `sha256sum` 출력이 아래 판본 항목의 파일별 SHA-256과 모두 같으면, 그 판본의 원본 파일을 그대로 받은 것이다.
 - 편집기에서 줄바꿈이 바뀌지 않도록, 해시는 저장소 원본 커밋을 그대로 체크아웃해 계산한다.
 
@@ -142,3 +143,24 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
   - code/responsibility_layer_v2_2.py: 43ace0abfd9ae969ddf054b47fe7d720e0a1bfae4a3e9fe0f086ec3e27c1ab4e (무변경)
 - 이 판본에서 바뀐 것: **5가지 정합성·라이선스 확인 보완.** 새 철학 사유 없음. ① `docs/index.html`의 `<link rel="alternate">` 제목 3곳과 맨 아래 영문 경로 안내에 남아 있던 옛 5분할 경계(`Part 1 §0–§1`·`Part 2 §2-1~§2-12`·`Part 3 §2-13~§2-17`)를 실제 분할본 경계로 통일하고, 3.4.3 본문 증가로 Part 1이 100,000바이트를 넘게 되어 5분할 경계를 `Part 1 §0, §1-1 / Part 2 §1-2~§1-7, §2-1~§2-9 / Part 3 §2-10~§2-18, §3 / Part 4 §4~§7 / Part 5 §8~§12`로 다시 나눔(87,481 / 91,157 / 93,150 / 97,446 / 86,904 bytes, 각 100,000바이트 이하, 재조립 마스터 일치). ② `README.md` 저장소 구조 표·원문 직접 링크 목록에 `PROVENANCE.md` 추가. ③ English abstract·영문 첫 문장(README·§0-2·`docs/index.html`·`llms.txt`)이 "live one day longer"(물리적 수명)로 읽히지 않도록, 창안자 확정 뜻(물리적 수명(lifespan)이 아니라 **눈높이와 태도** — altitude/stance rather than physical lifespan —, 전승은 시간의 쌓임)을 첫 문장 안에 넣음(원래 명제 표현은 역사적 기록으로 보존). ④ 씨알 정의를 창안자 확정 정의(§1-1 "존재 안에 내재한 고유한 가능성의 근원이며, 관계와 조건에 따라 드러나는 잠재적 기반", 세 겹)로 맞추고 "심어진 가능성이 살아남아 알맹이가 된 것"은 `[AI·피클]` 「한 장」의 압축 표현으로 병기(§1-2 3번에 명시). ⑤ GitHub 라이선스 분류 `Other` 원인 확인 — `LICENSE`는 CC BY-NC 4.0 공식 영문 legal code 전문(무변경). GitHub API `repos/sw22t9uy-droid/experience-layer-philosophy`의 `.license` = `{"key":"other","name":"Other","spdx_id":"NOASSERTION"}`. GitHub의 라이선스 감지기(`licensee`)는 OSI/SPDX 오픈소스 라이선스만 자동 인식하고, `licensee`의 CC 목록에는 `cc-by-4.0`·`cc-by-sa-4.0`·`cc0-1.0`만 있으며 CC BY-NC 4.0은 없다(비영리·변경금지 계열을 CC BY로 오감지하지 않도록 막는 `CC_FALSE_POSITIVE_REGEX`도 있다). 즉 **CC BY-NC 4.0에 대한 GitHub 플랫폼 정책상 정상 동작**이며 `LICENSE` 파일 형식 문제가 아니다. `README.md`·`docs/index.html`·`docs/archive.html`·`llms.txt`에 이 사실을 기록. ⑥ `docs/archive.html`·`archive-master.md`·`archive-part1~5.md`·`llms.txt`·`CONTRIBUTORS.md`·`docs/index.html` 3.4.3 동기화.
 - 외부 보관 주소: Internet Archive Wayback Machine — 2026-12-22 22:19 KST경(GitHub Pages 반영 후) `archive.html`·루트(`/`) 저장(Save Page Now)을 요청했으나 각각 기존 저장본(2026-12-22 21:17:50·20:35:20 KST, 판본 3.4/3.3 시점)이 반환됐다. 판본 3.4.3의 신규 Wayback 저장은 `미확인`이다.
+
+---
+
+## 판본 3.4.4 (2026-12-22 밤 — 씨알 정의 차이 3AI 의견 및 미해결 보류 반영)
+
+- 창안자: 성수환 (Sung Su-hwan)
+- 기록 구간: 2026-05-13 ~ 2026-12-22 22:25 KST (보완 반영: 2026-12-22 밤 22:12~22:25 대화)
+- 공개 주소: https://github.com/sw22t9uy-droid/experience-layer-philosophy
+- 읽기 주소: https://sw22t9uy-droid.github.io/experience-layer-philosophy/
+- 라이선스: CC BY-NC 4.0 — 상업적 이용, 기업·기관 도입, 기업 AI 학습·활용은 별도 협의
+- 판본 확정 Git 커밋 해시: b19918a206b1d11dce57de0f35951d84516620fa
+- Git 태그: v3.4.4
+- 파일별 SHA-256 (원본 파일 기준):
+  - archive/경험층위철학-아카이브-마스터.md: 722f8c68572c5ca48bea67a788de4ac0f96679f3cf22de4408a8c17866a1cd5a
+  - README.md: ab756ca3bba6237bbb83b724146f495e697196e71dfe0c0404ef28f92d03acff
+  - LICENSE: 145bca67bb8a396dc66c5a83feb9924ff0a327575c3c39e4e953a2a534ba7823 (3.4.3과 동일 — 무변경)
+  - COPYRIGHT_POLICY.md: 32f9c07d03a858ea019c05dcdd5131bf2e3e7cf551382c07cee02470ad12088b (무변경)
+  - code/responsibility_layer_v2_2.py: 43ace0abfd9ae969ddf054b47fe7d720e0a1bfae4a3e9fe0f086ec3e27c1ab4e (무변경)
+- 이 판본에서 바뀐 것: **씨알(Ssi-al) 정의 차이 3AI 의견 및 미해결 보류 반영.** 새 철학 사유의 확정 없음. ① `sources/2026-12-22-씨알-정의-차이-3AI-의견.md`(9,527 bytes) 신설 — 2026-12-22 22:12~22:25 KST 피클 앱 대화 기록에서 `[인간·성수환]` 발화(22:12 뮤즈 검증 5항목 전달, 22:25 "보태야지.. 그리고. / 너도 의견을 달아야하고 의견자로 명시 해줘")와 수환님이 붙여 전달한 `[AI·챗지피티]`(ChatGPT, 22:21, 전달 표기 `[AI·ChatGPT]`)·`[AI·제미나이]`(Gemini, 22:24) 의견, 창안자 요청으로 의견자로 명시된 `[AI·피클]` 의견(22:25)을 각 의견자 명시로 원문 보존(상태: 의견(제안·미해결)). ② 아카이브 `§1-2`에 「씨알 — 두 표현의 관계에 대한 3AI 의견」 추가 — 창안자 확정 정의(§1-1) 및 ChatGPT가 인용한 12월 15일 발언("가능성·상호작용 조건·층위가 함께 존재하는 상태")과 `[AI·피클]` 「한 장」의 압축 표현("심어진 가능성이 살아남아 알맹이가 된 것")을 통일하지 않고 병기. ChatGPT는 4번 '씨알 정의 차이'를 **매우 중요**로 보고 두 표현을 형성·생존의 과정 vs 조건들의 동시적 존재로 읽으며 맥락·시간 순서 보존·창안자 규정으로 미해결 보류, 뮤즈 기여 분리, "오류가 발생했을 때 그 오류조차 잃어버리지 않는 철학"을 강조. 제미나이는 **시간축(과정) vs 구조축(조건)**으로 읽으며 지금 통일하면 사유의 이동 경로가 지워진다며 5원칙에 따라 미해결 보류를 제안. 피클은 "심어진 가능성이 살아남아 알맹이가 된 것"이 12월 15일 피클이 「한 장」 요약에서 비유적으로 압축해 적은 문장임을 밝히고, **① 창안자 원형·확정 정의(가능성·상호작용 조건·층위 기반)와 ② AI의 비유적 요약('알맹이')의 층위 차이**를 먼저 구별한 뒤 과정(시간)과 조건(구조)의 연결은 창안자가 규정할 미해결로 남기는 것이 가장 정직하다는 의견. ③ 아카이브 `§2-19`(2026-12-22 22:12~22:25 대화 기록)·`§6-5 35`(열린 질문 **"씨알의 두 표현 — 형성·생존의 과정(시간축)과 가능성·상호작용 조건·층위의 동시 존재(구조축)의 관계 규정"**) 추가, `§8-5`에 `[AI·챗지피티]`·`[AI·제미나이]`·`[AI·피클]` 세 의견자의 기여·의견을 각각 분리 명시(표제 `Muse·Claude·씨알 3AI 의견`), `§7-1`~`§7-3`·`§8-1`~`§8-4`·머리말·`§0-2` English abstract Version 3.4.4·`§0-4` JSON-LD(`version` 3.4.4)·`§0-5` 채널 표 1행 갱신. ④ 5분할 경계 `Part 3 (§2-10~§2-19, §3)`로 갱신(93,179 / 94,693 / 98,883 / 99,857 / 93,486 bytes, 각 100,000바이트 이하, 재조립 마스터 일치). ⑤ `README.md`(FAQ Q12·영문 Version 3.4.4·키워드·저장소 구조·참여 AI 표·원문 링크)·`llms.txt`(Q&A·읽기 순서·원문 링크)·`docs/index.html`(Alternate 제목·JSON-LD FAQ·FAQ Q12·씨알 카드·키워드)·`docs/archive.html`·`docs/archive-master.md`·`docs/archive-part1~5.md`·`CONTRIBUTORS.md`(씨알 정의 차이 3AI 의견 표) 3.4.4 동기화. ⑥ 어느 표현도 다른 표현으로 통일하지 않았고, 어느 AI의 의견도 정본으로 승격하지 않았다(10대 기록·편찬 원칙).
+- 외부 보관 주소: Internet Archive Wayback Machine — 판본 3.4.4의 신규 Wayback 저장은 `미확인`이다(기존 저장본은 2026-12-22 21:17:50 `archive.html`·20:35:20 루트, 판본 3.4/3.3 시점).
+
