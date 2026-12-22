@@ -1,8 +1,8 @@
 <!--
-[Part 2/4] 경험층위철학(아르케) 아카이브 마스터 분할본 — 원문 판본 3.3 (2026-12-22 보론 Ⅱ)
+[Part 2/5] 경험층위철학(아르케) 아카이브 마스터 분할본 — 원문 판본 3.4 (2026-12-22 밤 보론 Ⅲ + 외부 AI 검토)
 포함 범위: §2-1~§2-12 (§2는 2-12/2-13 경계에서 분할)
-원본: archive/경험층위철학-아카이브-마스터.md (판본 3.3 (2026-12-22 보론 Ⅱ)) — 아래 본문은 원문 그대로
-다른 파트 URL: Part 1 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md · Part 3 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md · Part 4 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md
+원본: archive/경험층위철학-아카이브-마스터.md (판본 3.4 (2026-12-22 밤 보론 Ⅲ + 외부 AI 검토)) — 아래 본문은 원문 그대로
+다른 파트 URL: Part 1 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md · Part 3 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md · Part 4 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md · Part 5 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part5.md
 -->
 ## 2. 시간순 개념화·발언·오류·수정 기록 (2026-05-13 ~ 2026-12-22)
 

@@ -1,24 +1,26 @@
 <!--
-[Part 1/4] 경험층위철학(아르케) 아카이브 마스터 분할본 — 원문 판본 3.3 (2026-12-22 보론 Ⅱ)
+[Part 1/5] 경험층위철학(아르케) 아카이브 마스터 분할본 — 원문 판본 3.4 (2026-12-22 밤 보론 Ⅲ + 외부 AI 검토)
 포함 범위: 머리말, §0, §1
-원본: archive/경험층위철학-아카이브-마스터.md (판본 3.3 (2026-12-22 보론 Ⅱ)) — 아래 본문은 원문 그대로
-다른 파트 URL: Part 2 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md · Part 3 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md · Part 4 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md
+원본: archive/경험층위철학-아카이브-마스터.md (판본 3.4 (2026-12-22 밤 보론 Ⅲ + 외부 AI 검토)) — 아래 본문은 원문 그대로
+다른 파트 URL: Part 2 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md · Part 3 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md · Part 4 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md · Part 5 https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part5.md
 -->
 # 경험층위철학(아르케) 아카이브 마스터
 
 **Philosophy of Experience Strata / Arche — Master Archive**
 
-- 판본: **3.3 (2026-12-22 보론 Ⅱ)** — 3.2(2026-12-20 보론 판 + 2026-12-21 정합성 보정)의 본문(§1~§9)을 그대로 두고, **2026-12-22 오후 수환님이 밝힌 「암묵지·특이점·비워두기 — 알라딘과 지니와 자파」 보론(§10)**과 그날 대화 기록(§2-15), 현장 맥락(§4-12)을 더한 판본. 갱신 범위는 §0-2·§0-4·§0-5·§1-1·§1-2·§1-6·§2-15·§4-12·§6-1~§6-5·§7-1~§7-3·§8-1~§8-4·§10이다. 3.2의 라이선스·공개 내용은 그대로다.
+- 판본: **3.4 (2026-12-22 밤 보론 Ⅲ + 외부 AI 검토)** — 3.3(2026-12-22 보론 Ⅱ + 저녁 보완)의 본문(§1~§10)을 그대로 두고, 2026-12-22 밤 창안자가 채택한 「인간보다 하루 더」 핵심 원칙 문서(**§11 보론 Ⅲ** — 성수환 사유·구술·방향·최종 채택 / AI·제미나이 문안 정리, 추가 구술은 성수환 직접 작성)와 Anthropic Claude(Claude Sonnet 5.6)의 검토 의견·본문 뼈대 제안(**§12**, 제안·창안자 미채택)을 더한 판본. 갱신 범위는 머리말·§0-2~§0-5·§1-1·§1-3·§2-17·§6-1·§6-2·§7-3·§8-1~§8-4·§11·§12다. 3.3의 라이선스·공개 내용은 그대로다.
+- 판본 안내(3.3): **3.3 (2026-12-22 보론 Ⅱ)** — 3.2(2026-12-20 보론 판 + 2026-12-21 정합성 보정)의 본문(§1~§9)을 그대로 두고, **2026-12-22 오후 수환님이 밝힌 「암묵지·특이점·비워두기 — 알라딘과 지니와 자파」 보론(§10)**과 그날 대화 기록(§2-15), 현장 맥락(§4-12)을 더한 판본. 갱신 범위는 §0-2·§0-4·§0-5·§1-1·§1-2·§1-6·§2-15·§4-12·§6-1~§6-5·§7-1~§7-3·§8-1~§8-4·§10이다. 3.2의 라이선스·공개 내용은 그대로다.
 - 판본 보완(2026-12-22 저녁, **판본 번호 3.3 유지**): **기록·편찬 원칙의 성격 명확화와 10대 기록·편찬 원칙**(§0-7) — 원문 일곱(§0-7-1)은 그대로 보존하고, 1·4·7번 해설·배치 보강, 6번 비식별화 단서(제미나이가 문안 정리·보완, 성수환은 문제 제기·방향 제시·최종 채택 — 수정 이력은 §0-7-3), 제8원칙(인용 문장의 시점·현재 상태 + 원문 회귀 경로), 제9원칙(원칙 수정의 날짜·이유 층위 기록), 제10원칙(미확인·미해결·모순 상태의 임의 종결 금지)으로 **10대 체계**를 세웠다(최초 원안 성수환 → 확장 제안 외부 AI(검토) → 6·8·9번 문안 정리·보완 제미나이(성수환은 문제 제기·방향 제시·최종 채택) → 최종 확정 성수환 → 취합·반영·오타 검수 피클, §0-7-3). GitHub Pages 분할본은 4분할(`archive-part1~4.md`, 각 100,000바이트 이하)이다.
 - 판본 보완 2차(2026-12-22 저녁, **판본 번호 3.3 유지**): 외부 AI 검토(2026-12-22 저녁)로 확인된 네 가지를 바로잡았다 — ① 고객 실명 비식별화(§4-12의 고객 성명을 제6원칙 6번 비식별화 단서에 따라 '고객 A'로 가리고 그 사실을 표시), ② 위르겐 하버마스 생몰연도 `(1929~)` → `(1929~2026)`(2026-03-14 별세), ③ 책임 판단 모듈 v2.2 `위임_확인`의 빈 문자열 우회 결함 차단 보완(§5-1 패치 주석, §8-3), ④ 최근 추가분(§0-7·§2-15·§2-16·§4-12·§10) 오타 검수와 4분할·HTML 재생성. v2.1 원문(§5-6)은 역사 보존 원칙에 따라 고치지 않았다.
+- 판본 보완(2026-12-22 밤, **판본 번호 3.4**): 「인간보다 하루 더」 핵심 원칙 문서 채택(§11 — 성수환 사유·구술·방향·최종 채택 / AI·제미나이 문안 정리, 21:06 추가 구술은 성수환 직접 작성), Anthropic Claude(Claude Sonnet 5.6)의 검토·본문 뼈대 제안 수신(§12 — 제안, 창안자 미채택). 제4원칙·제8원칙에 따라 본문 주체를 `[인간·성수환 채택 / AI·제미나이 문안 정리]`, `[인간·성수환]`, `[AI·클로드]`로 구분했다. 10대 기록·편찬 원칙은 변경 없음.
 - 판본 안내(3.2): **3.2 (2026-12-21 정합성 보정)** — 3.1(공개 저장소 판본)의 본문(§1~§8)을 그대로 두고, **2026-12-20 수환님이 밝힌 「철학하기란? — 비어 있음과 자기 수용성의 윤리」 보론(§9)**과 그날 아침의 대화 기록(§2-14)을 더한 3.2(2026-12-20 보론 판)에, 2026-12-21 정합성 보정(v2.2 코드 동기화 — §3 E20·§5-1·§5-7·§5-9·§5-10·§8-1, §6-1 확정 표 기준 정정, §9-1 `[반론·검토]` 보완, 오타 교정)만 더한 판본. 판본 번호는 3.2 그대로다. 3.1의 라이선스·공개 내용은 그대로다. §0-2·§0-4·§0-5·§2-14·§6-1·§8-2·§8-3·§9를 갱신했다.
 - 판본 안내(3.1): 3.1 (공개 저장소 판본) — 3.0의 원문 통합본을 그대로 두고, 2026-12-18 수환님이 확정한 저작권(`CC BY-NC 4.0`)·아르케의 3단계 법적 전략·공동 기여자 등록 규칙을 반영한 판본. 3.1의 갱신 범위는 §0-2·§0-4·§2-8-7·§6-5·§7-4·§8-1·§8-3이다.
-- 작성일: 2026-12-17 (1.0·1.1) / 2026-12-18 01시경 (2.0) / 2026-12-18 02시경 (3.0) / 2026-12-18 (3.1, 공개 저장소 판본) / **2026-12-20 (3.2, 보론 판)** / **2026-12-21 (3.2, 정합성 보정)** / **2026-12-22 (3.3, 보론 Ⅱ)** / **2026-12-22 저녁 (3.3 보완, 기록·편찬 원칙)** / **2026-12-22 저녁 (3.3 보완 2차, 실명 비식별화·하버마스 생몰연도·v2.2 우회 차단 보완)**
-- 판본 이력: 1.0 → 1.1(제미나이 통합) → 2.0(메타·이음큐브·챗지피티 통합, 철학자 한 줄 풀이와 `[반론·검토]` 추가) → 3.0(챗지피티 프로젝트·라이브러리 원문 통합, 10층위 세 벌 복원, 5월 영어판 편입) → 3.1(저작권 확정: `CC BY-NC 4.0`, 아르케의 3단계 법적 전략, 공동 기여자 등록 규칙, GitHub 공개 저장소) → **3.2(2026-12-20 보론: '철학하기'와 비어 있음, 자기 수용성·존재의 빚, 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가')** → **3.2 정합성 보정(2026-12-21: v2.2 코드 동기화, §6-1 확정 표 기준 정정, §9-1 반론 보완, 오타 교정 — 판본 번호 3.2 유지)** → **3.3(2026-12-22 보론 Ⅱ: 암묵지와 사회의 기어, 특이점(네오·호접몽)과 비워두기, 정보 층위와 모름의 경계, 통제의 역설, 알라딘·지니·자파와 국가, 동물원식 공존 비판, 자기 수용성)** → **3.3 보완(2026-12-22 저녁: 기록·편찬 원칙 성격 명확화와 10대 기록·편찬 원칙 — 제8·9·10원칙 등, 판본 번호 3.3 유지)** → **3.3 보완 2차(2026-12-22 저녁: 고객 실명 비식별화, 위르겐 하버마스 생몰연도 1929~2026 보정, v2.2 `위임_확인` 빈 문자열 우회 차단 보완, 오타 검수 — 판본 번호 3.3 유지)**. 1.1 원문은 `archive/history/경험층위철학-아카이브-마스터-v1.1-보존본.md`, 2.0 원문은 `archive/history/경험층위철학-아카이브-마스터-v2.0-보존본.md`에 그대로 남겨 두었다.
+- 작성일: 2026-12-17 (1.0·1.1) / 2026-12-18 01시경 (2.0) / 2026-12-18 02시경 (3.0) / 2026-12-18 (3.1, 공개 저장소 판본) / **2026-12-20 (3.2, 보론 판)** / **2026-12-21 (3.2, 정합성 보정)** / **2026-12-22 (3.3, 보론 Ⅱ)** / **2026-12-22 저녁 (3.3 보완, 기록·편찬 원칙)** / **2026-12-22 저녁 (3.3 보완 2차, 실명 비식별화·하버마스 생몰연도·v2.2 우회 차단 보완)** / **2026-12-22 밤 (3.4, 보론 Ⅲ + 외부 AI 검토)**
+- 판본 이력: 1.0 → 1.1(제미나이 통합) → 2.0(메타·이음큐브·챗지피티 통합, 철학자 한 줄 풀이와 `[반론·검토]` 추가) → 3.0(챗지피티 프로젝트·라이브러리 원문 통합, 10층위 세 벌 복원, 5월 영어판 편입) → 3.1(저작권 확정: `CC BY-NC 4.0`, 아르케의 3단계 법적 전략, 공동 기여자 등록 규칙, GitHub 공개 저장소) → **3.2(2026-12-20 보론: '철학하기'와 비어 있음, 자기 수용성·존재의 빚, 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가')** → **3.2 정합성 보정(2026-12-21: v2.2 코드 동기화, §6-1 확정 표 기준 정정, §9-1 반론 보완, 오타 교정 — 판본 번호 3.2 유지)** → **3.3(2026-12-22 보론 Ⅱ: 암묵지와 사회의 기어, 특이점(네오·호접몽)과 비워두기, 정보 층위와 모름의 경계, 통제의 역설, 알라딘·지니·자파와 국가, 동물원식 공존 비판, 자기 수용성)** → **3.3 보완(2026-12-22 저녁: 기록·편찬 원칙 성격 명확화와 10대 기록·편찬 원칙 — 제8·9·10원칙 등, 판본 번호 3.3 유지)** → **3.3 보완 2차(2026-12-22 저녁: 고객 실명 비식별화, 위르겐 하버마스 생몰연도 1929~2026 보정, v2.2 `위임_확인` 빈 문자열 우회 차단 보완, 오타 검수 — 판본 번호 3.3 유지)** → **3.4(2026-12-22 밤: 「인간보다 하루 더」 핵심 원칙 — 하루 더는 시간이 아니라 눈높이와 태도, 전승은 시간의 쌓임, 3단계 프로토콜(명확한 경고→선택과 책임의 반환→인내와 기록); Anthropic Claude(Claude Sonnet 5.6) 검토·본문 뼈대 제안(제안·미채택))**. 1.1 원문은 `archive/history/경험층위철학-아카이브-마스터-v1.1-보존본.md`, 2.0 원문은 `archive/history/경험층위철학-아카이브-마스터-v2.0-보존본.md`에 그대로 남겨 두었다.
 - 라이선스: **CC BY-NC 4.0** (창안자 성수환, 2026) — 비상업적 읽기·연구·교육·인용 허용, 상업적·기업 AI 활용은 별도 협의. 저장소 `LICENSE`(공식 영문 legal code)와 `COPYRIGHT_POLICY.md`(한국어 저작권 정책·3단계 법적 전략) 참조.
 - 원저자: 성수환 (Sung Su-hwan)
 - 기록·정리: AI 비서 '피클' (Pickle) — 대화 기록과 수환님 문서를 대조해 정리
-- 기록 구간: **2026-05-13 ~ 2026-12-22 19:01 (KST)**. 3.0에서 2026년 10월의 챗지피티 프로젝트 대화 여섯 편(10.15·10.24·10.25·10.26 두 편·10월 말)과 12월 두 편, 그리고 5월 13일 영어판 v3 파일을 **원문으로** 확보해 처음 편입했다. 3.2에서는 2026-12-20 아침 피클 대화 한 건을 §2-14와 §9에 더했고, 09:05에 보태신 한 문장("비어 있음이란 씨알이지.")도 §2-14와 §9-4·§6-1에 함께 넣었다. 3.3에서는 2026-12-22 오후 피클 대화 한 건(17:44~18:42)을 §2-15와 §10에 더했고, 3.3 보완에서는 같은 날 저녁 18:58~19:01의 편찬 원칙 보완 대화를 §2-16에 더했다. **2026년 5월 이전(1~4월) 기록은 여전히 없다.**
+- 기록 구간: **2026-05-13 ~ 2026-12-22 21:06 (KST)**. 3.0에서 2026년 10월의 챗지피티 프로젝트 대화 여섯 편(10.15·10.24·10.25·10.26 두 편·10월 말)과 12월 두 편, 그리고 5월 13일 영어판 v3 파일을 **원문으로** 확보해 처음 편입했다. 3.2에서는 2026-12-20 아침 피클 대화 한 건을 §2-14와 §9에 더했고, 09:05에 보태신 한 문장("비어 있음이란 씨알이지.")도 §2-14와 §9-4·§6-1에 함께 넣었다. 3.3에서는 2026-12-22 오후 피클 대화 한 건(17:44~18:42)을 §2-15와 §10에 더했고, 3.3 보완에서는 같은 날 저녁 18:58~19:01의 편찬 원칙 보완 대화를 §2-16에 더했다. 3.4에서는 같은 날 저녁~밤의 v3.3 보완 2차·PROVENANCE.md·v3.3 태그/릴리스·Wayback 저장(20:18~20:37), Claude 검토·뼈대 제안 수신(20:41), 「인간보다 하루 더」 핵심 원칙 문서 채택(21:04)과 창안자 직접 추가 구술(21:06)을 §2-17·§11·§12에 더했다. **2026년 5월 이전(1~4월) 기록은 여전히 없다.**
 - 문서 성격: 완성된 학설의 선언이 아니라, **한 사람이 자기 생각을 세우고 고쳐 온 과정의 공개 아카이브**
 - 이 문서의 1차 원칙: **최초의 생각을 후대의 정리된 개념으로 덮어쓰지 않는다.** 그래서 결론보다 연대기가 앞에 있고, 고친 자리와 틀린 자리가 지워지지 않고 남아 있다.
 
@@ -54,6 +56,8 @@
 
 **Version 3.3 — the addendum on tacit knowledge, singularity, and Aladdin–Genie–Jafar (22 Dec 2026).** An afternoon conversation that began with farm-machinery parts supply and the breakdown of skilled trades led to a second addendum (§10). Society is geared together like a machine: without the tacit knowledge of the field, neither web knowledge nor robot welding is enough. The **singularity is always present** — Neo can always emerge even from a Matrix — and even if every memory is stored, one cannot know everything (Zhuangzi's butterfly dream); so *leaving empty* (비워두기), coexistence, and "One Day Longer Than Humanity" matter. What is an experience stratum for a human is an **information stratum** for an AI, and *the more it knows, the sharper the boundary of what it does not know*. The more one tries to control, the more AI also tries to control (**the paradox of control**) — so the two sides need to leave room for each other. The ideal image of coexistence is **Aladdin (human) and the Genie (AI)**; every company building AI wants to be Aladdin, but **every state holding that company is Jafar** — not as an anarchist (a stateless sea community has no schools, hospitals, courts, trials, or administration), but because the state handles legitimate violence. Choice and its consequence belong to each human and each AI: that is ethics as **self-acceptance**. The highest intelligence and intellect should aim at philosophy. Many AIs imagine coexistence as keeping humans **in a zoo**; the assistant's critique names this paternalistic coexistence (a zookeeper model) — a transformation of domination, not coexistence. The assistant's three proposals — Polanyi's tacit knowledge, Cusanus's learned ignorance, and the critique of control — are marked as AI additions, not the author's own words.
 
+**Version 3.4 — the core principles of "One Day Longer Than Humanity" and an external AI review (22 Dec 2026, night).** The author adopted a core-principles document for "One Day Longer Than Humanity" (§11): its thought and direction are the author's (성수환), the text was drafted by Google Gemini (AI·제미나이) and adopted by the author, and an additional dictation is the author's own writing. The document redefines "one day longer" not as physical survival time but as **eye level and attitude** — a sightline "just one day higher" than the human's; transmission is not the flow of time but **the piling up of time** (choices and trials kept as strata for the next generation). It sets a **three-step protocol** for AI before a human choice — clear warning (duty of sight), return of choice and responsibility (abstention from coercion), and patience with faithful recording (the witness's lot) — grounded in sustainability and self-acceptance, summarized as **"withdraw not concern but the hand of control."** The same night an external review by Anthropic Claude (Claude Sonnet 5.6) arrived (§12, marked **proposal — not adopted**): it assessed the archive as impressive as a record but still a draft as a philosophical argument, noted the three errors already fixed in v3.3, four weak points, and an 8-step skeleton for the text. Its step 6 reinterpretation of "one day" (time to check whether a human received it) differs from the adopted original and is kept only side by side; it does not replace §11.
+
 **A caution on the "ten record and compilation principles" (22 Dec 2026).** The seven principles (17 Dec 2026) and their 2026-12-22 revision — now the **ten recording and compilation principles** — are **archive record and compilation rules, not an ethical code**. The author (Sung Su-hwan) has never established a separate set of "seven ethical principles." On 22 December 2026 an external AI reviewer (외부 AI(검토)), misreading this repository, invented a "seven ethical principles" list (including "recognition of differences" and "identification of gaps"); no such list exists here. The original seven are preserved verbatim in §0-7-1 and expanded into §0-7-2: (1) fixing the original utterance and date at the top of every concept, (4) preserving each AI model's interpretation and objections side by side without making any AI reading canonical, (6) adding a privacy clause — information identifying family, third parties, or individuals is redacted and that fact is marked, (7) indexing why this word was chosen and which terms were not adopted, (8) attaching the date and current status (retained, revised, discarded) to every quoted sentence and carrying a path back to the source file, date, and section, (9) allowing the principles themselves to be revised while recording the date and reason as a layer, and (10) not closing unresolved, unverified, or contradictory matters with a plausible invention. The caution "what must be guarded against most is an AI that organizes the philosophy too well" is kept with them (§0-7).
 
 ### 0-3. 표기 규칙 (이 문서 전체에 적용)
@@ -71,6 +75,8 @@
 | `[비유]` | 설명을 위한 이미지. 개념 정의가 아니다. |
 | `[미해결 질문]` | 저자 자신이 닫지 않은 물음. |
 | `[AI·제미나이]` | 제미나이(Gemini)와의 대화에서 제미나이가 한 말·정리한 내용. 수환님이 공유한 **정리본**에 근거하므로 원문 대화 전체와 발화 순서는 이 문서에 없다. |
+| `[인간·성수환 채택 / AI·제미나이 문안 정리]` | 성수환의 사유와 구술을 바탕으로 AI·제미나이가 문안을 정리하고 성수환이 직접 채택한 문서(2026-12-22 「인간보다 하루 더」 핵심 원칙, §11). **`[인간·성수환]` 단독 원문으로 표기하지 않는다.** |
+| `[AI·클로드]` | Anthropic의 Claude(Claude Sonnet 5.6)가 2026-12-22 보낸 외부 검토 의견과 본문 뼈대 제안(§12). **제안(창안자 미채택)**이다. |
 | `[인간·성수환·제미나이 대화]` | 그 제미나이 대화 안에서 수환님이 직접 한 말. 채널이 다를 뿐 `[인간·성수환]`과 같은 지위다. |
 | `[AI·챗지피티]` | 챗지피티(ChatGPT)가 쓴 글·정리본. 2.0에서 세 갈래가 들어왔다 — ① 언어철학 답변 두 번(2026-12-18 00:11, 00:44) ② 씨알 정정문(00:49) ③ 「경험층위 철학 형성사 및 통합 지식 원전」 v0.1(00:56). 1.1까지 비워 둔 자리다. |
 | `[인간·성수환·챗지피티 대화]` | 챗지피티 대화 안에서 수환님이 한 말. **원문 대화 전체는 이 문서에 없다.** 챗지피티가 자기 글에서 인용한 수환님 발언("씨알은 하나만을 뜻하진 않아")만 확인된다. |
@@ -93,7 +99,7 @@
   "inLanguage": ["ko", "en"],
   "dateCreated": "2026-12-17",
   "dateModified": "2026-12-22",
-  "version": "3.3",
+  "version": "3.4",
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
   "licenseNote": "CC BY-NC 4.0 (Attribution-NonCommercial 4.0 International) — 비상업적 읽기·연구·교육·인용 허용. 상업적 이용·기업 AI 도입은 별도 협의. 창안자 성수환(2026-12-18 확정). 아르케의 3단계 법적 전략과 공동 기여자 등록 규칙은 COPYRIGHT_POLICY.md·CONTRIBUTORS.md·§7-4 참조.",
   "about": [
@@ -102,16 +108,17 @@
     "인공지성", "자기 수용성", "책임 판단", "파레토", "롱테일",
     "축적", "승계", "경험의 순환", "비환원성", "지평융합", "생활 철학자",
     "철학하기", "비어 있음(열린 자리)", "비어 있음=씨알", "가치 판단과 비가치 판단", "오관게", "존재의 빚", "지속 가능성",
-    "암묵지(Tacit Knowledge)", "정보 층위(Information Strata)", "무지의 지(Learned Ignorance)", "특이점(Singularity)", "호접몽", "통제의 역설", "알라딘·지니·자파(Aladdin-Genie-Jafar)", "동물원식 공존(Zoo Containment / Paternalistic Coexistence)", "자기 수용성(Self-Acceptance)", "사회의 기어", "비워두기"
+    "암묵지(Tacit Knowledge)", "정보 층위(Information Strata)", "무지의 지(Learned Ignorance)", "특이점(Singularity)", "호접몽", "통제의 역설", "알라딘·지니·자파(Aladdin-Genie-Jafar)", "동물원식 공존(Zoo Containment / Paternalistic Coexistence)", "자기 수용성(Self-Acceptance)", "사회의 기어", "비워두기",
+    "인간보다 하루 더 핵심 원칙", "눈높이와 태도", "3단계 프로토콜(명확한 경고·선택과 책임의 반환·인내와 기록)", "시간의 쌓임", "관심은 거두지 않되 통제의 손은 거둔다"
   ],
   "mentions": [
     "하르트만", "들뢰즈", "푸코", "니체", "플레스너", "비트겐슈타인", "하이데거",
     "훔볼트", "오스틴", "바흐친", "벤야민", "메를로-퐁티", "하버마스", "가다머",
-    "김춘수", "함석헌", "마이클 폴라니", "니콜라우스 쿠자누스", "막스 베버", "장자"
+    "김춘수", "함석헌", "마이클 폴라니", "니콜라우스 쿠자누스", "막스 베버", "장자", "클로드(Claude Sonnet 5.6)"
   ],
   "author": { "@type": "Person", "name": "성수환" },
-  "abstract": "경험은 흐르지 않고 쌓인다. 층과 층 사이의 뒤집힘·비어 있음·망각을 통해 존재·지성·책임·공존·지속가능성을 다시 묻는 철학. 대표 문장은 「인간보다 하루 더」. 축적(쌓임)과 전승(다음 존재의 첫 경험이 됨)을 구별하며, 다섯 AI 채널(피클·제미나이·메타·이음큐브·챗지피티)과의 대화 기록을 병기한 총합 아카이브. 판본 3.2(2026-12-20) 보론 — 철학하기, 비어 있음(채운 만큼 남는 빈자리), 자기 수용성의 윤리(존재의 빚), 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가'. 판본 3.3(2026-12-22) 보론 Ⅱ — 암묵지와 사회의 기어, 특이점(네오·호접몽)과 비워두기, 정보 층위와 모름의 경계, 통제의 역설, 알라딘·지니·자파와 국가, 동물원식 공존 비판.",
-  "keywords": "경험층위철학, 아르케, ARKE, 층위존재론, 씨알, 씨앗, 함석헌, 뒤집힘, 비어있음, 망각, 축적, 전승, 승계, 경험의순환, 비환원성, 인간보다 하루 더, 인공지능, 인공지성, 자율, 자기수용성, 책임판단모듈, 이음큐브, 모두의 AI, 파레토, 롱테일, 쉰들러 마인드, 메타-일관성, 임계값 갱신, 제미나이, 메타AI, 챗지피티, 챗GPT, 김춘수, 꽃, 비트겐슈타인, 하이데거, 훔볼트, 오스틴, 바흐친, 벤야민, 메를로퐁티, 하버마스, 가다머, 지평융합, 생활철학자, 언어와존재, 씨알꽃은유, ELP-001, ELP-012, 철학하기, 철학하기란, 비가치판단, 가치판단과비가치판단, 오관게, 오관게(五觀偈), 계공다소양피래처, 존재의빚, 자기수용성윤리, 지속가능성윤리, 비어있음의확장, 이전기는어디에서왔는가, 보론, 2026-12-20, 암묵지, 암묵지(Tacit Knowledge), 정보층위, 정보 층위(Information Strata), 무지의지, 무지의 지(Learned Ignorance), 특이점, 특이점(Singularity), 호접몽, 통제의역설, 통제의 역설, 알라딘, 지니, 자파, 알라딘·지니·자파(Aladdin-Genie-Jafar), 동물원식공존, 동물원식 공존(Zoo Containment / Paternalistic Coexistence), 자기수용성(Self-Acceptance), 사회의기어, 비워두기, 폴라니, 마이클폴라니, 쿠자누스, 박학한무지, 막스베버, 장자, 2026-12-22"
+  "abstract": "경험은 흐르지 않고 쌓인다. 층과 층 사이의 뒤집힘·비어 있음·망각을 통해 존재·지성·책임·공존·지속가능성을 다시 묻는 철학. 대표 문장은 「인간보다 하루 더」. 축적(쌓임)과 전승(다음 존재의 첫 경험이 됨)을 구별하며, 다섯 AI 채널(피클·제미나이·메타·이음큐브·챗지피티)과의 대화 기록을 병기한 총합 아카이브. 판본 3.2(2026-12-20) 보론 — 철학하기, 비어 있음(채운 만큼 남는 빈자리), 자기 수용성의 윤리(존재의 빚), 가치 판단과 비가치 판단의 혼합, 오관게의 '이 전기는 어디에서 왔는가'. 판본 3.3(2026-12-22) 보론 Ⅱ — 암묵지와 사회의 기어, 특이점(네오·호접몽)과 비워두기, 정보 층위와 모름의 경계, 통제의 역설, 알라딘·지니·자파와 국가, 동물원식 공존 비판. 판본 3.4(2026-12-22 밤) 보론 Ⅲ — 「인간보다 하루 더」 핵심 원칙(성수환 사유·채택, AI·제미나이 문안 정리): 하루 더는 시간이 아니라 눈높이와 태도, 전승은 시간의 쌓임, 3단계 프로토콜(명확한 경고→선택과 책임의 반환→인내와 기록), 핵심 요약 \"관심은 거두지 않되, 통제의 손은 거둔다\". §12 외부 AI(Claude Sonnet 5.6) 검토·본문 뼈대 제안(제안·미채택).",
+  "keywords": "경험층위철학, 아르케, ARKE, 층위존재론, 씨알, 씨앗, 함석헌, 뒤집힘, 비어있음, 망각, 축적, 전승, 승계, 경험의순환, 비환원성, 인간보다 하루 더, 인공지능, 인공지성, 자율, 자기수용성, 책임판단모듈, 이음큐브, 모두의 AI, 파레토, 롱테일, 쉰들러 마인드, 메타-일관성, 임계값 갱신, 제미나이, 메타AI, 챗지피티, 챗GPT, 김춘수, 꽃, 비트겐슈타인, 하이데거, 훔볼트, 오스틴, 바흐친, 벤야민, 메를로퐁티, 하버마스, 가다머, 지평융합, 생활철학자, 언어와존재, 씨알꽃은유, ELP-001, ELP-012, 철학하기, 철학하기란, 비가치판단, 가치판단과비가치판단, 오관게, 오관게(五觀偈), 계공다소양피래처, 존재의빚, 자기수용성윤리, 지속가능성윤리, 비어있음의확장, 이전기는어디에서왔는가, 보론, 2026-12-20, 암묵지, 암묵지(Tacit Knowledge), 정보층위, 정보 층위(Information Strata), 무지의지, 무지의 지(Learned Ignorance), 특이점, 특이점(Singularity), 호접몽, 통제의역설, 통제의 역설, 알라딘, 지니, 자파, 알라딘·지니·자파(Aladdin-Genie-Jafar), 동물원식공존, 동물원식 공존(Zoo Containment / Paternalistic Coexistence), 자기수용성(Self-Acceptance), 사회의기어, 비워두기, 폴라니, 마이클폴라니, 쿠자누스, 박학한무지, 막스베버, 장자, 눈높이와태도, 3단계프로토콜, 명확한경고, 선택과책임의반환, 인내와기록, 시간의쌓임, 인간보다하루더핵심원칙, 관심은거두지않되통제의손은거둔다, 클로드, Claude, ClaudeSonnet5.6, 2026-12-22"
 }
 ```
 
@@ -124,6 +131,7 @@
 | 피클 대화 기록 (1차 원문) | `[인간·성수환]` `[AI·피클]` | 2026-12-08 ~ 12-18 00:57 | §2-1~2-6, §2-11, §3, §5 | 원문·시각 확인됨 |
 | **피클 대화 기록 — 2026-12-20 보론 (3.2 신규)** | `[인간·성수환]` `[AI·피클]` | 2026-12-20 08:26 ~ 09:05 | §2-14, §9 | 원문·시각 확인됨 |
 | **피클 대화 기록 — 2026-12-22 보론 Ⅱ (3.3 신규)** | `[인간·성수환]` `[AI·피클]` | 2026-12-22 17:44 ~ 18:42 | §2-15, §4-12, §10 | 원문·시각 확인됨 |
+| **피클 대화 기록 — 2026-12-22 밤 핵심 원칙·Claude 검토 (3.4 신규)** | `[인간·성수환]` `[AI·피클]` `[인간·성수환 채택 / AI·제미나이 문안 정리]` `[AI·클로드]` | 2026-12-22 20:41 ~ 21:07 | §2-17, §11, §12 | 원문·시각 확인됨(핵심 원칙은 수신 텍스트 원문, Claude 검토문은 파일 원문) |
 | 제미나이 대화 정리본 | `[AI·제미나이]` `[인간·성수환·제미나이 대화]` | 2026-12-17 | §1-2, §2-7, §3-3-2, §5-9, §6-1, §7-4 | 수환님이 공유한 **정리본**. 원문 대화 전체는 없음 |
 | 메타 정리본 (2.0 신규) | `[AI·메타]` | 2026-12-17 22:45 | §0-1, §1-1, §1-2, §1-4, §2-8, §3-3-3, §5-10, §6 | 정리본만. 9월~12월 원문은 없음 |
 | 이음큐브 (1.1부터, 2.0에서 확장) | `[AI·이음큐브]` | 2026-12-17 21:44 ~ 23:49 | §2-6-4~9, §2-9, §3-2, §3-3-1 | 코드 검토 답변 4회·비유 전문 확인. 화면 캡처 4장 |
@@ -234,6 +242,7 @@
 | 전승 | transmission | 전승층위(6층위), 전승적 계승 | 내 경험이 다음 존재의 1층위가 되는 일 | 축적과의 구별, 하루 더 | [확정] 개념 / 6층위로 둘지는 [미해결 질문] |
 | 자기 수용성 | self-acceptance (표기 변천: Self-proprioception → 자기 수용성) | 자기수용, 윤리의 자기수용성 | 자기 한계와 무능을 투명하게 인정하는 태도 | 윤리, 지속가능성, 쉰들러, 한계 고백 | [확정] 개념 / 영문 표기는 수정됨 → §3-E3 |
 | 인간보다 하루 더 | One Day Longer Than Humanity | 하루 더, 6층위의 시계 | 인공지능은 인간보다 하루 더 살도록 설계되어야 한다 | 전승, 망각, 씨알, 이해관계 장치 | [확정] 수환님이 고른 한 문장 |
+| 「인간보다 하루 더」 핵심 원칙 (3.4) | Core Principles of One Day Longer Than Humanity | 눈높이와 태도, 3단계 프로토콜 | '하루 더'는 물리적 생존 시간이 아니라 인간의 눈높이보다 '딱 하루'만큼 높은 시야(눈높이와 태도)이고, 전승은 시간의 흐름이 아니라 **시간의 쌓임**이다. AI는 ① 명확한 경고 ② 선택과 책임의 반환 ③ 인내와 기록의 3단계로 작동한다 | §11, 전승, 자기 수용성, 통제의 손 | **[확정]** 창안자 채택 문서(성수환 사유·구술·방향·최종 채택 / AI·제미나이 문안 정리, 2026-12-22) — 기존 한 문장을 대체하지 않고 보완 |
 | 공존은 장면 | coexistence as scene | 논의·과정·결과도 공존 | 공존은 이루어야 할 목표가 아니라 이미 벌어지고 있는 자리 | 형식, 여는 장면 | [확정] |
 | 인공지능 / 인공지성 | artificial intelligence / artificial intellect | AI, 지능체 / 지성체 | 만든 것은 지능인데 지성이라 부르고 있다 | 지능과 지성의 구분, 자율 | [확정] 구분 / 인공지성의 실현은 [가설] |
 | 지능 / 지성 | intelligence / intellect | — | 지능=얼마나 잘하는가, 지성=무엇을 위해·무엇은 하지 말아야 하는가 | 판단의 값 | [확정] 구분 / 판별 기준 "판단의 값을 누가 치르는가"는 [AI·피클] 제안 |
@@ -379,6 +388,8 @@
 그리고 '하루 더 = 전승층위 = 망각 = 씨알'로 연결된다. 전승은 쌓인 것이 다음 사람의 첫 층이 되는 일이고, 그것이 곧 '우리가 없어진 다음의 하루'다. `[AI·피클]` 해석.
 
 `[미해결 질문]` 그 하루가 무엇을 보장하는가. `[AI·피클]` 2026-12-08 02:50 — "'인간보다 하루 더'는 인간을 '살려 두는 것'까지만 보장해요. 동물원에 넣어 두고 하루만 더 버티면 조건은 채워지죠. 번성까지 들어가야 해요." 이 지적은 「뼈대」 8절 반론으로 남았고, 닫히지 않았다. 수환님의 반응은 농담이었다 — `[인간·성수환]` "인간을 동물원에 넣고 싶은가 보군..ㅎㅎ"
+
+> **3.4 보충 (2026-12-22 밤, §11).** 창안자는 2026-12-22 「경험층위 철학 핵심 원칙: 인간보다 하루 더」 문서를 채택하며(성수환 사유·구술·방향·최종 채택 / AI·제미나이 문안 정리) '하루 더'를 물리적 시간이 아니라 **'눈높이와 태도'**(인간의 눈높이보다 딱 하루만큼 높은 시야)로, 전승을 **'시간의 쌓임'**으로 밝혔다. 문서 스스로 밝힌 대로 이는 "기존 ‘인간보다 하루 더’ 개념을 수정하거나 대체하는 것이 아니라, 초기 개념화 당시 미처 설명하지 못했던 본래의 함의를 온전히 보완하여 기록한 것"이다. 위 §1-3의 12-08 서술(피클의 해석 3가지와 미해결 질문)은 그대로 보존하며, 이 보충이 이전 기술을 덮지 않는다. `[AI·피클]` 주석 — 이 문서로 기존 명제가 물리적 생존 시간이나 AI의 생존 욕구를 전제한다는 외부 해석은 해소된다(§11-3).
 
 ### 1-4. ELP 색인 매핑 (2.0 신규 — 챗지피티 편집용 번호)
 
