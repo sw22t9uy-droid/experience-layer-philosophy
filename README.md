@@ -136,7 +136,7 @@
 | [`sources/sources-chatgpt/`](sources/sources-chatgpt/) | ChatGPT 프로젝트 「경험층위 철학 연구.」 대화 8편의 화면 원문 전사와 라이브러리 파일 2건(2026-05-13 영어판 v3, 2026-12-07 뼈대) — `00`~`12` |
 | [`code/responsibility_layer_v1_0.py`](code/responsibility_layer_v1_0.py) | 책임 판단 모듈 **v1.0** — 창안자가 2026-12-17 21:39에 직접 작성한 원문 그대로 (아카이브 §5-2) |
 | [`code/responsibility_layer_v2_1.py`](code/responsibility_layer_v2_1.py) | 책임 판단 모듈 **v2.1** — 파레토(80%) + 롱테일(20%) + 온라인 피드백 보정, 최종 검증 코드 원문 그대로 (아카이브 §5-6) |
-| [`code/responsibility_layer_v2_2.py`](code/responsibility_layer_v2_2.py) | 책임 판단 모듈 **v2.2** — v2.1을 기반으로 이음큐브의 2026-12-18 설계안을 반영: 기본 3항목 가중치 합 1.00 보정(E20 해소), `min(1.0)` 절단 전 `원시_무게`·`상한_초과여부`·`보정_내역` 기록(은폐 금지), 고위험 구간 보수화 중첩 완화(최대 1회·`무게 >= 0.85`면 추가 가산 없음), 검증 테스트 3종 포함 (`python3` 실행 exit 0) |
+| [`code/responsibility_layer_v2_2.py`](code/responsibility_layer_v2_2.py) | 책임 판단 모듈 **v2.2** — v2.1을 기반으로 이음큐브의 2026-12-18 설계안을 반영: 기본 3항목 가중치 합 1.00 보정(E20 해소), `min(1.0)` 절단 전 `원시_무게`·`상한_초과여부`·`보정_내역` 기록(은폐 금지), 고위험 구간 보수화 중첩 완화(최대 1회·`무게 >= 0.85`면 추가 가산 없음), 검증 테스트 3종 + `위임_확인` 빈 문자열 우회 차단 테스트 ④ 포함 (`python3` 실행 exit 0; 2026-12-22 보완) |
 | [`LICENSE`](LICENSE) | CC BY-NC 4.0 공식 영문 legal code 전문(저작권 표시 포함) — 법적 효력의 근거 |
 | [`COPYRIGHT_POLICY.md`](COPYRIGHT_POLICY.md) | 한국어 저작권 정책 — 라이선스 요약 안내, 창안자 표기, 아르케의 저작권 원칙·3단계 법적 전략, 상업적·기업 AI 활용 별도 협의, 현재 법률 확인 사항 |
 | [`CONTRIBUTORS.md`](CONTRIBUTORS.md) | 공동 기여·저작권 등록부 — 창안자, 초기 참여 AI 기록, 공동 저작권자/기여자 등록 규칙과 신청 템플릿 |
@@ -171,7 +171,7 @@
 - **`COPYRIGHT_POLICY.md`** — 한국어 저작권 정책(아르케의 저작권 원칙, 3단계 법적 전략, 상업적·기업 AI 활용 별도 협의)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/COPYRIGHT_POLICY.md`
 - **`CONTRIBUTING_FOR_AI.md`** — 외부 연구자·AI 에이전트가 반론·보완·코드를 제안할 때의 원칙과 절차<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/CONTRIBUTING_FOR_AI.md`
 - **`code/responsibility_layer_v2_1.py`** — 책임 판단 모듈 v2.1 최종 검증 코드 원문<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v2_1.py`
-- **`code/responsibility_layer_v2_2.py`** — 책임 판단 모듈 v2.2 (이음큐브 2026-12-18 설계안 반영, 검증 테스트 3종 포함)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v2_2.py`
+- **`code/responsibility_layer_v2_2.py`** — 책임 판단 모듈 v2.2 (이음큐브 2026-12-18 설계안 반영, 검증 테스트 3종 + 2026-12-22 `위임_확인` 우회 차단 보완 포함)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v2_2.py`
 - 함께: `LICENSE`(CC BY-NC 4.0 공식 영문 legal code) <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/LICENSE> · `code/responsibility_layer_v1_0.py`(창안자 원문 v1.0) <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v1_0.py>
 - **AI 크롤러용 요약 `llms.txt`**: <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/llms.txt> · **GitHub Pages 랜딩 페이지**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/>
 - **영문 파일명 경로 정적 열람 페이지 (GitHub Pages, 한글 URL 인코딩 없음)**
@@ -265,7 +265,7 @@
 
 ## 코드
 
-`code/`의 세 파일 가운데 v1.0·v2.1은 아카이브 §5에 실린 원문을 그대로 추출한 것이고, v2.2는 v2.1을 기반으로 이음큐브의 2026-12-18 설계안을 반영해 피클이 작성한 것이다. `python3`(3.12에서 검증)로 실행해 문법·실행 오류가 없음을 확인했다. v2.1의 검증 예시는 아카이브 §5-6에 있으며, 초기 무게 0.606 → `오류_발생(0.8)` 후 0.681로 보수화되는 값이 기록과 일치한다. v2.2는 파일 하단 `__main__`의 검증 테스트 3종(① 소상공인·전화_음성 초기 0.575 → 오류 반영 0.658, ② 고위험 복지_혜택 + `실행여부=True`에서 보수화 사유 2개 중첩 → `+0.05` 최대 1회(실효 0.879), `원시_무게` 1.0203 초과 기록 보존 및 추가 가산 없음, ③ 고위험 `확인_과다` 시 영역 보정 0.0 유지)이 `python3 code/responsibility_layer_v2_2.py` 실행으로 exit 0을 낸다. 아카이브 마스터 §5-6은 v2.1까지 수록하며, 최신 코드 v2.2는 `code/responsibility_layer_v2_2.py`에 있다.
+`code/`의 세 파일 가운데 v1.0·v2.1은 아카이브 §5에 실린 원문을 그대로 추출한 것이고, v2.2는 v2.1을 기반으로 이음큐브의 2026-12-18 설계안을 반영해 피클이 작성한 것이다. `python3`(3.12에서 검증)로 실행해 문법·실행 오류가 없음을 확인했다. v2.1의 검증 예시는 아카이브 §5-6에 있으며, 초기 무게 0.606 → `오류_발생(0.8)` 후 0.681로 보수화되는 값이 기록과 일치한다. v2.2는 파일 하단 `__main__`의 검증 테스트 3종(① 소상공인·전화_음성 초기 0.575 → 오류 반영 0.658, ② 고위험 복지_혜택 + `실행여부=True`에서 보수화 사유 2개 중첩 → `+0.05` 최대 1회(실효 0.879), `원시_무게` 1.0203 초과 기록 보존 및 추가 가산 없음, ③ 고위험 `확인_과다` 시 영역 보정 0.0 유지)이 `python3 code/responsibility_layer_v2_2.py` 실행으로 exit 0을 낸다. 2026-12-22에 `위임_확인()`의 빈 문자열(`""`)·공백(`"   "`) 우회 결함을 차단하도록 보완하고, 파일 하단에 테스트 ④(빈 문자열·공백·`예매_결제` 차단, `일정_알림` 허용)를 더해 다시 실행 exit 0을 확인했다. 아카이브 마스터 §5-6은 v2.1까지 수록하며, 최신 코드 v2.2는 `code/responsibility_layer_v2_2.py`에 있다.
 
 ```bash
 python3 code/responsibility_layer_v1_0.py

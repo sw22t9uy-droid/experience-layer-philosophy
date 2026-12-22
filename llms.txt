@@ -90,7 +90,7 @@
 
 ## 실행 코드·정책 문서 (Optional)
 
-- **[code/responsibility_layer_v2_2.py](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v2_2.py)** — 책임 판단 모듈 최신판 v2.2 (이음큐브 2026-12-18 설계안 반영, 검증 테스트 3종 포함, `python3` 실행 exit 0)
+- **[code/responsibility_layer_v2_2.py](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v2_2.py)** — 책임 판단 모듈 최신판 v2.2 (이음큐브 2026-12-18 설계안 반영, 검증 테스트 3종 + 2026-12-22 `위임_확인` 빈 문자열 우회 차단 테스트 포함, `python3` 실행 exit 0)
   - 영문 경로 정적 열람 페이지: https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.html · 마크다운 사본: https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.md
 - **[code/responsibility_layer_v2_1.py](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v2_1.py)** — 책임 판단 모듈 v2.1 최종 검증 코드 (아카이브 §5-6 수록판)
 - **[code/responsibility_layer_v1_0.py](https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v1_0.py)** — 창안자 성수환이 2026-12-17 21:39에 직접 작성한 원문 v1.0
