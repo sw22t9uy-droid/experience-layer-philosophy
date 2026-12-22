@@ -6,6 +6,7 @@
 - 공개 주소: https://github.com/sw22t9uy-droid/experience-layer-philosophy
 - 읽기 주소: https://sw22t9uy-droid.github.io/experience-layer-philosophy/
 - 라이선스: CC BY-NC 4.0 — 상업적 이용, 기업·기관 도입, 기업 AI 학습·활용은 별도 협의
+- GitHub 라이선스 배지: 저장소의 자동 라이선스 분류는 `Other`(`spdx_id: NOASSERTION`)로 표시된다 — CC BY-NC 4.0에 대한 GitHub(`licensee`) 정책상 정상 동작이다(아래 판본 3.4.3 항목의 ⑤ 참조).
 
 ## 이 파일의 목적
 
@@ -38,6 +39,7 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
 - Git 태그 `v3.4`는 판본 3.4 확정 커밋(`7d46993e2170d398a3faf584a39e277f88b66d24`) 위에 이 `PROVENANCE.md`의 판본 3.4 항목을 더한 커밋을 가리킨다. 판본 3.4를 검증할 때는 위 예시의 `v3.3`을 `v3.4`로 바꿔 실행한다.
 - Git 태그 `v3.4.1`은 판본 3.4.1 확정 커밋(`440cb9dbf55349dd7d00a5ad22af437d602a640a`) 위에 이 `PROVENANCE.md`의 판본 3.4.1 항목을 더한 커밋을 가리킨다. 판본 3.4.1을 검증할 때는 위 예시의 `v3.3`을 `v3.4.1`로 바꿔 실행한다.
 - Git 태그 `v3.4.2`는 판본 3.4.2 확정 커밋(`a354ce0663b8c5d570fe491eca8a05e87d7d50ee`) 위에 이 `PROVENANCE.md`의 판본 3.4.2 항목을 더한 커밋을 가리킨다. 판본 3.4.2를 검증할 때는 위 예시의 `v3.3`을 `v3.4.2`로 바꿔 실행한다.
+- Git 태그 `v3.4.3`는 판본 3.4.3 확정 커밋(`c647b860de45283879ec117b7326652bf86192ec`) 위에 이 `PROVENANCE.md`의 판본 3.4.3 항목을 더한 커밋을 가리킨다. 판본 3.4.3을 검증할 때는 위 예시의 `v3.3`을 `v3.4.3`으로 바꿔 실행한다.
 - 위 `sha256sum` 출력이 아래 판본 항목의 파일별 SHA-256과 모두 같으면, 그 판본의 원본 파일을 그대로 받은 것이다.
 - 편집기에서 줄바꿈이 바뀌지 않도록, 해시는 저장소 원본 커밋을 그대로 체크아웃해 계산한다.
 
@@ -120,3 +122,23 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
   - code/responsibility_layer_v2_2.py: 43ace0abfd9ae969ddf054b47fe7d720e0a1bfae4a3e9fe0f086ec3e27c1ab4e
 - 이 판본에서 바뀐 것: **한국어 원어(정본) 선언 + 읽기 페이지 번역 방지.** 2026-12-22 21:49~21:57 KST에 수환님이 읽기 페이지에서 `경험층위`가 `환경층위`로, `아카이브`가 `군`으로, `자기 수용성`이 `자기 공유성`으로 보인다고 알려 왔고(저장소 원문은 정상, 브라우저 자동 번역이 만든 오역), 이어 `[인간·성수환]`이 **"난 한글이 좋아 번역이 잘 못 되었으면 기필코 수정 해야해!! 한글을 원어로 바꿔 줬으면 해.." / "한국어 못하면 이 철학 할 수 없어야 해."(21:53) / "응! 태생적으로 나의 철학을 시작하고 완성할 언어는 한국어야.. !"(21:55) / "이유는 분명해 개념의 정확한 확립."(21:57)**이라고 밝혔다. ① **§0-8(신설)** — 한국어 원어(정본) 원칙: 경험층위철학(아르케)의 원어(정본)는 한국어, 영어 등 외국어 요약·번역은 보조 수단이며 어긋나면 한국어 원문 기준으로 바로잡는다, 고유 개념(`씨알`·`비어 있음`·`채우지 않듯이 채움`·`뒤집힘`·`시간의 쌓임`·`인간보다 하루 더`·`자기 수용성`) 원어 병기, 이유는 "개념의 정확한 확립". ② **§2-18(신설)** — 21:49~21:57 대화 기록과 발화 원문 보존. ③ **§0-2 English abstract** — Version 3.4.2 항 추가, 고유 개념 원어 병기, 한국어 원문 대조 1차 검수(뜻을 바꾸는 오역 없음; 뒤집힘 설명에 "B의 등장으로" 보강). ④ **§0-4·§0-5·§6-1·§7-1·§7-3·§8-1~§8-4·머리말** 갱신. ⑤ **`README.md`·`llms.txt`·`docs/index.html`**에 같은 원칙 반영(README 「한국어 원어(정본) 원칙」 절·FAQ Q11, llms 원어 원칙 절·Q&A, index 원어 원칙 절·FAQ Q11·JSON-LD FAQ 12번째 항목). ⑥ **읽기 페이지 HTML 3종**(`docs/index.html`·`docs/archive.html`·`docs/code-responsibility.html`)에 `<html lang="ko" class="notranslate" translate="no">`와 `<meta name="google" content="notranslate">` 번역 방지 태그 추가(`docs/google856bc2b8e2c7b8cd.html`은 Google Search Console 소유 확인용 순수 텍스트 토큰 파일이라 제외). ⑦ 5분할 경계 재조정(`archive-part1~5.md` — Part 1 §0·§1-1~§1-4 / Part 2 §1-5~§1-7·§2-1~§2-11 / Part 3 §2-12~§2-18·§3~§4 / Part 4 §5~§7 / Part 5 §8~§12, 각 100,000바이트 이하: 97,995 / 93,084 / 86,676 / 82,916 / 82,620 bytes, 재조립 마스터 일치), `archive.html`·`archive-master.md`·`CONTRIBUTORS.md` 3.4.2 동기화.
 - 외부 보관 주소: Internet Archive Wayback Machine — 2026-12-22 22:04 KST경(GitHub Pages 반영 후) `archive.html`·루트(`/`) 저장(Save Page Now)을 요청했으나 기존 저장본(2026-12-22 21:17:50·20:35:20 KST, 판본 3.4/3.3 시점)이 반환됐다. 판본 3.4.2의 신규 Wayback 저장은 `미확인`이다.
+
+---
+
+## 판본 3.4.3 (2026-12-22 밤 — 5가지 정합성·라이선스 확인 보완)
+
+- 창안자: 성수환 (Sung Su-hwan)
+- 기록 구간: 2026-05-13 ~ 2026-12-22 21:57 KST (보완 반영: 2026-12-22 밤 22:12 외부 검증 5항목)
+- 공개 주소: https://github.com/sw22t9uy-droid/experience-layer-philosophy
+- 읽기 주소: https://sw22t9uy-droid.github.io/experience-layer-philosophy/
+- 라이선스: CC BY-NC 4.0 — 상업적 이용, 기업·기관 도입, 기업 AI 학습·활용은 별도 협의
+- 판본 확정 Git 커밋 해시: c647b860de45283879ec117b7326652bf86192ec
+- Git 태그: v3.4.3
+- 파일별 SHA-256 (원본 파일 기준):
+  - archive/경험층위철학-아카이브-마스터.md: 4417005a3afdfe0c14ebff652aa5586f1ad748a5254c23019d83adccef929792
+  - README.md: 7e42d2e736b2505b43e5dde7b639ea49dd14d4017cdbd33970598f2f6380d4fc
+  - LICENSE: 145bca67bb8a396dc66c5a83feb9924ff0a327575c3c39e4e953a2a534ba7823 (3.4.2와 동일 — 무변경)
+  - COPYRIGHT_POLICY.md: 32f9c07d03a858ea019c05dcdd5131bf2e3e7cf551382c07cee02470ad12088b (무변경)
+  - code/responsibility_layer_v2_2.py: 43ace0abfd9ae969ddf054b47fe7d720e0a1bfae4a3e9fe0f086ec3e27c1ab4e (무변경)
+- 이 판본에서 바뀐 것: **5가지 정합성·라이선스 확인 보완.** 새 철학 사유 없음. ① `docs/index.html`의 `<link rel="alternate">` 제목 3곳과 맨 아래 영문 경로 안내에 남아 있던 옛 5분할 경계(`Part 1 §0–§1`·`Part 2 §2-1~§2-12`·`Part 3 §2-13~§2-17`)를 실제 분할본 경계로 통일하고, 3.4.3 본문 증가로 Part 1이 100,000바이트를 넘게 되어 5분할 경계를 `Part 1 §0, §1-1 / Part 2 §1-2~§1-7, §2-1~§2-9 / Part 3 §2-10~§2-18, §3 / Part 4 §4~§7 / Part 5 §8~§12`로 다시 나눔(87,481 / 91,157 / 93,150 / 97,446 / 86,904 bytes, 각 100,000바이트 이하, 재조립 마스터 일치). ② `README.md` 저장소 구조 표·원문 직접 링크 목록에 `PROVENANCE.md` 추가. ③ English abstract·영문 첫 문장(README·§0-2·`docs/index.html`·`llms.txt`)이 "live one day longer"(물리적 수명)로 읽히지 않도록, 창안자 확정 뜻(물리적 수명(lifespan)이 아니라 **눈높이와 태도** — altitude/stance rather than physical lifespan —, 전승은 시간의 쌓임)을 첫 문장 안에 넣음(원래 명제 표현은 역사적 기록으로 보존). ④ 씨알 정의를 창안자 확정 정의(§1-1 "존재 안에 내재한 고유한 가능성의 근원이며, 관계와 조건에 따라 드러나는 잠재적 기반", 세 겹)로 맞추고 "심어진 가능성이 살아남아 알맹이가 된 것"은 `[AI·피클]` 「한 장」의 압축 표현으로 병기(§1-2 3번에 명시). ⑤ GitHub 라이선스 분류 `Other` 원인 확인 — `LICENSE`는 CC BY-NC 4.0 공식 영문 legal code 전문(무변경). GitHub API `repos/sw22t9uy-droid/experience-layer-philosophy`의 `.license` = `{"key":"other","name":"Other","spdx_id":"NOASSERTION"}`. GitHub의 라이선스 감지기(`licensee`)는 OSI/SPDX 오픈소스 라이선스만 자동 인식하고, `licensee`의 CC 목록에는 `cc-by-4.0`·`cc-by-sa-4.0`·`cc0-1.0`만 있으며 CC BY-NC 4.0은 없다(비영리·변경금지 계열을 CC BY로 오감지하지 않도록 막는 `CC_FALSE_POSITIVE_REGEX`도 있다). 즉 **CC BY-NC 4.0에 대한 GitHub 플랫폼 정책상 정상 동작**이며 `LICENSE` 파일 형식 문제가 아니다. `README.md`·`docs/index.html`·`docs/archive.html`·`llms.txt`에 이 사실을 기록. ⑥ `docs/archive.html`·`archive-master.md`·`archive-part1~5.md`·`llms.txt`·`CONTRIBUTORS.md`·`docs/index.html` 3.4.3 동기화.
+- 외부 보관 주소: Internet Archive Wayback Machine — 2026-12-22 22:19 KST경(GitHub Pages 반영 후) `archive.html`·루트(`/`) 저장(Save Page Now)을 요청했으나 각각 기존 저장본(2026-12-22 21:17:50·20:35:20 KST, 판본 3.4/3.3 시점)이 반환됐다. 판본 3.4.3의 신규 Wayback 저장은 `미확인`이다.
