@@ -1,4 +1,6 @@
 <!-- [Part 5/5] 경험층위철학(아르케) 아카이브 마스터 분할본 — v3.4.6 (2026-12-23) · 범위: §8~§12 · 다른 파트: archive-part1.md, archive-part2.md, archive-part3.md, archive-part4.md · 원문 그대로 -->
+## 8. 부록
+
 ### 8-1. 원문 보관 위치
 
 > 저장소 판본(3.4.6) 안내: 아래 표의 경로는 정리자(피클)의 원래 작업 공간 기준이다. 이 저장소에 함께 올린 파일은 루트의 `README.md`·`llms.txt`·`PROVENANCE.md`·`CONTRIBUTORS.md`·`LICENSE`·`COPYRIGHT_POLICY.md`·`CONTRIBUTING_FOR_AI.md`, `docs/`(읽기 페이지·5분할·입문 문서 `intro.md`·`intro.html`), `archive/`(마스터 3.4.6, `history/`의 1.1·2.0 보존본), `sources/`(기초 문서 3편, 2026-12-22 원문 4건 — `2026-12-22-인간보다-하루-더-핵심원칙.md`·`2026-12-22-claude-검토-및-본문뼈대.md`·`2026-12-22-경고-비조력-자기수용성-후속대화.md`·`2026-12-22-씨알-정의-차이-3AI-의견.md`, `sources-chatgpt/`의 00~12 원문 전사), `code/`(책임 판단 모듈 v1.0·v2.1·**v2.2** — `responsibility_layer_v1_0.py`·`responsibility_layer_v2_1.py`·`responsibility_layer_v2_2.py`)에 있다. 표 안의 `attachments/`·`browser/`·`handoffs/`·`downloads/` 경로는 작업 공간에만 있었고 이 저장소에는 올리지 않았다.
