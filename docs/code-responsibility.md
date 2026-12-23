@@ -3,6 +3,7 @@
 > 영문 경로 정적 사본. 원본: `code/responsibility_layer_v2_2.py` (https://github.com/sw22t9uy-droid/experience-layer-philosophy/blob/main/code/responsibility_layer_v2_2.py). 코드 내용은 원본과 같다.
 > 경험층위철학(아르케) 아카이브 마스터 판본 3.3 §5 코드 진화의 최신판(2026-12-18, `[AI·이음큐브]` 설계안 반영 → `[AI·피클]` 구현; 2026-12-22 `위임_확인` 우회 차단 보완).
 > 검증된 프로토타입(v1.0~v2.2)이며 어떤 서비스에도 배포된 적 없고 보안 인증을 받은 제품이 아니다.
+> 라이선스(2026-12-23, 판본 3.4.7): `code/` 디렉터리 전체에 `code/LICENSE`가 적용된다 — 비상업적 연구·학습·검증·테스트 실행·복제는 출처 유지 조건에 허용, 무단 상업 서비스 편입·유료 제품화·상업·기업 AI 서비스 통합은 금지(별도 협의). 문서는 `CC BY-NC 4.0`·`COPYRIGHT_POLICY.md`.
 > 열람용 HTML: https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.html · 아카이브 전문: https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html
 
 ```python
@@ -22,7 +23,7 @@
 #      기존 `(not 실행유형) or ...` 조건이 True를 돌려 위임 차단을 우회했다. `strip()` 후 빈 값이면
 #      False를 돌려 실행을 보류한다. (v2.1 원문 §5-6과 code/responsibility_layer_v2_1.py는
 #      역사 보존 원칙에 따라 고치지 않았다 — 이 결함은 v2.2에서만 차단했다.)
-# 라이선스: CC BY-NC 4.0 (저장소 LICENSE 참조)
+# 라이선스: code/LICENSE 참조 (비상업 사용 허용, 무단 상업 서비스 편입·유료 제품화 금지, 상업·기업 활용 별도 협의)
 
 from dataclasses import dataclass, field
 from typing import List, Dict, Optional, Tuple
