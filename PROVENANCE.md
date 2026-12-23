@@ -43,6 +43,7 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
 - Git 태그 `v3.4.4`는 판본 3.4.4 확정 커밋(`b19918a206b1d11dce57de0f35951d84516620fa`) 위에 이 `PROVENANCE.md`의 판본 3.4.4 항목을 더한 커밋을 가리킨다. 판본 3.4.4를 검증할 때는 위 예시의 `v3.3`을 `v3.4.4`로 바꿔 실행한다.
 - Git 태그 `v3.4.5`는 판본 3.4.5 확정 커밋(`d6a683f6456e1903f53c6b295de576e68fd39c1f`) 위에 이 `PROVENANCE.md`의 판본 3.4.5 항목을 더한 커밋을 가리킨다. 판본 3.4.5를 검증할 때는 위 예시의 `v3.3`을 `v3.4.5`로 바꿔 실행한다.
 - Git 태그 `v3.4.6`은 판본 3.4.6 확정 커밋(`03949b618dcf4058966e6da294c55dba0be39c76`) 위에 1·2차 사후 표기 정합성 보완과 이 `PROVENANCE.md`의 판본 3.4.6 항목을 더한 커밋(`433a275756174b5e9f6442396da68aef5bea061c`)을 가리키며, 2026-12-23 3차 사후 표기 정합성 보완부터는 불변 증거 원칙에 따라 기존 태그를 이동하지 않고 그대로 유지한다(annotated tag `473239fbe4dd9204169de9cb11c59e0b308ebd8f`). 3차 사후 보완까지 포함한 상태는 별도 태그 `v3.4.6-post2`가 가리키고, 4차 사후 보완(입문 문서 v5 개정)까지 포함한 최신 상태는 별도 태그 `v3.4.6-post3`가 가리킨다(경계는 아래 판본 3.4.6 항목 참조). 판본 3.4.6을 검증할 때는 위 예시의 `v3.3`을 `v3.4.6`(3차 사후 보완 포함은 `v3.4.6-post2`, 4차 사후 보완 포함 최신은 `v3.4.6-post3`)으로 바꿔 실행한다.
+- Git 태그 `v3.4.7`은 판본 3.4.7 확정 커밋(`26d4ddf8f8a2ac47c626731d179391ccb63e8866`) 위에 이 `PROVENANCE.md`의 판본 3.4.7 항목을 더한 커밋을 가리킨다. 판본 3.4.7을 검증할 때는 위 예시의 `v3.3`을 `v3.4.7`로 바꿔 실행한다.
 - 위 `sha256sum` 출력이 아래 판본 항목의 파일별 SHA-256과 모두 같으면, 그 판본의 원본 파일을 그대로 받은 것이다.
 - 편집기에서 줄바꿈이 바뀌지 않도록, 해시는 저장소 원본 커밋을 그대로 체크아웃해 계산한다.
 
@@ -213,4 +214,27 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
 - 3.4.6 커밋 층 경계(3·4차 보완까지, 제9원칙): `8004eea45918ff5f6f303e89579d80568d0e8266`(3차 llms.txt) → `20d6a97f65aae12d3e1e8178142d826315ec230e`(PROVENANCE 3차 보완 반영 = `v3.4.6-post2`) → `0cf4beb6ac21b845c2adad4efcb9f9d921bdb170`(4차 입문 문서 v5·README.md·docs/index.html·llms.txt) → 이 `PROVENANCE.md` 4차 보완 반영 커밋(최신 `main` HEAD = `v3.4.6-post3`).
 - 3.4.6 커밋 층 경계(제9원칙): 최초 3.4.6 확정 커밋 `03949b618dcf4058966e6da294c55dba0be39c76`(본문 — 입문 문서 수록·제목 눈높이와 태도 병기·§2-20 [AI·뮤즈 제안] 층) → 그 위에 `428b06bb0cd23e7cb909f18f25d9f012d6aa7c07`(PROVENANCE 3.4.6 추가)·`89b3f8d20994cd85a116db0273cf82e8d233b1a0`(Wayback 저장본 기록)·`eb834a92d0f9f660fbaa9a976b96942c646edb27`(5분할 경계 정합) → 1차 사후 표기 정합성 보완 커밋 `7c3bfd4f53ceccbd1a484cc6c07250f52aaeb17e`(입문 초안 라벨·HTML 4종·기록 구간·활동 기간) → `3a461339f621ee68d5dc3065f6f74b71c27f1a0c`(PROVENANCE 1차 사후 보완 반영) → 2차 사후 표기 정합성 보완 커밋 `b13365f7bff1696186e92ff26edce442ae1d1e38`(README 뮤즈 활동 기간 2026-12-23 정합·CONTRIBUTORS 재검증 기록) → 이 `PROVENANCE.md` 2차 보완 반영 커밋(최신 `main` HEAD). Git 태그 `v3.4.6`(annotated tag)은 2026-12-23 18시경 갱신되어 최초 확정 커밋이 아니라 이 최신 `PROVENANCE.md` 반영 커밋을 가리킨다.
 - 외부 보관 주소: Internet Archive Wayback Machine — `index.html` 저장본 https://web.archive.org/web/20261223032743/https://sw22t9uy-droid.github.io/experience-layer-philosophy/index.html (2026-12-23 12:27 KST 저장 확인, 판본 3.4.6 내용) · `intro.html` 저장본 https://web.archive.org/web/20261223032810/https://sw22t9uy-droid.github.io/experience-layer-philosophy/intro.html (12:28 KST 저장 확인, 판본 3.4.6 내용) · `PROVENANCE.md` 저장본 https://web.archive.org/web/20261223032833/https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/PROVENANCE.md (12:28 KST 저장 확인, 판본 3.4.6 내용).
+
+---
+
+## 판본 3.4.7 (2026-12-23 — AI 활용·색인·학습 경계, 실행 코드 비상업 라이선스 분리(code/LICENSE), 자리별 라벨 4종 통일)
+
+- 창안자: 성수환 (Sung Su-hwan)
+- 기록 구간: 2026-05-13 ~ 2026-12-23 KST (보완 반영: 2026-12-23 23:49 KST 창안자 승인 "ㅇㅇ")
+- 공개 주소: https://github.com/sw22t9uy-droid/experience-layer-philosophy
+- 읽기 주소: https://sw22t9uy-droid.github.io/experience-layer-philosophy/
+- 라이선스: 문서 CC BY-NC 4.0 (AI 활용·색인·학습 경계 포함) — 실행 코드는 별도 `code/LICENSE`(비상업 연구·학습·검증·테스트·실행·복제 허용, 무단 상업 서비스 편입·유료 제품화·상업·기업 AI 서비스 통합 금지, 별도 협의)
+- 판본 확정 Git 커밋 해시: 26d4ddf8f8a2ac47c626731d179391ccb63e8866
+- Git 태그: v3.4.7
+- 파일별 SHA-256 (원본 파일 기준, 8/8 일치):
+  - archive/경험층위철학-아카이브-마스터.md: 377c7b7b5c84af4bf98e83a5770769e50fb9ca3f2118371c8b76b9a0e9076b6e
+  - README.md: 62cfc3de366e418f5016a6af61d9d5e42411c194cd5ed350246641c89fb59502
+  - LICENSE: 145bca67bb8a396dc66c5a83feb9924ff0a327575c3c39e4e953a2a534ba7823 (3.4.6과 동일 — 무변경)
+  - COPYRIGHT_POLICY.md: eb89c87022404f92c44928be8175540e28595901c13b3e5b5853d91c38b23de1 (변경 — 「AI 활용·색인·학습 경계」 절 추가)
+  - code/LICENSE: 73c29ac06f91173740da274d56f5891f57b93eb906ec66fa2366ebcaef2e7652 (신규 — 실행 코드 비상업 라이선스)
+  - code/responsibility_layer_v2_2.py: 792bb2b44635f214a33641392cdfe119609cc0ba4c356f70faebb726d3218678 (변경 — 상단 `# 라이선스:` 줄을 `code/LICENSE 참조 (비상업 사용 허용, 무단 상업 서비스 편입·유료 제품화 금지, 상업·기업 활용 별도 협의)`로 갱신)
+  - docs/intro.md: 72513cd8ed6294dd7aad575f6afb5e12ed70e922dd3bbb6de5f1e67cd89d3816
+  - docs/intro.html: 83973af70eaea88dd7fba40596ba426c0ae9507de306389c63fdb69812764b16
+- 이 판본에서 바뀐 것: **AI 활용·색인·학습 경계 · 실행 코드 비상업 라이선스 분리(`code/LICENSE`) · 자리별 라벨 4종 통일.** 새 철학 사유의 확정 없음. ① `COPYRIGHT_POLICY.md`에 「AI 활용·색인·학습 경계」 절 추가 — (1) 검색·인용·색인 (허용, 출처·라벨 유지): 공개 저장소 및 GitHub Pages 문서의 검색 노출·요약·인용·RAG 참조는 출처(창안자 성수환, 저장소·판본 표기)와 자리별 라벨(`[확정]`, `[미채택]`, `[보류]`, `[비유]`)을 함께 유지하는 조건에서 허용. `[미채택]` 및 `[비유]` 항목을 저자의 확정 명제나 윤리 강령으로 재가공·단정하는 행위는 인용 범위에 포함하지 않는다. (2) 모델 학습·파인튜닝·상업적 AI 활용 (별도 협의): 상업적 서비스 제공, 기업 내부 지식베이스 편입, 기초 모델 학습(Pre-training)·미세조정(Fine-tuning)·가중치 반영 목적의 대량 수집은 `CC BY-NC 4.0`의 통상적 열람·인용 범위를 넘는 것으로 보며 별도 협의를 요한다. 본 조항은 문서(`archive/`, `docs/`) 기준이며 실행 코드는 `code/LICENSE`의 명시를 따른다. (3) 원어·판본 우선 원칙: 다국어 번역·요약본과 한국어 정본 간 충돌 시 한국어 정본 및 최신 판본 표기를 우선한다. ② `code/LICENSE` 신설 — `code/` 디렉터리 내 실행 코드 전체(`responsibility_layer_v1_0.py`, `v2_1.py`, `v2_2.py` 등) 대상. 비상업적 연구·학습·검증·테스트 실행 및 복제는 출처(창안자 성수환, 저장소·판본·라벨) 유지 조건에서 허용한다. 무단 상업 서비스 편입, 유료 제품화, 상업적·기업 AI 서비스 통합은 금지되며 별도 협의를 요한다. `code/responsibility_layer_v2_2.py` 상단 `# 라이선스:` 줄을 `code/LICENSE 참조 (비상업 사용 허용, 무단 상업 서비스 편입·유료 제품화 금지, 상업·기업 활용 별도 협의)`로 맞추고 `python3 code/responsibility_layer_v2_2.py` 실행 exit 0 확인. `v1_0.py`·`v2_1.py`는 역사적 추출 원문이므로 무수정, `code/LICENSE`가 `code/` 전체에 적용됨을 명시. `docs/responsibility_layer_v2_2.py`·`docs/code-responsibility.md`·`docs/code-responsibility.html` 사본도 같은 라이선스 줄로 정합. ③ 아카이브 `§0-9` 신설 — 자리별 채택·출처 라벨 4종 규칙 표: `[확정]` 창안자가 직접 세우거나 채택한 기준·명제 / `[미채택]` 외부 AI·검토가 제안했으나 채택하지 않은 골격·안 / `[보류]` 미해결·재검토 대기 중인 쟁점·질문 / `[비유]` 개념 설명·직관 전달용 은유·사례. 라벨은 지위만 맡고 AI 주체 이름(Claude, Muse, 피클 등)은 귀속에 둔다. 주요 절 제목 끝·목록·핵심 항목 라벨 통일 — `§11`·`§11-1`·`§11-2`·`§11-5` `[확정]`, `§11-4` `[보류]`, `§12`·`§12-2` `[미채택]`, `§6-1` `[확정]`, `§6-4` `[비유]`, `§6-5` 제목·1~35 항목 `[보류]`(26번 `[확정]` 유지), `§10-2`·`§10-3`·`§10-6`·`§10-8` `[비유]`, `§6-2`의 미채택 행 `[미채택]`·실증 후보 사례 `[보류]`, `§0-9` `[확정]`. ④ `§7-4`에 ⑦ 코드 라이선스 분리·AI 경계 반영, `§0-1`·`§0-2` English abstract Version 3.4.7·`§0-3`·`§0-4` JSON-LD(`version` 3.4.7)·`§0-5`·`§6` 안내·`§7-1`~`§7-4`·§8-1~§8-3·§8-5·머리말(판본 3.4.7, 기록 구간 `2026-05-13 ~ 2026-12-23`) 갱신. ⑤ 5분할(`archive-part1~5.md`) — 3.4.7 본문 증가로 일부 절 내부의 줄 경계에서 나눔(99,841 / 99,733 / 99,984 / 99,780 / 99,945 bytes, 각 100,000바이트 이하, 0행 손실, 재조립 마스터 일치). `docs/archive-master.md`·`docs/archive.html`·`docs/index.html`·`docs/intro.md`·`docs/intro.html`·`README.md`·`llms.txt`·`CONTRIBUTORS.md` 3.4.7 동기화. U+FFFD 0건, JSON-LD 파싱 정상.
+- 외부 보관 주소: Internet Archive Wayback Machine — 판본 3.4.7의 신규 Wayback 저장은 `미확인`이다(기존 저장본은 2026-12-22 21:17:50 `archive.html`·20:35:20 루트, 2026-12-23 12:27~12:28 `index.html`·`intro.html`·`PROVENANCE.md`, 판본 3.4/3.3/3.4.6 시점).
 
