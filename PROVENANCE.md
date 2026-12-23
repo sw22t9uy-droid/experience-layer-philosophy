@@ -42,6 +42,7 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
 - Git 태그 `v3.4.3`는 판본 3.4.3 확정 커밋(`c647b860de45283879ec117b7326652bf86192ec`) 위에 이 `PROVENANCE.md`의 판본 3.4.3 항목을 더한 커밋을 가리킨다. 판본 3.4.3을 검증할 때는 위 예시의 `v3.3`을 `v3.4.3`으로 바꿔 실행한다.
 - Git 태그 `v3.4.4`는 판본 3.4.4 확정 커밋(`b19918a206b1d11dce57de0f35951d84516620fa`) 위에 이 `PROVENANCE.md`의 판본 3.4.4 항목을 더한 커밋을 가리킨다. 판본 3.4.4를 검증할 때는 위 예시의 `v3.3`을 `v3.4.4`로 바꿔 실행한다.
 - Git 태그 `v3.4.5`는 판본 3.4.5 확정 커밋(`d6a683f6456e1903f53c6b295de576e68fd39c1f`) 위에 이 `PROVENANCE.md`의 판본 3.4.5 항목을 더한 커밋을 가리킨다. 판본 3.4.5를 검증할 때는 위 예시의 `v3.3`을 `v3.4.5`로 바꿔 실행한다.
+- Git 태그 `v3.4.6`은 판본 3.4.6 확정 커밋(`03949b618dcf4058966e6da294c55dba0be39c76`) 위에 이 `PROVENANCE.md`의 판본 3.4.6 항목을 더한 커밋을 가리킨다. 판본 3.4.6을 검증할 때는 위 예시의 `v3.3`을 `v3.4.6`으로 바꿔 실행한다.
 - 위 `sha256sum` 출력이 아래 판본 항목의 파일별 SHA-256과 모두 같으면, 그 판본의 원본 파일을 그대로 받은 것이다.
 - 편집기에서 줄바꿈이 바뀌지 않도록, 해시는 저장소 원본 커밋을 그대로 체크아웃해 계산한다.
 
@@ -184,4 +185,26 @@ sha256sum "archive/경험층위철학-아카이브-마스터.md" README.md LICEN
   - code/responsibility_layer_v2_2.py: 43ace0abfd9ae969ddf054b47fe7d720e0a1bfae4a3e9fe0f086ec3e27c1ab4e (무변경)
 - 이 판본에서 바뀐 것: **「하루 더 살도록」 옛 표현 취소선 처리 및 확정 뜻 병기.** 새 철학 사유의 확정 없음. ① 2026-12-22 22:50:59·22:51:42 KST 피클 앱 대화 기록에서 `[인간·성수환]` 지시("하루더 살도록 설계되어야 한다.는 중앙에 선을 긋는 것이 좋을 것 같은데..", "안공지능들도 이해 할 수 있어야 해..")를 아카이브 `§2-20`에 원문 그대로 기록. ② 독자가 현재 정의·요약으로 읽는 자리 — `§0-1` 한 문장 정의, `§1-1` 개념 사전 「인간보다 하루 더」 행, `§0-2` English abstract, `README.md`(한 문장 정의·English abstract·Version 3.4.5·FAQ Q2·Q3), `llms.txt`, `docs/index.html`(정의·FAQ 본문·JSON-LD), `docs/archive.html`, `docs/archive-part1~5.md` — 에서 옛 표현 "하루 더 살도록 설계되어야 한다"·"live one day longer"에 취소선(`~~...~~`, HTML `<del>...</del>`)을 긋고 바로 옆에 평문 교정 라벨 **[교정 전 옛 표현(폐기) → 현행 확정(§11·보론 Ⅲ): 물리적 수명이 아니라 눈높이와 태도 — 한 걸음 높은 시야와 인내]**(영문 `[superseded historical phrasing — current confirmed meaning: one step higher in eye level and attitude (눈높이와 태도), not physical lifespan]`)을 병기. ③ `llms.txt`·JSON-LD(`application/ld+json`)에는 `<del>` 태그가 먹지 않으므로 평문 라벨로 교정 전·후를 구분해 적음. ④ 1차 역사적 원문(`sources/`·`sources-chatgpt/`·`archive/history/`·`§2-13-2` 라이브러리 원문 인용·`§12-2` Claude 제안 인용)은 글자를 고치지 않고 인용 아래(또는 `§12-3`)에 안내만 붙임. ⑤ `§11-5` 신설(옛 표현 취소선 처리 원칙 — 확정 뜻·적용 원칙 3가지), `§0-8` 7번 항목 보충, `§8-1`~`§8-4`·`§12-3` 갱신, 머리말·`§0-4` JSON-LD(`version` 3.4.5)·`§0-5` 채널 표 1행. ⑥ 5분할 경계는 `Part 1 §0, §1-1` / `Part 2 §1-2~§1-7, §2-1~§2-9` / `Part 3 §2-10~§2-20, §3` / `Part 4 §4~§7` / `Part 5 §8~§12` (99,972 / 94,710 / 99,940 / 99,891 / 99,868 bytes, 각 100,000바이트 이하, 재조립 마스터 일치). ⑦ `README.md`·`llms.txt`·`docs/index.html`·`docs/archive.html`·`docs/archive-master.md`·`docs/archive-part1~5.md`·`CONTRIBUTORS.md` 3.4.5 동기화.
 - 외부 보관 주소: Internet Archive Wayback Machine — 판본 3.4.5의 신규 Wayback 저장은 `미확인`이다(기존 저장본은 2026-12-22 21:17:50 `archive.html`·20:35:20 루트, 판본 3.4/3.3 시점).
+
+---
+
+## 판본 3.4.6 (2026-12-23 — 입문 문서 수록·제목 눈높이와 태도 병기·§2-20 [AI·뮤즈 제안] 층)
+
+- 창안자: 성수환 (Sung Su-hwan)
+- 기록 구간: 2026-05-13 ~ 2026-12-23 12:05 KST (보완 반영: 2026-12-23 12:05 지시 "올려~")
+- 공개 주소: https://github.com/sw22t9uy-droid/experience-layer-philosophy
+- 읽기 주소: https://sw22t9uy-droid.github.io/experience-layer-philosophy/
+- 라이선스: CC BY-NC 4.0 — 상업적 이용, 기업·기관 도입, 기업 AI 학습·활용은 별도 협의
+- 판본 확정 Git 커밋 해시: 03949b618dcf4058966e6da294c55dba0be39c76
+- Git 태그: v3.4.6
+- 파일별 SHA-256 (원본 파일 기준):
+  - archive/경험층위철학-아카이브-마스터.md: 688f6a2922e5e02ae37ed279e72d0918f36ae366ff91270199207ec378f60fe1
+  - README.md: 181254296820a17e4c1f353eabce46595ca2cb5d70d6fa3fd2b9b18db34c7d9d
+  - LICENSE: 145bca67bb8a396dc66c5a83feb9924ff0a327575c3c39e4e953a2a534ba7823 (3.4.5와 동일 — 무변경)
+  - COPYRIGHT_POLICY.md: 32f9c07d03a858ea019c05dcdd5131bf2e3e7cf551382c07cee02470ad12088b (무변경)
+  - code/responsibility_layer_v2_2.py: 43ace0abfd9ae969ddf054b47fe7d720e0a1bfae4a3e9fe0f086ec3e27c1ab4e (무변경)
+  - docs/intro.md: 5c0f33489733f649b21f289f0beedbe0f483b1b4b8a6575d2d463531b398b26c (신규 — 입문 문서 「인간보다 하루 더」(눈높이와 태도) — 경험층위철학(아르케) 입문, v4 개정본)
+  - docs/intro.html: 9becc62f9cc48d8c458d56b35a12fc61be3880ff7e0b4bc3487026b42afdbacb (신규 — 같은 입문 문서의 정적 읽기 페이지, notranslate)
+- 이 판본에서 바뀐 것: **입문 문서 수록·제목 눈높이와 태도 병기·§2-20 [AI·뮤즈 제안] 층.** 새 철학 사유의 확정 없음. ① 창안자 지시("올려~", 2026-12-23 12:05 KST)로 v4 개정본 「인간보다 하루 더」(눈높이와 태도) — 경험층위철학(아르케) 입문을 `docs/intro.md`·`docs/intro.html`에 수록(상태 머리말을 `저장소 수록 (판본 3.4.6 · 입문 문서)`로 바꾸고 본문·귀속·v2/v3/v4 개정 기록은 그대로). ② 「인간보다 하루 더」 제목만 보고 물리적 수명으로 오독하지 않도록 `README.md`·`docs/index.html` 핵심 제목 옆에 `(눈높이와 태도)`를 병기. ③ `§2-20`의 22:50 지시 앞에 2026-12-22 22:48~22:50 `[AI·뮤즈 제안]` 층(제목은 그대로, 확정 뜻을 앞에, 원래 문장은 역사적 기록으로, 취소선은 크롤러가 못 보니 평문 표시 병기) 추가. ④ 씨알 정의는 다시 열지 않음(창안자 "씨알은 조만간에 다시 할꺼야..", 2026-12-22 23:39 KST). ⑤ 5분할 재생성(99,938 / 94,235 / 99,963 / 99,417 / 99,964 bytes, 각 100,000바이트 이하, 0행 손실, 재조립 마스터 일치), `docs/archive.html`·`docs/index.html`·`docs/sitemap.xml`·`llms.txt`·`CONTRIBUTORS.md` 3.4.6 동기화.
+- 외부 보관 주소: Internet Archive Wayback Machine — Wayback 시도 결과는 아래에 따른다(보고 참조).
 
