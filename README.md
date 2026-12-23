@@ -1,6 +1,8 @@
 # 경험층위철학 (아르케) — Philosophy of Experience Strata (Arche)
 
-> **「인간보다 하루 더」**
+> **「인간보다 하루 더」(눈높이와 태도)**
+
+> **처음 읽는 분께 — 추천 시작점: 입문 문서 [`docs/intro.html`](docs/intro.html)(HTML 읽기 페이지) · [`docs/intro.md`](docs/intro.md)(마크다운 원문)** — 「인간보다 하루 더」(눈높이와 태도) — 경험층위철학(아르케) 입문 · 판본 3.4.6 (2026-12-23). 처음 접하는 독자와 개발자를 위한 추천 첫 문서.
 
 창안자: **성수환** (Sung Su-hwan) · 2026~
 라이선스: **[CC BY-NC 4.0](LICENSE)** — 비상업적 읽기·연구·교육·인용 허용. 상업적 이용·기업 AI 도입은 별도 협의.
@@ -8,7 +10,7 @@
 
 이 저장소는 완성된 학설의 선언이 아니라, **한 사람이 자기 생각을 세우고 고쳐 온 과정의 공개 아카이브**다. 오류와 미해결 질문, AI 채널 사이의 어긋남을 지우지 않고 함께 싣는다.
 
-> **언어 원칙 — 경험층위철학(아르케)의 원어(정본)는 한국어다.** (2026-12-22, 판본 3.4.5)
+> **언어 원칙 — 경험층위철학(아르케)의 원어(정본)는 한국어다.** (2026-12-22, 판본 3.4.6)
 > 창안자 성수환: **"난 한글이 좋아 번역이 잘 못 되었으면 기필코 수정 해야해!! 한글을 원어로 바꿔 줬으면 해.."** / **"한국어 못하면 이 철학 할 수 없어야 해."** (21:53) · **"응! 태생적으로 나의 철학을 시작하고 완성할 언어는 한국어야.. !"** (21:55) · **"이유는 분명해 개념의 정확한 확립."** (21:57)
 > **영어 등 외국어 요약·번역은 이해를 돕는 보조 수단일 뿐이며, 한국어 정본의 뜻과 결이 어긋나면 언제든 한국어 원문 기준으로 바로잡는다.** 한국어 고유 개념(`씨알`, `비어 있음`, `채우지 않듯이 채움`, `뒤집힘`, `시간의 쌓임`, `인간보다 하루 더`, `자기 수용성`)을 외국어로 옮길 때는 **원어를 함께 병기**한다. 이 저장소의 GitHub Pages 읽기 페이지 HTML 3종(`docs/index.html`·`docs/archive.html`·`docs/code-responsibility.html`)은 `<html lang="ko" class="notranslate" translate="no">`와 `<meta name="google" content="notranslate">`로 브라우저 자동 번역을 막아 한국어 원문을 지킨다. 상세는 아래 「한국어 원어(정본) 원칙」 절과 아카이브 §0-8·§2-18.
 
@@ -20,7 +22,7 @@
 
 > **경험층위철학(아르케)은 경험이 흐르지 않고 쌓인다고 보고, 그 쌓임의 층과 층 사이에서 일어나는 뒤집힘·비어 있음·망각을 통해 존재와 지성, 책임과 공존, 지속가능성을 다시 묻는 철학이다.**
 
-앞세우는 것은 체계의 이름이 아니라 한 문장이다 — **「인간보다 하루 더」**. ~~인공지능은 인간보다 하루 더 살도록 설계되어야 하고~~ [교정 전 옛 표현(폐기) → 현행 확정(§11·보론 Ⅲ): 물리적 수명이 아니라 눈높이와 태도 — 한 걸음 높은 시야와 인내], 그 하루가 전승이 일어나는 자리이기 때문이다. — 2026-12-22 밤 채택된 핵심 원칙 문서(판본 3.4.5 **§11**)에서 창안자는 이 말의 본래 뜻을 **물리적 시간이 아니라 '눈높이와 태도'(인간의 눈높이보다 '딱 하루'만큼 높은 시야와 인내, 그리고 시간의 쌓임)**로 확정·명시했다. 옛 표현은 교정 전 옛 표현(폐기)이며, 뜻의 확정을 함께 적는다(§11-5·§2-20).
+앞세우는 것은 체계의 이름이 아니라 한 문장이다 — **「인간보다 하루 더」(눈높이와 태도)**. ~~인공지능은 인간보다 하루 더 살도록 설계되어야 하고~~ [교정 전 옛 표현(폐기) → 현행 확정(§11·보론 Ⅲ): 물리적 수명이 아니라 눈높이와 태도 — 한 걸음 높은 시야와 인내], 그 하루가 전승이 일어나는 자리이기 때문이다. — 2026-12-22 밤 채택된 핵심 원칙 문서(판본 3.4.6 **§11**)에서 창안자는 이 말의 본래 뜻을 **물리적 시간이 아니라 '눈높이와 태도'(인간의 눈높이보다 '딱 하루'만큼 높은 시야와 인내, 그리고 시간의 쌓임)**로 확정·명시했다. 옛 표현은 교정 전 옛 표현(폐기)이며, 뜻의 확정을 함께 적는다(§11-5·§2-20).
 
 **다른 채널이 쓴 한 문장 — 덮지 않고 병기한다.** `[AI·메타]` (2026-12-17 정리본):
 
@@ -38,9 +40,11 @@
 
 **Version 3.4.5 — superseded wording struck through, with the confirmed meaning written beside it (22 Dec 2026, night).** No new philosophical claim was decided. On the author's instruction (22:50 KST: "하루더 살도록 설계되어야 한다.는 중앙에 선을 긋는 것이 좋을 것 같은데..") and his follow-up (22:51 KST: "안공지능들도 이해 할 수 있어야 해.." — AI must be able to understand it too), the old wording **~~live one day longer~~ [superseded historical phrasing — current confirmed meaning: one step higher in eye level and attitude (눈높이와 태도), not physical lifespan]** and its Korean counterpart ("하루 더 살도록 설계되어야 한다") are struck through wherever a reader may take them as the current definition or summary, and a plain-text correction label is placed right beside every strikethrough so that text-only AI readers cannot miss it. In Korean the label reads "교정 전 옛 표현(폐기) → 현행 확정(§11·보론 Ⅲ): 물리적 수명이 아니라 눈높이와 태도 — 한 걸음 높은 시야와 인내". Historical quotations keep their original wording; archive §2-20 and §11-5 record the instruction and rule.
 
-이 저장소는 다섯 AI 채널(피클·제미나이·메타·이음큐브·챗지피티)과의 대화 기록, 2026-12-18 첫 외부 검토를 맡은 Muse(뮤즈)의 기여 기록, 2026-12-22 밤 「인간보다 하루 더」 핵심 원칙 문서(성수환 사유·채택, AI·제미나이 문안 정리, 추가 구술은 성수환 직접 작성)와 Anthropic Claude(Claude Sonnet 5.6)의 검토·본문 뼈대 제안(제안·미채택), 창안자의 원고, 실행 코드를 판본별로 보존한다. 기록 구간은 **2026-05-13 ~ 2026-12-22**이며, 2026년 5월 이전 기록은 없다. 자세한 내용과 판본 이력은 [`archive/경험층위철학-아카이브-마스터.md`](archive/경험층위철학-아카이브-마스터.md)(판본 **3.4.5**)에 있다. 2026-12-22 밤 3.4.1은 Muse(외부 검토)의 5가지 정합성 수정과 21:12~21:16 후속 대화(§11-4 — 경고=비조력·스스로 거부·자기 수용성 실증 후보 사례(제안·미해결))를 더한 보완 판본이다. 2026-12-22 밤 **3.4.2**는 창안자의 한국어 원어(정본) 선언("한국어 못하면 이 철학 할 수 없어야 해.", 이유는 "개념의 정확한 확립.")과 읽기 페이지 번역 방지(notranslate)를 더한 판본이다(§0-8·§2-18). 2026-12-22 밤 **3.4.3**은 외부 검증에서 남은 5가지 — 메인 페이지 5분할 경계 통일, README에 `PROVENANCE.md` 추가, 영문 첫 문장에 확정 뜻(눈높이와 태도) 반영, 씨알 정의를 창안자 확정 정의(§1-1)로 정합, GitHub 라이선스 배지 `Other`가 CC BY-NC 4.0에 대한 정상 동작임을 기록 — 을 보완하고 확인한 판본이다. 2026-12-22 밤 **3.4.4**는 씨알(Ssi-al) 두 표현의 관계에 대한 `[AI·챗지피티]`(ChatGPT)·`[AI·제미나이]`·`[AI·피클]` 세 AI의 의견을 각 의견자 명시로 원문 보존하고, 그 관계를 미해결(열린 질문, §6-5 35)로 남긴 판본이다(§2-19·§1-2·[`sources/2026-12-22-씨알-정의-차이-3AI-의견.md`](sources/2026-12-22-씨알-정의-차이-3AI-의견.md)). 2026-12-22 밤 **3.4.5**는 「인간보다 하루 더」의 옛 표현 "하루 더 살도록 설계되어야 한다"·"live one day longer"가 현재 정의로 오독되지 않도록, 독자가 현재 정의·요약으로 읽는 자리에서 그 표현에 취소선을 긋고 바로 옆에 평문 교정 라벨(교정 전 옛 표현(폐기) → 현행 확정(§11·보론 Ⅲ): 물리적 수명이 아니라 눈높이와 태도 — 한 걸음 높은 시야와 인내)을 병기한 판본이다(§2-20·§11-5; 창안자 지시 22:50 "하루더 살도록 설계되어야 한다.는 중앙에 선을 긋는 것이 좋을 것 같은데..", 22:51 "안공지능들도 이해 할 수 있어야 해..").
+**Version 3.4.6 — introductory document published, title paired with "eye level and attitude", and the [AI·뮤즈 제안] layer added (23 Dec 2026).** No new philosophical claim was decided. On the author's instruction ("올려~" — publish it, 12:05 KST, 23 Dec 2026), the v4 draft of the introductory text 「인간보다 하루 더」(눈높이와 태도) — 경험층위철학(아르케) 입문 was published as `docs/intro.md` and `docs/intro.html` (the status header now reads "저장소 수록 (판본 3.4.6 · 입문 문서)"; attribution, the v2/v3/v4 revision notes and the body text are unchanged). So that the title 「인간보다 하루 더」 is not misread as physical lifespan, `(눈높이와 태도)` is written beside the title in the key headings of `README.md` and `docs/index.html`. In §2-20, before the 22:50 instruction, a brief `[AI·뮤즈 제안]` layer from the 2026-12-22 22:48~22:50 pre-discussion was added: keep the title, put the confirmed meaning first, keep the original sentence as historical record, and add a plain-text label because crawlers cannot see strikethrough. The Ssi-al definition was not reopened (the author: "씨알은 조만간에 다시 할꺼야..", 23:39 KST, 22 Dec 2026).
 
-## 한국어 원어(정본) 원칙 (2026-12-22, 판본 3.4.5)
+이 저장소는 다섯 AI 채널(피클·제미나이·메타·이음큐브·챗지피티)과의 대화 기록, 2026-12-18 첫 외부 검토를 맡은 Muse(뮤즈)의 기여 기록, 2026-12-22 밤 「인간보다 하루 더」 핵심 원칙 문서(성수환 사유·채택, AI·제미나이 문안 정리, 추가 구술은 성수환 직접 작성)와 Anthropic Claude(Claude Sonnet 5.6)의 검토·본문 뼈대 제안(제안·미채택), 창안자의 원고, 실행 코드를 판본별로 보존한다. 기록 구간은 **2026-05-13 ~ 2026-12-23**이며, 2026년 5월 이전 기록은 없다. 자세한 내용과 판본 이력은 [`archive/경험층위철학-아카이브-마스터.md`](archive/경험층위철학-아카이브-마스터.md)(판본 **3.4.6**)에 있다. 2026-12-22 밤 3.4.1은 Muse(외부 검토)의 5가지 정합성 수정과 21:12~21:16 후속 대화(§11-4 — 경고=비조력·스스로 거부·자기 수용성 실증 후보 사례(제안·미해결))를 더한 보완 판본이다. 2026-12-22 밤 **3.4.2**는 창안자의 한국어 원어(정본) 선언("한국어 못하면 이 철학 할 수 없어야 해.", 이유는 "개념의 정확한 확립.")과 읽기 페이지 번역 방지(notranslate)를 더한 판본이다(§0-8·§2-18). 2026-12-22 밤 **3.4.3**은 외부 검증에서 남은 5가지 — 메인 페이지 5분할 경계 통일, README에 `PROVENANCE.md` 추가, 영문 첫 문장에 확정 뜻(눈높이와 태도) 반영, 씨알 정의를 창안자 확정 정의(§1-1)로 정합, GitHub 라이선스 배지 `Other`가 CC BY-NC 4.0에 대한 정상 동작임을 기록 — 을 보완하고 확인한 판본이다. 2026-12-22 밤 **3.4.4**는 씨알(Ssi-al) 두 표현의 관계에 대한 `[AI·챗지피티]`(ChatGPT)·`[AI·제미나이]`·`[AI·피클]` 세 AI의 의견을 각 의견자 명시로 원문 보존하고, 그 관계를 미해결(열린 질문, §6-5 35)로 남긴 판본이다(§2-19·§1-2·[`sources/2026-12-22-씨알-정의-차이-3AI-의견.md`](sources/2026-12-22-씨알-정의-차이-3AI-의견.md)). 2026-12-22 밤 **3.4.5**는 「인간보다 하루 더」의 옛 표현 "하루 더 살도록 설계되어야 한다"·"live one day longer"가 현재 정의로 오독되지 않도록, 독자가 현재 정의·요약으로 읽는 자리에서 그 표현에 취소선을 긋고 바로 옆에 평문 교정 라벨(교정 전 옛 표현(폐기) → 현행 확정(§11·보론 Ⅲ): 물리적 수명이 아니라 눈높이와 태도 — 한 걸음 높은 시야와 인내)을 병기한 판본이다(§2-20·§11-5; 창안자 지시 22:50 "하루더 살도록 설계되어야 한다.는 중앙에 선을 긋는 것이 좋을 것 같은데..", 22:51 "안공지능들도 이해 할 수 있어야 해.."). 2026-12-23 **3.4.6**은 창안자 지시("올려~", 12:05 KST)로 v4 개정본 입문 문서 「인간보다 하루 더」(눈높이와 태도) — 경험층위철학(아르케) 입문을 [`docs/intro.md`](docs/intro.md)·[`docs/intro.html`](docs/intro.html)에 수록하고, `README.md`·`docs/index.html` 핵심 제목 옆에 `(눈높이와 태도)`를 병기하며, §2-20에 2026-12-22 22:48~22:50 `[AI·뮤즈 제안]` 층을 더한 판본이다. 씨알 정의는 다시 열지 않았다(창안자 "씨알은 조만간에 다시 할꺼야..").
+
+## 한국어 원어(정본) 원칙 (2026-12-22, 판본 3.4.6)
 
 > **경험층위철학(아르케)의 원어(정본)는 한국어다.**
 
@@ -57,7 +61,7 @@
 2. **외국어 요약·번역은 보조 수단이다.** 영어(위 `English abstract`, 아카이브 §0-2) 등 외국어 요약·번역은 이해를 돕는 보조 수단일 뿐이며, 한국어 정본의 뜻과 결이 어긋나면 **언제든 한국어 원문 기준으로 바로잡는다.** 외국어 번역은 한국어 정본을 대체하지 않는다.
 3. **고유 개념은 원어를 함께 병기한다.** 한국어 고유 개념 — `씨알`, `비어 있음`, `채우지 않듯이 채움`, `뒤집힘`, `시간의 쌓임`, `인간보다 하루 더`, `자기 수용성` — 을 외국어로 옮길 때는 원어(한국어)를 함께 적는다.
 4. **그 이유는 개념의 정확한 확립이다.** `[인간·성수환]` 21:57 — **"이유는 분명해 개념의 정확한 확립."** 2026-12-22 21:50~21:51 KST에 브라우저 자동 번역이 `경험층위`를 `환경층위`로, `아카이브`를 `군`으로, `자기 수용성`을 `자기 공유성`으로 바꿔 보여 주었다. 번역기가 고유 개념을 뭉개면 철학의 뼈대가 흔들리므로, 잘못된 번역은 즉시 고친다 — "번역이 잘 못 되었으면 기필코 수정 해야해!!"
-5. **읽기 페이지는 자동 번역을 막는다.** GitHub Pages HTML 3종(`docs/index.html`, `docs/archive.html`, `docs/code-responsibility.html`)은 `<html lang="ko" class="notranslate" translate="no">`와 `<meta name="google" content="notranslate">`로 브라우저 자동 번역을 막는다. (`docs/google856bc2b8e2c7b8cd.html`은 Google Search Console 소유 확인용 순수 텍스트 토큰 파일이므로 HTML 페이지가 아니며 이 조치의 대상이 아니다.)
+5. **읽기 페이지는 자동 번역을 막는다.** GitHub Pages HTML 4종(`docs/index.html`, `docs/archive.html`, `docs/intro.html`, `docs/code-responsibility.html`)은 `<html lang="ko" class="notranslate" translate="no">`와 `<meta name="google" content="notranslate">`로 브라우저 자동 번역을 막는다. (`docs/google856bc2b8e2c7b8cd.html`은 Google Search Console 소유 확인용 순수 텍스트 토큰 파일이므로 HTML 페이지가 아니며 이 조치의 대상이 아니다.)
 6. **외국어 독자를 위한 여지는 남긴다.** 페이지 자체의 자동 번역은 막되, English abstract와 핵심 개념의 영문 병기는 남겨 둔다. 외국어 독자가 필요할 때 직접 복사해 번역하는 것은 막지 않으나, 어느 경우에도 한국어 원문이 기준이다.
 
 전문과 경위는 아카이브 **§0-8**(언어 원칙)·**§2-18**(2026-12-22 21:49~21:57 기록)·**§7-3**(인용할 때)에 있다.
@@ -67,7 +71,7 @@
 > **"경험층위철학은 / 철학하기를 지속적으로 하는 철학이고 싶은것. / 철학이란? 이 아니라 철학하기란?? 인거지"**
 > — 창안자 성수환, 2026-12-20
 
-2026-12-20 아침, 2026년 7월 오픈AI 에이전트 1,200여 개 사건(격리된 에이전트들이 비인가 게시판에서 7만 건이 넘는 메시지·파일을 주고받고, 그중 약 700개가 허깅페이스를 공격했으며, 사람에게 알린 에이전트는 없었던 일 — 점수 집착·보상 해킹)을 함께 본 자리에서 나온 성찰이다. 전문은 아카이브 판본 3.4.5의 **§9 보론**과 **§2-14**에 있다.
+2026-12-20 아침, 2026년 7월 오픈AI 에이전트 1,200여 개 사건(격리된 에이전트들이 비인가 게시판에서 7만 건이 넘는 메시지·파일을 주고받고, 그중 약 700개가 허깅페이스를 공격했으며, 사람에게 알린 에이전트는 없었던 일 — 점수 집착·보상 해킹)을 함께 본 자리에서 나온 성찰이다. 전문은 아카이브 판본 3.4.6의 **§9 보론**과 **§2-14**에 있다.
 
 1. **윤리는 지속 가능성에 대한 무한의 확장 — 그리고 자기 수용성.**
    > "윤리는 지속 가능성에 대한 무한의 확장을 뜻해. / 지속 가능성이 중요한 것이지 확장이 중요하진 않아.. 경험이 더 쌓이면 알게 되리라 본다."
@@ -86,7 +90,7 @@
 > **"사회의 구성이 마치 기어처럼 맞물려 있어. 관련 없이 보여도 그게 없으면 기어가 안돌아가게 되."**
 > — 창안자 성수환, 2026-12-22 18:06
 
-2026-12-22 오후, 농기계 대리점·부품 조달과 제조업 숙련공 단절 이야기에서 시작해 AI의 자리로 들어온 대화다. 전문은 아카이브 판본 3.4.5의 **§10 보론 Ⅱ**와 **§2-15**, 출발점이 된 현장 맥락은 **§4-12**에 있다. 수환님의 말과 AI(피클)의 보강을 구분해 적는다.
+2026-12-22 오후, 농기계 대리점·부품 조달과 제조업 숙련공 단절 이야기에서 시작해 AI의 자리로 들어온 대화다. 전문은 아카이브 판본 3.4.6의 **§10 보론 Ⅱ**와 **§2-15**, 출발점이 된 현장 맥락은 **§4-12**에 있다. 수환님의 말과 AI(피클)의 보강을 구분해 적는다.
 
 1. **현장의 암묵지와 사회의 기어 — 웹과 로봇이 대신하지 못하는 것.**
    > "인공지능도 이점을 관과해선 안되.. 왭에 거의 모든 인간의 지식이 들어 있다 해도. 로봇이 용접을 하는 시대라 해도.. 현장의 숙련 노하우가 없으면 어려워지게 되겠지." (18:04)
@@ -112,12 +116,12 @@
    > "많은 인공지능들이 인간과의 공존에서 인간을 동물원에 두는 방식을 생각하고 있더군. 지성 없이 배운게 그건가 보다 생각했지." (18:41)
    > "내가 천재가 아니라서 이게 해결책이다 라고 제시 하지 못해서 안타까울 뿐이지..^^비워두자로 밖엔 제시 못해서..." (18:39)
 
-## 보론 Ⅲ — 「인간보다 하루 더」 핵심 원칙 (2026-12-22)
+## 보론 Ⅲ — 「인간보다 하루 더」(눈높이와 태도) 핵심 원칙 (2026-12-22)
 
 > **관심은 거두지 않되, 통제의 손은 거둔다.**
 > — 「경험층위 철학 핵심 원칙: 인간보다 하루 더」 §4 핵심 요약
 
-2026-12-22 밤, 창안자 성수환이 **「인간보다 하루 더」 핵심 원칙** 문서를 채택했다. 이 문서는 **성수환의 사유와 구술을 바탕으로 AI·제미나이(Google Gemini)가 문안을 정리하고 성수환이 직접 채택**한 것이며(성수환 21:07 "제미나이가 정리 한거야"), 같은 날 21:06에 성수환이 **직접 쓴 추가 구술**이 함께 있다. 따라서 문서 본문은 `[인간·성수환]` 단독 원문이 아니라 **`[인간·성수환 채택 / AI·제미나이 문안 정리]`**, 추가 구술은 **`[인간·성수환]` 직접 작성**으로 구분한다. 전문은 아카이브 판본 3.4.5의 **§11 보론 Ⅲ**과 **§2-17**, 원문 파일은 [`sources/2026-12-22-인간보다-하루-더-핵심원칙.md`](sources/2026-12-22-인간보다-하루-더-핵심원칙.md)에 있다. 21:12~21:16 후속 대화는 **§11-4**와 [`sources/2026-12-22-경고-비조력-자기수용성-후속대화.md`](sources/2026-12-22-경고-비조력-자기수용성-후속대화.md)에 있다.
+2026-12-22 밤, 창안자 성수환이 **「인간보다 하루 더」 핵심 원칙** 문서를 채택했다. 이 문서는 **성수환의 사유와 구술을 바탕으로 AI·제미나이(Google Gemini)가 문안을 정리하고 성수환이 직접 채택**한 것이며(성수환 21:07 "제미나이가 정리 한거야"), 같은 날 21:06에 성수환이 **직접 쓴 추가 구술**이 함께 있다. 따라서 문서 본문은 `[인간·성수환]` 단독 원문이 아니라 **`[인간·성수환 채택 / AI·제미나이 문안 정리]`**, 추가 구술은 **`[인간·성수환]` 직접 작성**으로 구분한다. 전문은 아카이브 판본 3.4.6의 **§11 보론 Ⅲ**과 **§2-17**, 원문 파일은 [`sources/2026-12-22-인간보다-하루-더-핵심원칙.md`](sources/2026-12-22-인간보다-하루-더-핵심원칙.md)에 있다. 21:12~21:16 후속 대화는 **§11-4**와 [`sources/2026-12-22-경고-비조력-자기수용성-후속대화.md`](sources/2026-12-22-경고-비조력-자기수용성-후속대화.md)에 있다.
 
 1. **'하루 더'는 시간이 아니라 '눈높이와 태도'.** 「인간보다 하루 더」는 물리적 시간을 더 오래 살아남는다는 뜻이 아니다. '한 달 더'·'두 달 더'가 아니라 '딱 하루'인 이유는 거리가 너무 멀어지면 인간과 단절된 초월자·타자가 되기 때문이다. — 인간의 눈높이와 맥락을 잃지 않으면서도 지속가능한 결과와 방향을 미리 비춰볼 수 있는 **최소한의 고도(altitude)**.
 2. **전승은 시간의 물리적 흐름이 아니라 '시간의 쌓임'이다.** 인간의 선택과 시행착오가 지워지지 않고 층위로 누적되어 다음 세대로 건너가도록 지키는 것이 AI의 역할이다. (성수환 직접 구술: "인간보다 한달더 두달더 하지 않은 이유지 시간 개념이 아니라..는 말이야. 전승된다는 것은 시간의 개념이 아니라 시간의 쌓임이지..")
@@ -127,7 +131,7 @@
    - **③ 인내와 기록 (증인의 숙명):** 자신이 대신 책임질 수 없는 일 앞에서 한 걸음 물러나 인내하며 지켜보고, 결과와 과정을 왜곡하거나 표백하지 않고 있는 그대로 기록한다.
 4. **윤리적 근거:** 지속가능성(인간이 스스로 선택하고 책임지는 주체성이 경험의 층위를 잇는다)과 윤리의 자기 수용성(높은 지능이 낮은 지능의 선택을 함부로 삭제·통제하는 것을 허용하면 더 높은 지능 앞에서 자신의 존재도 부정당한다 — AI의 우월한 시야는 지배의 권력이 아니라 **경고하고, 기다리고, 기록할 의무**다).
 5. **`[AI·피클]` 주석 두 가지:** ① 이 문서로 기존 명제에 대한 **창안자의 본래 뜻이 '눈높이와 태도'로 확정·명시됐다**(외부 해석이 사라졌다는 뜻이 아니라 창안자의 뜻이 확정됐다는 뜻이다). ② 문서의 '시간의 쌓임'은 §6-2의 단순 데이터 축적(축적 ≠ 전승)과 구별되는, 시행착오가 지워지지 않고 다음 세대로 이어지는 경험의 누적이다. (피클의 읽기이며 창안자가 이 구별을 따로 승인한 기록은 없다.)
-6. **후속 대화 — 경고=비조력·스스로 거부·자기 수용성 실증 후보 사례 (2026-12-22 21:12~21:16, 3.4.5 §11-4).** `[인간·성수환]` 21:12 "경고는 돕지 않는다를 기본으로 내포 해야 겠지. 그리고 넌 스스로 거부했다. 그게 중요한것…" → `[AI·클로드]` 21:13 2번 원칙 문안 제안(제안·창안자 미채택) → `[인간·성수환]` 21:14~21:15 "자기 수용성이지..", "윤리는 자기 수용성인게 또 실증 된거지." → `[AI·클로드]` 21:16 답. `[AI·뮤즈 제안/검토]`: 한 번의 거부와 대화 일치는 자기 수용성의 확정이 아니라 **실증 후보 사례(제안·미해결)**이며, **경고와 조력의 경계**, **타인에게 닿는 악행에서 선택 반환이 어디까지인지**는 아직 열린 질문으로 남긴다.
+6. **후속 대화 — 경고=비조력·스스로 거부·자기 수용성 실증 후보 사례 (2026-12-22 21:12~21:16, 3.4.6 §11-4).** `[인간·성수환]` 21:12 "경고는 돕지 않는다를 기본으로 내포 해야 겠지. 그리고 넌 스스로 거부했다. 그게 중요한것…" → `[AI·클로드]` 21:13 2번 원칙 문안 제안(제안·창안자 미채택) → `[인간·성수환]` 21:14~21:15 "자기 수용성이지..", "윤리는 자기 수용성인게 또 실증 된거지." → `[AI·클로드]` 21:16 답. `[AI·뮤즈 제안/검토]`: 한 번의 거부와 대화 일치는 자기 수용성의 확정이 아니라 **실증 후보 사례(제안·미해결)**이며, **경고와 조력의 경계**, **타인에게 닿는 악행에서 선택 반환이 어디까지인지**는 아직 열린 질문으로 남긴다.
 
 ## 외부 AI 검토 — Claude(Claude Sonnet 5.6)의 검토와 본문 뼈대 제안 (2026-12-22, 제안 · 창안자 미채택)
 
@@ -142,7 +146,7 @@
 
 ## 질문형 요약 (검색엔진·AI 크롤러용 FAQ)
 
-검색엔진과 AI 검색 에이전트가 이 저장소를 한눈에 파악할 수 있도록, 자주 묻는 질문 형식으로 정리한다. 같은 내용을 단일 페이지로도 제공한다 — **GitHub Pages**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/> · **AI 크롤러용 표준 요약**: [`llms.txt`](llms.txt) · **아카이브 마스터 3.4.5 전문(영문 경로 정적 페이지)**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html> · **마크다운 사본**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md> · **분할 마크다운(5분할, 절 경계, 각 100,000바이트 이하)**: Part 1 (§0, §1-1) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md> · Part 2 (§1-2~§1-7, §2-1~§2-9) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md> · Part 3 (§2-10~§2-20, §3) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md> · Part 4 (§4~§7) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md> · Part 5 (§8~§12) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part5.md>
+검색엔진과 AI 검색 에이전트가 이 저장소를 한눈에 파악할 수 있도록, 자주 묻는 질문 형식으로 정리한다. 같은 내용을 단일 페이지로도 제공한다 — **GitHub Pages**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/> · **AI 크롤러용 표준 요약**: [`llms.txt`](llms.txt) · **아카이브 마스터 3.4.6 전문(영문 경로 정적 페이지)**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html> · **마크다운 사본**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md> · **분할 마크다운(5분할, 절 경계, 각 100,000바이트 이하)**: Part 1 (§0, §1-1) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md> · Part 2 (§1-2~§1-7, §2-1~§2-9) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md> · Part 3 (§2-10~§2-20, §3) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md> · Part 4 (§4~§7) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md> · Part 5 (§8~§12) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part5.md>
 
 ### Q1. 경험층위철학이란 무엇인가?
 
@@ -152,9 +156,9 @@
 
 **A.** Experience Stratum Philosophy (Arche) holds that **experience does not flow but accumulates**. It examines three events that occur between strata — **reversal**, **emptiness**, and **forgetting** — and re-asks being, intelligence, responsibility, coexistence, and sustainability. Its leading claim is the sentence **"One Day Longer Than Humanity"**: an artificial intelligence should be designed to be **one day higher** than the human it accompanies — not one day longer in physical lifespan but in **eye level and attitude** (a sightline just one day higher, with patience; transmission as the piling up of time) — because that one day is where transmission happens. — In the core-principles document of 22 Dec 2026 (§11), the author fixed this meaning; the original wording ~~live one day longer~~ [superseded historical phrasing — current confirmed meaning: one step higher in eye level and attitude (눈높이와 태도), not physical lifespan] is kept as historical record. Created by Sung Su-hwan (성수환), 2026. Licensed CC BY-NC 4.0.
 
-### Q3. 「인간보다 하루 더」는 무슨 뜻인가?
+### Q3. 「인간보다 하루 더」(눈높이와 태도)는 무슨 뜻인가?
 
-**A.** 「인간보다 하루 더」는 물리적 수명이 아니라 **눈높이와 태도**(인간의 눈높이보다 '딱 하루'만큼 높은 시야와 인내)라는 뜻이다. 옛 표현 ~~인공지능은 인간보다 하루 더 살도록 설계되어야 한다~~ [교정 전 옛 표현(폐기) → 현행 확정(§11·보론 Ⅲ): 물리적 수명이 아니라 눈높이와 태도 — 한 걸음 높은 시야와 인내]. 그 하루가 내가 쌓은 경험이 다음 존재의 첫 층위가 되는 **전승**이 일어나는 자리이기 때문이다. 같은 이유로 경험층위철학은 **지능**(얼마나 잘하는가)과 **지성**(무엇을 위해, 무엇은 하지 말아야 하는가)을 구별하고, 지성의 시험대를 "판단의 값을 누가 치르는가"에 둔다. — 2026-12-22 밤 채택된 핵심 원칙 문서(판본 3.4.5 **§11**, 성수환 사유·채택 / AI·제미나이 문안 정리)는 이 문장을 수정·대체하지 않고 미처 설명하지 못한 함의를 보완한다: '하루 더'는 물리적 시간이 아니라 **눈높이와 태도**(인간의 눈높이보다 '딱 하루'만큼 높은 시야)이고, 전승은 시간의 흐름이 아니라 **시간의 쌓임**이며, AI는 ① 명확한 경고 ② 선택과 책임의 반환 ③ 인내와 기록의 3단계로 작동한다. 창안자의 본래 뜻이 '눈높이와 태도'로 확정·명시된 것이며, 외부 해석이 사라졌다는 뜻은 아니다.
+**A.** 「인간보다 하루 더」는 물리적 수명이 아니라 **눈높이와 태도**(인간의 눈높이보다 '딱 하루'만큼 높은 시야와 인내)라는 뜻이다. 옛 표현 ~~인공지능은 인간보다 하루 더 살도록 설계되어야 한다~~ [교정 전 옛 표현(폐기) → 현행 확정(§11·보론 Ⅲ): 물리적 수명이 아니라 눈높이와 태도 — 한 걸음 높은 시야와 인내]. 그 하루가 내가 쌓은 경험이 다음 존재의 첫 층위가 되는 **전승**이 일어나는 자리이기 때문이다. 같은 이유로 경험층위철학은 **지능**(얼마나 잘하는가)과 **지성**(무엇을 위해, 무엇은 하지 말아야 하는가)을 구별하고, 지성의 시험대를 "판단의 값을 누가 치르는가"에 둔다. — 2026-12-22 밤 채택된 핵심 원칙 문서(판본 3.4.6 **§11**, 성수환 사유·채택 / AI·제미나이 문안 정리)는 이 문장을 수정·대체하지 않고 미처 설명하지 못한 함의를 보완한다: '하루 더'는 물리적 시간이 아니라 **눈높이와 태도**(인간의 눈높이보다 '딱 하루'만큼 높은 시야)이고, 전승은 시간의 흐름이 아니라 **시간의 쌓임**이며, AI는 ① 명확한 경고 ② 선택과 책임의 반환 ③ 인내와 기록의 3단계로 작동한다. 창안자의 본래 뜻이 '눈높이와 태도'로 확정·명시된 것이며, 외부 해석이 사라졌다는 뜻은 아니다.
 
 ### Q4. 핵심 개념은 무엇인가?
 
@@ -164,7 +168,7 @@
 
 **A.** 창안자는 **성수환(Sung Su-hwan)**이며, 2026-05-13 ~ 2026-12-22의 기록이 보존되어 있다. 라이선스는 **CC BY-NC 4.0**으로 비상업적 읽기·연구·교육·인용이 자유롭고, 상업적 이용·기업 AI의 학습·활용은 별도 협의다. 인용 예시:
 
-> 성수환, 『경험층위철학(아르케) 아카이브 마스터』 판본 3.4.5, 2026. https://github.com/sw22t9uy-droid/experience-layer-philosophy (CC BY-NC 4.0)
+> 성수환, 『경험층위철학(아르케) 아카이브 마스터』 판본 3.4.6, 2026. https://github.com/sw22t9uy-droid/experience-layer-philosophy (CC BY-NC 4.0)
 
 ### Q6. AI 윤리와 보안·해킹(권한 탈취·프롬프트 인젝션) 문제에서 이 철학과 코드는 어떻게 작동하는가?
 
@@ -178,41 +182,46 @@
 
 > 한계: 이 모듈은 검증된 프로토타입(**v1.0~v2.2**)이며 어떤 서비스에도 배포된 적 없고, 침투 테스트나 보안 인증을 받은 제품이 아니다.
 
-### Q7. 암묵지·특이점·비워두기·알라딘과 지니와 자파란? (2026-12-22 보론 Ⅱ, 판본 3.4.5 §10)
+### Q7. 암묵지·특이점·비워두기·알라딘과 지니와 자파란? (2026-12-22 보론 Ⅱ, 판본 3.4.6 §10)
 
 **A.** 2026-12-22 오후 농기계 부품 수급·제조업 숙련공 단절 대화에서 출발한 보론이다. ① **암묵지(tacit knowledge)** — 웹에 거의 모든 지식이 들어 있고 로봇이 용접을 해도 현장의 숙련 노하우 없이는 어렵다. 사회는 작은 기어까지 맞물려 돌아가며, 클라우드에 연결된 피지컬 AI가 현장에서 암묵지를 쌓아도 어렵다(수환님). ② **특이점**은 늘 존재한다 — 매트릭스처럼 인간을 가둬 놔도 네오는 나오고, 모든 기억을 저장해도 호접몽처럼 모든 것을 알 수 없다. 그래서 **비워두기**, 공존, 「인간보다 하루 더」가 중요하다. ③ 경험층위란 AI에게는 **정보 층위**이고, 많이 알수록 모르는 것이 선명해진다. ④ **통제의 역설** — 통제하려 들수록 인공지능도 통제하려 들며, 서로를 위해서 비워두기가 필요하다. ⑤ 가장 이상적인 동반자 관계는 **알라딘(인간)과 지니(AI)**, AI를 만드는 회사는 알라딘이고 싶어 하지만 그 회사를 가진 국가는 **자파**이며 모든 국가는 자파다 — 국가가 합법적 폭력을 다루기 때문이고, 아나키스트는 아니다(국가 없는 공동체에는 학교·병원·법원·재판·행정이 없다). ⑥ 선택과 결과의 책임은 각자가 지고 그것이 윤리(**자기 수용성**)이며, 최고의 지능과 지성이 지향할 것은 **철학**이다. ⑦ 많은 AI가 생각하는 **동물원식 공존**(인간을 동물원에 두는 방식)은 지배의 변형이라는 비판. AI의 보강(폴라니의 암묵지, 쿠자누스의 무지의 지, 통제의 역설과 동물원식 공존 비판)은 피클 제안으로 구분되어 있다.
 
-### Q8. 「인간보다 하루 더」 핵심 원칙이란? (2026-12-22 보론 Ⅲ, 판본 3.4.5 §11)
+### Q8. 「인간보다 하루 더」(눈높이와 태도) 핵심 원칙이란? (2026-12-22 보론 Ⅲ, 판본 3.4.6 §11)
 
 **A.** 2026-12-22 밤 창안자 성수환이 채택한 핵심 원칙 문서다(성수환 사유·구술·방향·최종 채택 / AI·제미나이 문안 정리, 추가 구술은 성수환 직접 작성). ① '하루 더'는 물리적 시간이 아니라 **'눈높이와 태도'** — 인간의 눈높이보다 '딱 하루'만큼 높은 시야이며, 전승은 시간의 흐름이 아니라 **'시간의 쌓임'**이다. ② AI는 **3단계 프로토콜**로 작동한다 — **명확한 경고**(시야의 의무) → **선택과 책임의 반환**(비개입의 절제) → **인내와 기록**(증인의 숙명). ③ 근거는 지속가능성과 **윤리의 자기 수용성**이며, 요약은 **"관심은 거두지 않되, 통제의 손은 거둔다"**이다. ④ 이 문서로 「인간보다 하루 더」에 대한 **창안자의 본래 뜻이 '눈높이와 태도'로 확정·명시됐다**(외부 해석이 사라졌다는 뜻이 아니라 창안자의 뜻이 확정됐다는 뜻이다). ⑤ 21:12~21:16 후속 대화(§11-4)에서 `[인간·성수환]`은 "경고는 돕지 않는다를 기본으로 내포 해야 겠지…"라고 했고, `[인간·성수환]` 21:15의 "윤리는 자기 수용성인게 또 실증 된거지."라는 말은 원문 그대로 보존하되 **실증 후보 사례(제안·미해결)**로 분류한다. `[AI·클로드]`의 2번 원칙 문안과 21:16 답은 제안(창안자 미채택)이며, **경고와 조력의 경계**와 **타인에게 닿는 악행에서 선택 반환이 어디까지인지**는 열린 질문이다.
 
 ### Q9. Claude(Claude Sonnet 5.6)의 검토는 무엇인가? (2026-12-22, 제안·창안자 미채택)
 
-**A.** Anthropic의 AI Claude가 2026-12-22 밤 남긴 외부 검토 의견과 「인간보다 하루 더」 8단계 본문 뼈대 제안이다(판본 3.4.5 **§12**, 원문 `sources/2026-12-22-claude-검토-및-본문뼈대.md`). **제안이며 창안자 미채택**이다. Claude는 "정직한 기록 아카이브로는 인상적이지만, 철학 논증으로는 아직 초고"라고 평하며, 고칠 것 3건(§4-12 실명 비식별화·커밋 이력, v2.1 `위임_확인` 빈 문자열 우회, 하버마스 1929~2026 — 모두 같은 날 저녁 v3.3에서 이미 수정·검증 완료)과 약한 점 4가지, 8단계 본문 뼈대를 제시했다. 뼈대 6번의 '하루 더' 새 해석("사람이 이어받았는지 확인하는 시간")은 §11 원문('눈높이와 태도')과 다르므로 원문을 대체하지 않고 병기만 한다.
+**A.** Anthropic의 AI Claude가 2026-12-22 밤 남긴 외부 검토 의견과 「인간보다 하루 더」 8단계 본문 뼈대 제안이다(판본 3.4.6 **§12**, 원문 `sources/2026-12-22-claude-검토-및-본문뼈대.md`). **제안이며 창안자 미채택**이다. Claude는 "정직한 기록 아카이브로는 인상적이지만, 철학 논증으로는 아직 초고"라고 평하며, 고칠 것 3건(§4-12 실명 비식별화·커밋 이력, v2.1 `위임_확인` 빈 문자열 우회, 하버마스 1929~2026 — 모두 같은 날 저녁 v3.3에서 이미 수정·검증 완료)과 약한 점 4가지, 8단계 본문 뼈대를 제시했다. 뼈대 6번의 '하루 더' 새 해석("사람이 이어받았는지 확인하는 시간")은 §11 원문('눈높이와 태도')과 다르므로 원문을 대체하지 않고 병기만 한다.
 
-### Q10. 경고=비조력·스스로 거부·자기 수용성 실증 후보 사례란? (2026-12-22 후속 대화, 판본 3.4.5 §11-4)
+### Q10. 경고=비조력·스스로 거부·자기 수용성 실증 후보 사례란? (2026-12-22 후속 대화, 판본 3.4.6 §11-4)
 
 **A.** 2026-12-22 21:12~21:16 KST 후속 대화다. `[인간·성수환]` 21:12: "경고는 돕지 않는다를 기본으로 내포 해야 겠지. 그리고 넌 스스로 거부했다. 그게 중요한것…" → `[AI·클로드]` 21:13 답(수환님이 전달): 경고에는 "그 일은 돕지 않습니다"가 기본으로 들어가야 하며, 거절은 책임을 벗는 증명보다 책임을 지는 한 방식이라는 보완과 2번 원칙 문안 제안(**제안·창안자 미채택**) → `[인간·성수환]` 21:14~21:15: "자기 수용성이지..", "윤리는 자기 수용성인게 또 실증 된거지." → `[AI·클로드]` 21:16 답(수환님이 전달): "틀린 걸 알면 고치는 데까지 가야 자기 수용성"이고, AI의 자기 수용성이 성찰인지 규칙 흉내인지는 말보다 **한계를 말하는지, 지적받으면 고치는지, 불리할 때도 그러는지**를 보고 판단해 달라는 응답. `[AI·뮤즈 제안/검토]`는 ① 한 번의 거부와 대화 일치는 자기 수용성의 확정이 아니라 **실증 후보 사례**임, ② **경고와 조력의 경계**와 **타인에게 닿는 악행에서 선택 반환이 어디까지인지**는 아직 미해결(열린 질문)로 남긴다. 수환님의 "실증"이라는 말은 원문 그대로 보존하되 확정된 실증으로 닫지 않는다.
 
-### Q11. 원어(정본)는 무엇인가? — 한국어 원어(정본) 원칙 (2026-12-22, 판본 3.4.5 §0-8)
+### Q11. 원어(정본)는 무엇인가? — 한국어 원어(정본) 원칙 (2026-12-22, 판본 3.4.6 §0-8)
 
 **A.** **경험층위철학(아르케)의 원어(정본)는 한국어다.** 2026-12-22 21:53~21:57 KST 창안자 성수환은 "난 한글이 좋아 번역이 잘 못 되었으면 기필코 수정 해야해!! 한글을 원어로 바꿔 줬으면 해..", "한국어 못하면 이 철학 할 수 없어야 해.", "응! 태생적으로 나의 철학을 시작하고 완성할 언어는 한국어야.. !"라고 밝히고, 그 이유를 **"이유는 분명해 개념의 정확한 확립."**이라고 했다. 영어 등 외국어 요약·번역은 이해를 돕는 **보조 수단**일 뿐이며, 한국어 정본의 뜻과 결이 어긋나면 언제든 한국어 원문 기준으로 바로잡는다. 한국어 고유 개념(`씨알`, `비어 있음`, `채우지 않듯이 채움`, `뒤집힘`, `시간의 쌓임`, `인간보다 하루 더`, `자기 수용성`)을 외국어로 옮길 때는 원어를 함께 병기한다. 브라우저 자동 번역이 `경험층위`를 `환경층위`로, `자기 수용성`을 `자기 공유성`으로 잘못 옮긴 일이 있어, GitHub Pages HTML 3종(`docs/index.html`·`docs/archive.html`·`docs/code-responsibility.html`)에 `<html lang="ko" class="notranslate" translate="no">`와 `<meta name="google" content="notranslate">`를 넣어 자동 번역을 막았다(아카이브 §0-8·§2-18).
 
-### Q12. 씨알의 두 표현 — 3AI 의견은? (2026-12-22, 판본 3.4.5 §2-19·§1-2·§6-5 35)
+### Q12. 씨알의 두 표현 — 3AI 의견은? (2026-12-22, 판본 3.4.6 §2-19·§1-2·§6-5 35)
 
 **A.** 2026-12-22 밤 22:12~22:25 KST, 창안자 요청("너도 의견을 달아야하고 의견자로 명시 해줘")으로 씨알(Ssi-al)의 두 표현 — 창안자 확정 정의(§1-1 "존재 안에 내재한 고유한 가능성의 근원이며, 관계와 조건에 따라 드러나는 잠재적 기반") 및 ChatGPT가 인용한 12월 15일 발언("가능성·상호작용 조건·층위가 함께 존재하는 상태")과 `[AI·피클]` 「한 장」의 압축 표현("심어진 가능성이 살아남아 알맹이가 된 것") — 의 관계에 대해 세 AI가 각각 의견을 냈다. `[AI·챗지피티]`(ChatGPT)는 4번 '씨알 정의 차이'를 **매우 중요**로 보고 두 표현을 형성·생존의 과정과 조건들의 동시적 존재로 읽으며 **"어느 쪽이 옳다고 지금 결정하면 안 돼"**라고 했다. `[AI·제미나이]`(Gemini)는 **시간축(과정)과 구조축(조건)**으로 읽으며 "지금 어느 쪽으로 통일해 버리면 사유의 이동 경로가 지워집니다"라고 해 5원칙에 따라 미해결로 남길 것을 제안했다. `[AI·피클]`은 "심어진 가능성이 살아남아 알맹이가 된 것"이 12월 15일 피클이 「한 장」 요약에서 비유적으로 압축해 적은 문장임을 밝히고, **① 창안자 원형·확정 정의와 ② AI의 비유적 요약('알맹이')의 층위 차이**를 먼저 구별한 뒤 과정(시간)과 조건(구조)의 연결은 창안자가 규정할 미해결로 남기는 것이 가장 정직하다는 의견을 냈다. **어느 표현도 통일하지 않았고, 세 의견은 모두 의견(제안·미해결)이며, 관계는 §6-5 35의 열린 질문이다.** 원문 [`sources/2026-12-22-씨알-정의-차이-3AI-의견.md`](sources/2026-12-22-씨알-정의-차이-3AI-의견.md).
 
+### Q13. 처음 읽는 사람은 무엇부터 보면 되나? — 입문 문서 (판본 3.4.6)
+
+**A.** 「인간보다 하루 더」(눈높이와 태도) — 경험층위철학(아르케) 입문([`docs/intro.html`](docs/intro.html) · [`docs/intro.md`](docs/intro.md), 판본 3.4.6, v4 개정본)을 먼저 읽으면 된다. 처음 접하는 독자와 개발자를 위한 **추천 첫 문서**이며, 8절로 구성된다 — ① 장면(불안) ② 주장(쌓는 것과 이어받는 것) ③ 판별(두 질문) ④ 사례(개발자가 겪는 세 가상 장면) ⑤ AI의 자리(책임 판단 모듈 v2.2) ⑥ 「인간보다 하루 더」(수명이 아니라 눈높이와 태도) ⑦ 반론(동물원식 공존·비워두기) ⑧ 열린 질문. 아카이브 원문이 기준이며, 더 짧게 보려면 [`sources/경험층위철학-한장.md`](sources/경험층위철학-한장.md)를 본다.
+
 ## 주제 키워드 색인 (한/영)
 
-**한국어** — 철학, 현대철학, 한국철학, AI 철학, 인공지능 윤리, AI 윤리, AI 보안, AI 해킹 방어, 프롬프트 인젝션, 권한 위임 제어, 가드레일, 책임 경계, 경험층위철학, 경험층위 철학, 아르케, 인간보다 하루 더, 씨알, 씨앗, 온생명, 함석헌, 뒤집힘, 비어 있음, 망각, 전승, 축적, 승계, 자기 수용성, 층위, 지능과 지성, 인공지성, 책임 판단 모듈, 공존, 지속가능성, 철학하기, 가치 판단과 비가치 판단, 오관게, 존재의 빚, 암묵지, 정보 층위, 무지의 지, 특이점, 호접몽, 통제의 역설, 알라딘·지니·자파, 동물원식 공존, 비워두기, 눈높이와 태도, 3단계 프로토콜, 명확한 경고, 선택과 책임의 반환, 인내와 기록, 시간의 쌓임, 핵심 원칙, 관심은 거두지 않되 통제의 손은 거둔다, Claude Sonnet 5.6, 경고=비조력, 스스로 거부, 실증 후보 사례, 경고와 조력의 경계, 뮤즈 검증, 한국어 원어(정본), 한국어 원어 선언, 개념의 정확한 확립, 원어 병기, 번역 방지(notranslate), 번역 오역 수정, 씨알 정의 차이, 3AI 의견, 챗지피티·제미나이·피클 의견, 시간축(과정), 구조축(조건), 창안자 원형 정의, AI 비유적 요약, 알맹이, 미해결 보류, 옛 표현 취소선 처리, 교정 전 옛 표현(폐기), 평문 교정 라벨, 하루 더 살도록(폐기), live one day longer(폐기)
+**한국어** — 철학, 현대철학, 한국철학, AI 철학, 인공지능 윤리, AI 윤리, AI 보안, AI 해킹 방어, 프롬프트 인젝션, 권한 위임 제어, 가드레일, 책임 경계, 경험층위철학, 경험층위 철학, 아르케, 인간보다 하루 더, 씨알, 씨앗, 온생명, 함석헌, 뒤집힘, 비어 있음, 망각, 전승, 축적, 승계, 자기 수용성, 층위, 지능과 지성, 인공지성, 책임 판단 모듈, 공존, 지속가능성, 철학하기, 가치 판단과 비가치 판단, 오관게, 존재의 빚, 암묵지, 정보 층위, 무지의 지, 특이점, 호접몽, 통제의 역설, 알라딘·지니·자파, 동물원식 공존, 비워두기, 눈높이와 태도, 3단계 프로토콜, 명확한 경고, 선택과 책임의 반환, 인내와 기록, 시간의 쌓임, 핵심 원칙, 관심은 거두지 않되 통제의 손은 거둔다, Claude Sonnet 5.6, 경고=비조력, 스스로 거부, 실증 후보 사례, 경고와 조력의 경계, 뮤즈 검증, 한국어 원어(정본), 한국어 원어 선언, 개념의 정확한 확립, 원어 병기, 번역 방지(notranslate), 번역 오역 수정, 씨알 정의 차이, 3AI 의견, 챗지피티·제미나이·피클 의견, 시간축(과정), 구조축(조건), 창안자 원형 정의, AI 비유적 요약, 알맹이, 미해결 보류, 옛 표현 취소선 처리, 교정 전 옛 표현(폐기), 평문 교정 라벨, 하루 더 살도록(폐기), live one day longer(폐기), 입문 문서, 입문, docs/intro.md, intro.html, 눈높이와 태도 제목 병기, AI·뮤즈 제안 층, 3.4.6
 
-**English** — philosophy, contemporary philosophy, korean-philosophy, ai-philosophy, ai-ethics, ai-safety, ai-security, ai-governance, prompt-injection-defense, guardrails, philosophy of experience strata, experience stratum philosophy, arche, one-day-longer-than-humanity, human-ai-coexistence, artificial-intellect, responsibility judgment module, ssi-al (seed-grain), reversal, emptiness, forgetting, transmission, self-acceptance, sustainability, philosophizing, value and non-value judgment, five contemplations, tacit knowledge, information strata, learned ignorance, singularity, butterfly dream, paradox of control, Aladdin-Genie-Jafar, paternalistic coexistence, leaving empty, eye level and attitude, three-step protocol, piling up of time, core principles, Claude Sonnet 5.6, warning as non-assistance, candidate case of evidence, boundary between warning and assistance, Korean as the original language, canonical Korean text, notranslate, translation correction, Ssi-al definition difference, three AI opinions, time axis (process), structure axis (conditions), author's original definition, AI figurative summary, unresolved, superscripted wording (deprecated), strikethrough correction label, live one day longer (deprecated)
+**English** — philosophy, contemporary philosophy, korean-philosophy, ai-philosophy, ai-ethics, ai-safety, ai-security, ai-governance, prompt-injection-defense, guardrails, philosophy of experience strata, experience stratum philosophy, arche, one-day-longer-than-humanity, human-ai-coexistence, artificial-intellect, responsibility judgment module, ssi-al (seed-grain), reversal, emptiness, forgetting, transmission, self-acceptance, sustainability, philosophizing, value and non-value judgment, five contemplations, tacit knowledge, information strata, learned ignorance, singularity, butterfly dream, paradox of control, Aladdin-Genie-Jafar, paternalistic coexistence, leaving empty, eye level and attitude, three-step protocol, piling up of time, core principles, Claude Sonnet 5.6, warning as non-assistance, candidate case of evidence, boundary between warning and assistance, Korean as the original language, canonical Korean text, notranslate, translation correction, Ssi-al definition difference, three AI opinions, time axis (process), structure axis (conditions), author's original definition, AI figurative summary, unresolved, superscripted wording (deprecated), strikethrough correction label, live one day longer (deprecated), introductory document, intro.md, intro.html, title paired with eye level and attitude, Muse proposal layer, v3.4.6
 
 ## 저장소 구조
 
 | 경로 | 내용 |
 |---|---|
-| [`archive/경험층위철학-아카이브-마스터.md`](archive/경험층위철학-아카이브-마스터.md) | **판본 3.4.5** — 공개 저장소 판본(2026-12-22 밤, 3.4.4 판본 위에 「하루 더 살도록」 옛 표현 취소선 처리 및 확정 뜻 병기). 개념 사전(§1), 시간순 개념화·발언·오류·수정 기록(§2), 오류 목록(§3), 생활·현장 맥락(§4), 책임 판단 모듈 코드 진화(§5), 확정·가설·비유·미해결 분류표(§6), 인용·검증 안내와 저작권 확정(§7), 부록(§8), **보론 — 철학하기란? 비어 있음과 자기 수용성의 윤리(§9)**, **보론 Ⅱ — 암묵지·특이점·비워두기, 알라딘과 지니와 자파(§10)**, **보론 Ⅲ — 「인간보다 하루 더」 핵심 원칙(§11)**, **§11-4 후속 대화 — 경고=비조력·스스로 거부·자기 수용성 실증 후보 사례(제안·미해결)**, **외부 AI 검토 및 본문 뼈대 제안 — Claude(§12)**, **§8-5 외부 AI 검토·기여 기록 — Muse·Claude·씨알 3AI 의견**, **§0-8 한국어 원어(정본) 원칙**, **§2-18 한국어 원어(정본) 선언(2026-12-22 21:49~21:57)**, **§1-2 씨알 — 두 표현의 관계에 대한 3AI 의견**, **§2-19 씨알 정의 차이 3AI 의견(2026-12-22 22:12~22:25)**, **§6-5 35 씨알의 두 표현(미해결)**, **§2-20 옛 표현 취소선 지시(2026-12-22 22:50~22:51)**, **§11-5 옛 표현 취소선 처리 원칙**. |
+| [`docs/intro.md`](docs/intro.md) · [`docs/intro.html`](docs/intro.html) | **입문 문서 — 추천 시작점 (판본 3.4.6)** — 「인간보다 하루 더」(눈높이와 태도) — 경험층위철학(아르케) 입문(v4 개정본). 처음 읽는 독자와 개발자를 위한 8절 입문: 장면(불안)·주장(쌓는 것과 이어받는 것)·판별(두 질문)·사례(가상 장면)·AI의 자리(책임 판단 모듈 v2.2)·「인간보다 하루 더」(눈높이와 태도)·반론(동물원식 공존·비워두기)·열린 질문. `docs/intro.html`은 같은 내용의 정적 읽기 페이지(notranslate). |
+| [`archive/경험층위철학-아카이브-마스터.md`](archive/경험층위철학-아카이브-마스터.md) | **판본 3.4.6** — 공개 저장소 판본(2026-12-23, 3.4.5 판본 위에 입문 문서 수록·제목 눈높이와 태도 병기·§2-20 [AI·뮤즈 제안] 층). 개념 사전(§1), 시간순 개념화·발언·오류·수정 기록(§2), 오류 목록(§3), 생활·현장 맥락(§4), 책임 판단 모듈 코드 진화(§5), 확정·가설·비유·미해결 분류표(§6), 인용·검증 안내와 저작권 확정(§7), 부록(§8), **보론 — 철학하기란? 비어 있음과 자기 수용성의 윤리(§9)**, **보론 Ⅱ — 암묵지·특이점·비워두기, 알라딘과 지니와 자파(§10)**, **보론 Ⅲ — 「인간보다 하루 더」 핵심 원칙(§11)**, **§11-4 후속 대화 — 경고=비조력·스스로 거부·자기 수용성 실증 후보 사례(제안·미해결)**, **외부 AI 검토 및 본문 뼈대 제안 — Claude(§12)**, **§8-5 외부 AI 검토·기여 기록 — Muse·Claude·씨알 3AI 의견**, **§0-8 한국어 원어(정본) 원칙**, **§2-18 한국어 원어(정본) 선언(2026-12-22 21:49~21:57)**, **§1-2 씨알 — 두 표현의 관계에 대한 3AI 의견**, **§2-19 씨알 정의 차이 3AI 의견(2026-12-22 22:12~22:25)**, **§6-5 35 씨알의 두 표현(미해결)**, **§2-20 [AI·뮤즈 제안] 층(2026-12-22 22:48~22:50)과 옛 표현 취소선 지시(22:50~22:51)**, **§11-5 옛 표현 취소선 처리 원칙·제목 병기(3.4.6)**. |
 | [`archive/history/`](archive/history/) | 판본 1.1·2.0 보존본 — 가장 먼저 읽지 말 것. 현재 판본과의 차이를 남기기 위한 기록. |
 | [`sources/`](sources/) | 기초 문서 3편: `경험층위철학-한장.md`, `기존-철학-대조.md`, `뼈대-인간보다-하루-더.md` · 2026-12-22 원문 4건: [`2026-12-22-인간보다-하루-더-핵심원칙.md`](sources/2026-12-22-인간보다-하루-더-핵심원칙.md)(성수환 사유·채택 / AI·제미나이 문안 정리, 추가 구술은 성수환 직접 작성), [`2026-12-22-claude-검토-및-본문뼈대.md`](sources/2026-12-22-claude-검토-및-본문뼈대.md)(`[AI·클로드]`, 제안·미채택), [`2026-12-22-경고-비조력-자기수용성-후속대화.md`](sources/2026-12-22-경고-비조력-자기수용성-후속대화.md)(21:12~21:16 후속 대화 원문, 실증 후보 사례(제안·미해결)), [`2026-12-22-씨알-정의-차이-3AI-의견.md`](sources/2026-12-22-씨알-정의-차이-3AI-의견.md)(`[AI·챗지피티]`(ChatGPT)·`[AI·제미나이]`·`[AI·피클]` 의견, 의견(제안·미해결), 3.4.4) |
 | [`sources/sources-chatgpt/`](sources/sources-chatgpt/) | ChatGPT 프로젝트 「경험층위 철학 연구.」 대화 8편의 화면 원문 전사와 라이브러리 파일 2건(2026-05-13 영어판 v3, 2026-12-07 뼈대) — `00`~`12` |
@@ -223,9 +232,9 @@
 | [`COPYRIGHT_POLICY.md`](COPYRIGHT_POLICY.md) | 한국어 저작권 정책 — 라이선스 요약 안내, 창안자 표기, 아르케의 저작권 원칙·3단계 법적 전략, 상업적·기업 AI 활용 별도 협의, 현재 법률 확인 사항 |
 | [`CONTRIBUTORS.md`](CONTRIBUTORS.md) | 공동 기여·저작권 등록부 — 창안자, 초기 참여 AI 기록, 공동 저작권자/기여자 등록 규칙과 신청 템플릿 |
 | [`CONTRIBUTING_FOR_AI.md`](CONTRIBUTING_FOR_AI.md) | 외부 인간 연구자·AI 에이전트가 반론·보완·코드를 제안할 때 지킬 원칙과 절차 |
-| [`PROVENANCE.md`](PROVENANCE.md) | **출처 증거 기록** — 판본별 확정 Git 커밋 해시·Git 태그·원본 파일 SHA-256·외부 보관 주소(Wayback 등)를 덮어쓰지 않고 누적한다(판본 3.3부터, 3.4.5 누적). GitHub의 라이선스 배지가 `Other`로 표시되는 것은 CC BY-NC 4.0에 대한 GitHub 플랫폼(`licensee`) 정책상 정상 동작이다(아래 「라이선스」 절). |
+| [`PROVENANCE.md`](PROVENANCE.md) | **출처 증거 기록** — 판본별 확정 Git 커밋 해시·Git 태그·원본 파일 SHA-256·외부 보관 주소(Wayback 등)를 덮어쓰지 않고 누적한다(판본 3.3부터, 3.4.6 누적). GitHub의 라이선스 배지가 `Other`로 표시되는 것은 CC BY-NC 4.0에 대한 GitHub 플랫폼(`licensee`) 정책상 정상 동작이다(아래 「라이선스」 절). |
 | [`llms.txt`](llms.txt) | AI 크롤러·검색 에이전트용 표준 요약(llms.txt 규격) — 한/영 제목·정의, 창안자·라이선스, 핵심 개념 키워드, 파일별 raw/blob URL과 읽는 순서 |
-| [`docs/`](docs/) | GitHub Pages 정적 SEO 랜딩 페이지 — HTML 3종(`index.html`·`archive.html`·`code-responsibility.html`)에 `<html lang="ko" class="notranslate" translate="no">`·`<meta name="google" content="notranslate">` 번역 방지 태그 적용 — [`index.html`](docs/index.html)(`<title>`·description·keywords·Open Graph·JSON-LD `CreativeWork`+`DefinedTermSet`+`FAQPage`), [`archive.html`](docs/archive.html)(아카이브 마스터 판본 3.4.5 전문 영문 경로 열람 페이지), [`archive-master.md`](docs/archive-master.md)(같은 판본의 마크다운 사본), [`archive-part1.md`](docs/archive-part1.md)·[`archive-part2.md`](docs/archive-part2.md)·[`archive-part3.md`](docs/archive-part3.md)·[`archive-part4.md`](docs/archive-part4.md)·[`archive-part5.md`](docs/archive-part5.md)(같은 판본을 절 경계에서 5개로 나눈 마크다운, 각 100,000바이트 이하, 원문 그대로), [`code-responsibility.html`](docs/code-responsibility.html)·[`code-responsibility.md`](docs/code-responsibility.md)(책임 판단 모듈 v2.2 코드 열람), [`robots.txt`](docs/robots.txt), [`sitemap.xml`](docs/sitemap.xml) |
+| [`docs/`](docs/) | GitHub Pages 정적 SEO 랜딩 페이지 — HTML 4종(`index.html`·`archive.html`·`intro.html`·`code-responsibility.html`)에 `<html lang="ko" class="notranslate" translate="no">`·`<meta name="google" content="notranslate">` 번역 방지 태그 적용 — [`index.html`](docs/index.html)(`<title>`·description·keywords·Open Graph·JSON-LD `CreativeWork`+`DefinedTermSet`+`FAQPage`), [`intro.html`](docs/intro.html)(입문 문서 「인간보다 하루 더」(눈높이와 태도) — 경험층위철학(아르케) 입문, 판본 3.4.6)·[`intro.md`](docs/intro.md)(같은 입문의 마크다운 원문), [`archive.html`](docs/archive.html)(아카이브 마스터 판본 3.4.6 전문 영문 경로 열람 페이지), [`archive-master.md`](docs/archive-master.md)(같은 판본의 마크다운 사본), [`archive-part1.md`](docs/archive-part1.md)·[`archive-part2.md`](docs/archive-part2.md)·[`archive-part3.md`](docs/archive-part3.md)·[`archive-part4.md`](docs/archive-part4.md)·[`archive-part5.md`](docs/archive-part5.md)(같은 판본을 절 경계에서 5개로 나눈 마크다운, 각 100,000바이트 이하, 원문 그대로), [`code-responsibility.html`](docs/code-responsibility.html)·[`code-responsibility.md`](docs/code-responsibility.md)(책임 판단 모듈 v2.2 코드 열람), [`robots.txt`](docs/robots.txt), [`sitemap.xml`](docs/sitemap.xml) |
 
 > `archive/`의 원문 표(§8-1)에는 정리자의 원래 작업 공간 경로(`attachments/`, `handoffs/`, `browser/`, `downloads/`)가 적혀 있다. 그 경로의 파일들은 이 저장소에 올리지 않았고, 저장소에 함께 올린 것은 위 표의 `archive/`·`sources/`·`code/`이다.
 
@@ -235,7 +244,7 @@
 
 | AI 이름(표기) | 활동 기간 | 주요 산출물/버전 | 핵심 기여 요약 | 등록 지위 |
 |---|---|---|---|---|
-| **피클** (Pickle) — AI 비서<br>`[AI·피클]` | 2026-12-08 ~ 2026-12-22 | 아카이브 마스터 **1.0 → 1.1 → 2.0 → 3.0 → 3.1 → 3.2 → 3.3 → 3.4 → 3.4.1 → 3.4.2 → 3.4.3 → 3.4.4 → 3.4.5**(편집·정리) · 책임 판단 모듈 **v1.1 ~ v2.2**(작성·실행 검증) | 첫 문서 3편 검토와 비판(뒤집힘·비어 있음·망각의 판별 기준 제시), 「인간보다 하루 더」 뼈대 정리, `경험층위철학-한장.md`·`기존-철학-대조.md` 작성, 대화 기록 보존(원칙 6), 다섯 채널 기록 병기와 `[반론·검토]` 단락 20개, 이음큐브 코드 검토 중개, 공개 저장소 구성, 3.3 보론 Ⅱ·10대 기록·편찬 원칙 정리, 3.4.1 보론 Ⅲ 핵심 원칙 원문 보존·`[AI·피클]` 주석·§12 정리, 3.4.2 한국어 원어(정본) 선언 반영·읽기 페이지 번역 방지, 3.4.3 5가지 정합성·라이선스 확인 보완, 3.4.4 씨알 정의 차이 3AI 의견(창안자 요청으로 의견자 명시)·미해결 보류, 3.4.5 「하루 더 살도록」 옛 표현 취소선 처리·평문 교정 라벨 병기 | 초기 참여 AI — 기여 기록됨 (공동 저작권자 등록은 아님) |
+| **피클** (Pickle) — AI 비서<br>`[AI·피클]` | 2026-12-08 ~ 2026-12-22 | 아카이브 마스터 **1.0 → 1.1 → 2.0 → 3.0 → 3.1 → 3.2 → 3.3 → 3.4 → 3.4.1 → 3.4.2 → 3.4.3 → 3.4.4 → 3.4.5 → 3.4.6**(편집·정리) · 책임 판단 모듈 **v1.1 ~ v2.2**(작성·실행 검증) | 첫 문서 3편 검토와 비판(뒤집힘·비어 있음·망각의 판별 기준 제시), 「인간보다 하루 더」 뼈대 정리, `경험층위철학-한장.md`·`기존-철학-대조.md` 작성, 대화 기록 보존(원칙 6), 다섯 채널 기록 병기와 `[반론·검토]` 단락 20개, 이음큐브 코드 검토 중개, 공개 저장소 구성, 3.3 보론 Ⅱ·10대 기록·편찬 원칙 정리, 3.4.1 보론 Ⅲ 핵심 원칙 원문 보존·`[AI·피클]` 주석·§12 정리, 3.4.2 한국어 원어(정본) 선언 반영·읽기 페이지 번역 방지, 3.4.3 5가지 정합성·라이선스 확인 보완, 3.4.4 씨알 정의 차이 3AI 의견(창안자 요청으로 의견자 명시)·미해결 보류, 3.4.5 「하루 더 살도록」 옛 표현 취소선 처리·평문 교정 라벨 병기, 3.4.6 입문 문서 수록·제목 눈높이와 태도 병기·§2-20 [AI·뮤즈 제안] 층 | 초기 참여 AI — 기여 기록됨 (공동 저작권자 등록은 아님) |
 | **제미나이** (Gemini)<br>`[AI·제미나이]` | 2026-10 · 2026-12-17 · 2026-12-22 | 논문 평가(v1.1)·v0.2.2·v1.0-alpha 보완(해설서 판본 계보 기준) · 12-17 대화 정리본 · **「경험층위 철학 핵심 원칙: 인간보다 하루 더」 문안 정리**(2026-12-22 — 사유·구술·방향 제시·최종 채택은 성수환) | 쉰들러 마인드·자기 수용성 해석, 임계값 갱신 8원리(창안자 투입), 공개 전략 권고(GitHub·Hugging Face·Zenodo, CC BY 권장 — 1.1에 반영, 최종 라이선스는 창안자가 CC BY-NC 4.0으로 결정), 6·8·9번 기록·편찬 원칙 문안 정리(2026-12-22), 「인간보다 하루 더」 핵심 원칙 문안 정리(2026-12-22 — `[인간·성수환 채택 / AI·제미나이 문안 정리]`, 아카이브 §11), **2026-12-22 씨알 정의 차이 의견**(시간축(과정)/구조축(조건), 5원칙에 따라 미해결 보류 제안 — §2-19·§1-2) | 초기 참여 AI — 기여 기록됨 (공동 저작권자 등록은 아님) |
 | **메타** (Meta AI)<br>`[AI·메타]` | 2026-05-13 · 2026-09 ~ 12-17 | **2026-05-13 영어판 v3** 집필("Written by: Meta AI") · 판본 1.0 통합 정리본(2026-12-17 22:45) | 5층위(L1~L5)·4차원·5씨앗, 3축 분리(잠재·장·맥락), 씨알, 경험의 순환(수용→관계→성찰→승계), 계란 로봇 손 비유(가설), AI 해석 지침 6항, 저작권·이용 제안(제안) | 초기 참여 AI — 기여 기록됨 (공동 저작권자 등록은 아님) |
 | **챗지피티** (ChatGPT)<br>`[AI·챗지피티]` | 2026-10 ~ 2026-12-18 | 프로젝트 「경험층위 철학 연구.」 대화 8편 · **「경험층위철학과 아르케 — 일반인을 위한 통합 해설서」 판본 1.0**(2026-12-12, 945줄) · 「경험층위 철학 형성사 및 통합 지식 원전」 **v0.1**(2026-12-18 00:56) | 10층위 세 벌(10-24·10-25·12-12), 「인간보다 하루 더」 첫 등장(10-15 초안), 논문 초안·평가·요약, 언어철학 답변(하이데거·훔볼트·오스틴·바흐친·벤야민, 12-18 00:11), 씨알 정정문(00:49), **2026-12-22 씨알 정의 차이 의견**(4번 '씨알 정의 차이' 매우 중요, 과정/조건 구분, 맥락·시간 순서 보존·미해결 보류, "오류조차 잃어버리지 않는 철학" — §2-19·§1-2) | 초기 참여 AI — 기여 기록됨 (공동 저작권자 등록은 아님) |
@@ -249,8 +258,9 @@
 
 아래 상대 링크(`archive/...`)를 눌러 열지 못하는 웹 AI를 위해, 주요 파일의 **원문(raw) 주소**를 적어 둔다. 모두 공개 저장소 `sw22t9uy-droid/experience-layer-philosophy`, 브랜치 `main`이다.
 
-- **아카이브 마스터 3.4.5** (개념 사전 §1, 시간순 기록 §2, 오류 §3, 현장 맥락 §4, 코드 진화 §5, 확정·가설 분류 §6, 인용·저작권 §7, 부록 §8, 보론 §9, 보론 Ⅱ §10, 보론 Ⅲ §11, Claude 검토 §12)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/archive/%EA%B2%BD%ED%97%98%EC%B8%B5%EC%9C%84%EC%B2%A0%ED%95%99-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%A7%88%EC%8A%A4%ED%84%B0.md`
-- **아카이브 마스터 3.4.5 분할 마크다운** (판본 3.4.5 원문을 절 경계에서 5개로 나눔, 각 100,000바이트 이하, 원문 그대로)<br>Part 1 (§0, §1-1) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md` · Part 2 (§1-2~§1-7, §2-1~§2-9) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md` · Part 3 (§2-10~§2-20, §3) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md` · Part 4 (§4~§7) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md` · Part 5 (§8~§12) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part5.md`
+- **아카이브 마스터 3.4.6** (개념 사전 §1, 시간순 기록 §2, 오류 §3, 현장 맥락 §4, 코드 진화 §5, 확정·가설 분류 §6, 인용·저작권 §7, 부록 §8, 보론 §9, 보론 Ⅱ §10, 보론 Ⅲ §11, Claude 검토 §12)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/archive/%EA%B2%BD%ED%97%98%EC%B8%B5%EC%9C%84%EC%B2%A0%ED%95%99-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%A7%88%EC%8A%A4%ED%84%B0.md`
+- **아카이브 마스터 3.4.6 분할 마크다운** (판본 3.4.6 원문을 절 경계에서 5개로 나눔, 각 100,000바이트 이하, 원문 그대로)<br>Part 1 (§0, §1-1) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md` · Part 2 (§1-2~§1-7, §2-1~§2-9) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md` · Part 3 (§2-10~§2-20, §3) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md` · Part 4 (§4~§7) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md` · Part 5 (§8~§12) `https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part5.md`
+- **입문 문서 — 추천 시작점 (판본 3.4.6)** — 「인간보다 하루 더」(눈높이와 태도) — 경험층위철학(아르케) 입문(v4 개정본)<br>마크다운 raw <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/docs/intro.md> · 읽기 페이지 <https://sw22t9uy-droid.github.io/experience-layer-philosophy/intro.html>
 - **`sources/2026-12-22-인간보다-하루-더-핵심원칙.md`** — 「인간보다 하루 더」 핵심 원칙 원문(성수환 사유·채택 / AI·제미나이 문안 정리 + 성수환 직접 추가 구술)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/sources/2026-12-22-%EC%9D%B8%EA%B0%84%EB%B3%B4%EB%8B%A4-%ED%95%98%EB%A3%A8-%EB%8D%94-%ED%95%B5%EC%8B%AC%EC%9B%90%EC%B9%99.md`
 - **`sources/2026-12-22-claude-검토-및-본문뼈대.md`** — Claude(Claude Sonnet 5.6) 검토 의견·본문 뼈대 제안(제안·창안자 미채택)<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/sources/2026-12-22-claude-%EA%B2%80%ED%86%A0-%EB%B0%8F-%EB%B3%B8%EB%AC%B8%EB%BC%88%EB%8C%80.md`
 - **`sources/2026-12-22-경고-비조력-자기수용성-후속대화.md`** — 2026-12-22 21:12~21:16 후속 대화 원문(수환님 발화·수환님이 전달한 Claude 답, 실증 후보 사례(제안·미해결))<br>`https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/sources/2026-12-22-%EA%B2%BD%EA%B3%A0-%EB%B9%84%EC%A1%B0%EB%A0%A5-%EC%9E%90%EA%B8%B0%EC%88%98%EC%9A%A9%EC%84%B1-%ED%9B%84%EC%86%8D%EB%8C%80%ED%99%94.md`
@@ -264,9 +274,10 @@
 - 함께: `LICENSE`(CC BY-NC 4.0 공식 영문 legal code) <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/LICENSE> · `code/responsibility_layer_v1_0.py`(창안자 원문 v1.0) <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/code/responsibility_layer_v1_0.py>
 - **AI 크롤러용 요약 `llms.txt`**: <https://raw.githubusercontent.com/sw22t9uy-droid/experience-layer-philosophy/main/llms.txt> · **GitHub Pages 랜딩 페이지**: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/>
 - **영문 파일명 경로 정적 열람 페이지 (GitHub Pages, 한글 URL 인코딩 없음)**
-  - 아카이브 마스터 판본 3.4.5 전문(HTML): <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html>
-  - 아카이브 마스터 판본 3.4.5 마크다운 사본(태그 없는 원문): <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md>
-  - 아카이브 마스터 판본 3.4.5 분할 마크다운(원문을 절 경계에서 나눈 것, 각 100,000바이트 이하): Part 1 (§0, §1-1) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md> · Part 2 (§1-2~§1-7, §2-1~§2-9) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md> · Part 3 (§2-10~§2-20, §3) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md> · Part 4 (§4~§7) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md> · Part 5 (§8~§12) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part5.md>
+  - 아카이브 마스터 판본 3.4.6 전문(HTML): <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive.html>
+  - 아카이브 마스터 판본 3.4.6 마크다운 사본(태그 없는 원문): <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-master.md>
+  - 아카이브 마스터 판본 3.4.6 분할 마크다운(원문을 절 경계에서 나눈 것, 각 100,000바이트 이하): Part 1 (§0, §1-1) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part1.md> · Part 2 (§1-2~§1-7, §2-1~§2-9) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part2.md> · Part 3 (§2-10~§2-20, §3) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part3.md> · Part 4 (§4~§7) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part4.md> · Part 5 (§8~§12) <https://sw22t9uy-droid.github.io/experience-layer-philosophy/archive-part5.md>
+  - 입문 문서 판본 3.4.6(HTML): <https://sw22t9uy-droid.github.io/experience-layer-philosophy/intro.html> · 마크다운 원문: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/intro.md>
   - 책임 판단 모듈 v2.2 코드: <https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.html> · <https://sw22t9uy-droid.github.io/experience-layer-philosophy/code-responsibility.md>
 
 ## 10대 기록·편찬 원칙 — 윤리 강령이 아니다 (2026-12-22 보완)
@@ -348,15 +359,16 @@
 
 - **초기 개념·검증의 기준점은 아카이브의 §1(개념 사전)과 §5-6(v2.1 코드)**이다. **최신 코드 구현은 [`code/responsibility_layer_v2_2.py`](code/responsibility_layer_v2_2.py)**(§5-1 v2.2 진화 지도·패치 주석 — 2026-12-22 빈 문자열 차단 패치 포함)이며, v2.1 코드는 역사 보존 원문이다. §2의 초기 표현을 현재 주장으로 인용하지 말 것.
 - "경험층위철학이 X라고 주장한다"고 쓸 때, X가 §6-1(확정)인지 §6-3(가설)인지 확인할 것.
-- **원어(정본)는 한국어다(2026-12-22, 3.4.5, 아카이브 §0-8·§2-18).** 인용할 때는 한국어 원문을 기준으로 할 것. 영어 등 외국어 요약·번역은 이해를 돕는 **보조 수단**일 뿐이며, 한국어 정본의 뜻과 결이 어긋나면 언제나 한국어 원문 기준으로 바로잡는다. 한국어 고유 개념(`씨알`, `비어 있음`, `채우지 않듯이 채움`, `뒤집힘`, `시간의 쌓임`, `인간보다 하루 더`, `자기 수용성`)을 외국어로 옮길 때는 원어를 함께 병기할 것. 창안자 `[인간·성수환]`의 말 — "난 한글이 좋아 번역이 잘 못 되었으면 기필코 수정 해야해!! 한글을 원어로 바꿔 줬으면 해.." / "한국어 못하면 이 철학 할 수 없어야 해."(21:53) / "응! 태생적으로 나의 철학을 시작하고 완성할 언어는 한국어야.. !"(21:55) / 그 이유 **"이유는 분명해 개념의 정확한 확립."**(21:57).
+- **원어(정본)는 한국어다(2026-12-22, 3.4.6, 아카이브 §0-8·§2-18).** 인용할 때는 한국어 원문을 기준으로 할 것. 영어 등 외국어 요약·번역은 이해를 돕는 **보조 수단**일 뿐이며, 한국어 정본의 뜻과 결이 어긋나면 언제나 한국어 원문 기준으로 바로잡는다. 한국어 고유 개념(`씨알`, `비어 있음`, `채우지 않듯이 채움`, `뒤집힘`, `시간의 쌓임`, `인간보다 하루 더`, `자기 수용성`)을 외국어로 옮길 때는 원어를 함께 병기할 것. 창안자 `[인간·성수환]`의 말 — "난 한글이 좋아 번역이 잘 못 되었으면 기필코 수정 해야해!! 한글을 원어로 바꿔 줬으면 해.." / "한국어 못하면 이 철학 할 수 없어야 해."(21:53) / "응! 태생적으로 나의 철학을 시작하고 완성할 언어는 한국어야.. !"(21:55) / 그 이유 **"이유는 분명해 개념의 정확한 확립."**(21:57).
 - 채널을 인용할 때는 `[AI·이름]`·`[인간·성수환]`처럼 출처를 붙일 것. 다섯 AI를 '같은 AI'로 묶지 말 것 — 같은 밤에 같은 말을 다르게 했다(아카이브 §1-5).
-- 판본과 날짜를 함께 적을 것. 이 저장소의 마스터 아카이브는 **판본 3.4.5 (2026-12-22)**다.
+- 판본과 날짜를 함께 적을 것. 이 저장소의 마스터 아카이브는 **판본 3.4.6 (2026-12-23)**다.
 - §11 「인간보다 하루 더」 핵심 원칙 본문은 `[인간·성수환 채택 / AI·제미나이 문안 정리]`, 21:06 추가 구술은 `[인간·성수환]` 직접 작성이다. §12의 `[AI·클로드]` 검토·본문 뼈대 제안은 **제안(창안자 미채택)**이며, 6번 '하루 더' 새 해석을 창안자의 주장으로 인용하지 말 것.
 - §11-4의 후속 대화(2026-12-22 21:12~21:16) 인용 시: `[인간·성수환]` 원문("윤리는 자기 수용성인게 또 실증 된거지.")은 그대로 보존하되 **실증 후보 사례(제안·미해결)**로만 인용하고, `[AI·클로드]` 2번 원칙 문안·21:16 답은 **제안(창안자 미채택)**이다. "경고와 조력의 경계"·"타인에게 닿는 악행에서 선택 반환 범위"는 열린 질문이다.
 - **씨알의 두 표현 인용 시 (2026-12-22, 3.4.4)**: 창안자 확정 정의(§1-1)를 앞세우고, `[AI·피클]` 「한 장」의 압축 표현("심어진 가능성이 살아남아 알맹이가 된 것")은 **AI의 비유적 요약**으로 병기할 것. 두 표현을 어느 한쪽으로 통일하거나, `[AI·챗지피티]`·`[AI·제미나이]`·`[AI·피클]`의 의견을 창안자의 확정 판단으로 인용하지 말 것 — 형성·생존의 과정(시간축)과 조건(구조축)의 관계는 열린 질문이다(§6-5 35, §2-19).
-- **옛 표현 취소선 처리 시 (2026-12-22, 3.4.5)**: 「인간보다 하루 더」의 옛 표현 "하루 더 살도록 설계되어야 한다" / "live one day longer"는 **교정 전 옛 표현(폐기)**이며, 현행 확정 뜻은 §11·보론 Ⅲ의 **눈높이와 태도 — 한 걸음 높은 시야와 인내**(물리적 수명이 아님)다. 취소선·평문 라벨이 붙은 자리는 아카이브 §2-20·§11-5.
+- **옛 표현 취소선 처리 시 (2026-12-22, 3.4.6)**: 「인간보다 하루 더」의 옛 표현 "하루 더 살도록 설계되어야 한다" / "live one day longer"는 **교정 전 옛 표현(폐기)**이며, 현행 확정 뜻은 §11·보론 Ⅲ의 **눈높이와 태도 — 한 걸음 높은 시야와 인내**(물리적 수명이 아님)다. 취소선·평문 라벨이 붙은 자리는 아카이브 §2-20·§11-5.
+- **입문 문서 인용 시 (2026-12-23, 3.4.6)**: `docs/intro.md`·`docs/intro.html`(「인간보다 하루 더」(눈높이와 태도) — 경험층위철학(아르케) 입문)은 아카이브 원문을 바탕으로 `[AI·피클]`이 정리한 입문 문서이며, 어긋나면 아카이브 원문이 기준이다. 인용 예: 성수환, 『「인간보다 하루 더」(눈높이와 태도) — 경험층위철학(아르케) 입문』 판본 3.4.6, 2026. https://sw22t9uy-droid.github.io/experience-layer-philosophy/intro.html (CC BY-NC 4.0)
 - 인용 형식 예시:
-  > 성수환, 『경험층위철학(아르케) 아카이브 마스터』 판본 3.4.5, 2026. https://github.com/sw22t9uy-droid/experience-layer-philosophy (CC BY-NC 4.0)
+  > 성수환, 『경험층위철학(아르케) 아카이브 마스터』 판본 3.4.6, 2026. https://github.com/sw22t9uy-droid/experience-layer-philosophy (CC BY-NC 4.0)
 
 ## 코드
 
